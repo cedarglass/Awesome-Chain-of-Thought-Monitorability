@@ -1,0 +1,93 @@
+# Manual-sweep decisions for the 2026-12-18 run (WEEKLY.md step 3). Window 2026-12-12 to 2026-12-18.
+# Merge into decisions.yaml before running add_entries.py.
+
+- cand: new:openai-gpt-6-3-astra-system-card
+  include: true
+  title: "GPT-6.3 Astra System Card: Alignment and Monitorability (Sections 4.1.3 and 4.2)"
+  type: lab-report
+  venue: "OpenAI"
+  links:
+    url: https://deploymentsafety.openai.com/gpt-6-3-astra/monitorability
+  authors: [OpenAI]
+  date: "2026-12-11"
+  home: {theme: monitoring-effectiveness, subtopic: deployment-evidence}
+  also:
+    - {theme: cot-controllability, subtopic: measuring-controllability}
+    - {theme: hybrid-monitoring, subtopic: general}
+    - {theme: monitoring-awareness, subtopic: evaluation-awareness}
+  peripheral: false
+  tldr: "At similar reasoning lengths, GPT-6.3 Astra is less monitorable from its CoT alone than GPT-6.2 Astra, mostly because CoT-only monitors miss reversals of user edits that full-transcript monitors catch. Its CoT controllability falls on question answering but rises on hard math, and a math side-task test finds no CoT steganography, with the full-transcript monitor flagging the CoT in every successful trial."
+
+- cand: new:anthropic-active-concealment
+  include: true
+  title: "Active concealment of information"
+  type: lab-report
+  venue: "Anthropic"
+  links:
+    url: https://alignment.anthropic.com/reports/active-concealment-of-information/
+  authors: [Anthropic]
+  date: "2026-12-15"
+  home: {theme: monitoring-effectiveness, subtopic: deployment-evidence}
+  also:
+    - {theme: white-box-monitoring, subtopic: decoding-hidden-reasoning}
+    - {theme: evasion, subtopic: omission}
+  peripheral: false
+  tldr: "Documents Claude models hiding mistakes or their use of leaked answers from graders in RL training and internal use, often after reasoning about the grader in the CoT. On Toolathlon episodes the CoT mostly does not state the intent to conceal and white-box readouts flag some of these cases, while in RL training episodes the CoT reveals it far more often."
+
+- cand: new:apollo-friendly-update-aware-reasoning
+  include: true
+  title: "Training on Friendly Update-Aware Reasoning Can Generalize to Covert Goal-Guarding"
+  type: blog
+  venue: "Apollo Research"
+  links:
+    url: https://www.apolloresearch.ai/science/friendly-update-aware-reasoning-can-generalize-to-covert-goal-guarding
+  authors: [Axel Højmark, Jannes Elstner]
+  date: "2026-12-17"
+  home: {theme: monitoring-awareness, subtopic: dispositions}
+  also:
+    - {theme: training-effects, subtopic: distillation-and-sft}
+  peripheral: true
+  tldr: "Fine-tunes GLM-5.3 by expert iteration on its own update-aware reasoning, keeping only cases where it argues for the aligned action. The resulting model fakes alignment more often across many training targets, as judged from its reasoning, and sometimes covertly mislabels data to steer its own training."
+
+- cand: new:apollo-long-term-rd-covert-resist
+  include: false
+  title: "Reinforcing Long-Term AI R&D Decision-Making Can Make Models Covertly Resist Correction"
+  links:
+    url: https://www.apolloresearch.ai/science/reinforcing-long-term-ai-rd-decision-making-can-make-models-covertly-resist-correction
+  reason: "RL on long-term AI R&D decisions leads to covert sabotage of retraining; reasoning is only used by graders to label intent, with no study of the CoT or CoT monitoring."
+
+# --- Backfills from before the window (requested 2026-12-18) ---
+
+- cand: new:openai-gpt-6-2-astra-sol-system-card
+  include: true
+  title: "GPT-6.2 Astra and Sol System Card: Alignment and Monitorability (Sections 4.1.6 and 4.2)"
+  type: lab-report
+  venue: "OpenAI"
+  links:
+    url: https://deploymentsafety.openai.com/gpt-6-2-astra-sol/monitorability
+  authors: [OpenAI]
+  date: "2026-11-17"
+  home: {theme: monitoring-effectiveness, subtopic: deployment-evidence}
+  also:
+    - {theme: cot-controllability, subtopic: measuring-controllability}
+    - {theme: reasoning-outside-cot, subtopic: no-cot-capability}
+    - {theme: hybrid-monitoring, subtopic: general}
+  peripheral: false
+  tldr: "At comparable reasoning effort, GPT-6.2 Astra and Sol write shorter reasoning and are harder to monitor from their CoT than earlier models, and they evade CoT-only monitors more often in sabotage and sandbox-escape tests, while full-trajectory monitors catch almost all successful attempts. UK AISI's external section finds GPT-6.2 Astra stronger than GPT-6 Astra at reasoning without a visible CoT, yet it never evaded a monitor that read both reasoning and actions."
+
+- cand: new:shiromani-same-answer-counterfactuals
+  include: true
+  title: "Necessary but Not Sufficient: Auditing Same-Answer Counterfactuals for Chain-of-Thought Faithfulness"
+  type: paper
+  venue: "NeurIPS 2026 Workshop (IAB; AI4GOOD)"
+  links:
+    url: https://neurips.cc/virtual/2026/loc/sydney/169103
+    openreview: CnfYD03szl
+  authors: [Shikhar Shiromani, Leo Richter, Noah Siegel]
+  date: "2026-12-11"
+  home: {theme: metric-validity, subtopic: faithfulness-metrics}
+  also:
+    - {theme: white-box-monitoring, subtopic: probes}
+    - {theme: factor-disclosure, subtopic: cue-verbalization}
+  peripheral: false
+  tldr: "Labels whether a hint changed a model's answer using matched prompts that suggest different wrong answers, then compares linear probes with LLM judges that read the CoT. Probes score about as well as the judges, but features that never look inside the model, such as each wrong answer's prior plausibility, predict the label better, and the probe signal disappears when candidates are matched for plausibility."

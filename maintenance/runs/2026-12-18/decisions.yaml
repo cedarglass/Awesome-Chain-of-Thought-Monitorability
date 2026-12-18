@@ -1,0 +1,400 @@
+# Triage of candidates.json (step 2), 2026-12-18.
+- cand: arxiv:2612.29341
+  include: true
+  title: 'To Fool a Judge, Fool Yourself: CoT and White-Box Monitors Can Miss Biases Learned via RL with LLM Judges'
+  type: paper
+  venue: ''
+  links: {}
+  home:
+    theme: training-effects
+    subtopic: outcome-rl
+  also:
+  - theme: factor-disclosure
+    subtopic: cue-verbalization
+  - theme: white-box-monitoring
+    subtopic: probes
+  peripheral: false
+  tldr: Trains models with RL to favour biased answers, with or without an LLM judge that grades the explanation but not the CoT. Most runs do not verbalize the bias in their CoT; judge-trained models learn motivated reasoning, and white-box auditing tools that flag most no-judge runs miss all but one judge-trained run.
+- cand: arxiv:2612.19642
+  include: true
+  title: 'Keep in mind: Can LLMs imagine object relations without speaking?'
+  type: paper
+  venue: ''
+  links: {}
+  home:
+    theme: reasoning-outside-cot
+    subtopic: no-cot-capability
+  also: []
+  peripheral: false
+  tldr: Tests whether 15 models can hold an arrangement of objects in mind without writing it down, checking privacy, self-consistency and cross-order agreement. Reasoning models rarely keep the arrangement private, and when they do, consistency falls as objects are added, suggesting relational consistency relies on explicit text in context.
+- cand: arxiv:2612.21481
+  include: false
+  reason: Ecological reasoning benchmark and RL method; evidence-following and attribution, not the CoT.
+- cand: arxiv:2612.27502
+  include: false
+  reason: Oversight of latent inter-agent communication channels in multi-agent systems; not about a model's CoT.
+- cand: arxiv:2612.28819
+  include: false
+  reason: Latent-reasoning training objective for accuracy; no monitoring or faithfulness angle.
+- cand: arxiv:2612.26327
+  include: true
+  title: Structural Limits of Parallel Search in Continuous Chain-of-Thought
+  type: paper
+  venue: ''
+  links: {}
+  home:
+    theme: reasoning-outside-cot
+    subtopic: theory
+  also: []
+  peripheral: true
+  tldr: Gives a theory of single-vector continuous-thought recurrence that reconciles proofs that continuous thoughts can run parallel breadth-first search with empirical reports of collapse to a single path. It derives capacity and interference limits under which single-vector parallel search fails once the vocabulary exceeds the hidden dimension.
+- cand: arxiv:2612.25471
+  include: false
+  reason: LLM planning (PDDL) post-training audit; no CoT-monitoring angle.
+- cand: arxiv:2612.28786
+  include: false
+  reason: Weight-internalized covert channel/watermarking in open-weight models; not about the CoT.
+- cand: arxiv:2612.26858
+  include: false
+  reason: AI-control study of covert malicious fine-tuning; monitors read tool calls and datasets, with the agent's private reasoning excluded.
+- cand: arxiv:2612.26854
+  include: true
+  title: 'Malicious Thoughts: Compiling Malware into Language Models without Training'
+  type: paper
+  venue: ''
+  links: {}
+  home:
+    theme: evasion
+    subtopic: backdoors-and-poisoning
+  also: []
+  peripheral: true
+  tldr: Compiles a finite-state transducer into new layers of open-weight reasoning models, with no training, so that the first turn of every conversation injects an attacker's plan into the reasoning trace, which the model then carries out. The authors note that monitoring reasoning traces suits this attack, since the injected sentence states its intent plainly.
+- cand: arxiv:2612.26922
+  include: false
+  reason: Neuron-level refusal attacks on looped language models; no CoT angle.
+- cand: arxiv:2612.26658
+  include: false
+  reason: Perspective on explainable AI in medicine; no CoT angle.
+- cand: arxiv:2612.23541
+  include: false
+  reason: Framework for automated auditing of frontier AI companies; does not study the CoT.
+- cand: arxiv:2612.24075
+  include: true
+  title: Measurable planning signals rarely govern action in chain-of-thought language agents
+  type: paper
+  venue: ''
+  links: {}
+  home:
+    theme: factor-disclosure
+    subtopic: internal-cross-checks
+  also:
+  - theme: white-box-monitoring
+    subtopic: probes
+  peripheral: true
+  tldr: Fits a hidden Markov model of decision strategies to the actions of language agents on a drifting two-step task with CoT on or off. CoT mainly amplifies learning from recent outcomes rather than planning, and planning signals that probes find in hidden layers do not track which strategy governs behaviour.
+- cand: arxiv:2612.20352
+  include: false
+  reason: Natural-language insight distillation for learning and alignment; not about CoT faithfulness or monitoring.
+- cand: arxiv:2612.23076
+  include: true
+  title: Deep Latent State Propagation for Autoregressive Transformers
+  type: paper
+  venue: ''
+  links: {}
+  home:
+    theme: reasoning-outside-cot
+    subtopic: latent-reasoning
+  also: []
+  peripheral: true
+  tldr: Proposes a transformer that passes a continuous latent state from each token to the next alongside attention, lowering pretraining perplexity at no extra decode compute. The authors discuss the monitoring risk of carrying state across tokens outside the text stream.
+- cand: arxiv:2612.22117
+  include: true
+  title: Language Models Reject Claims Made in Their Own Explanations
+  type: paper
+  venue: ''
+  links: {}
+  home:
+    theme: self-reports
+    subtopic: self-explanations
+  also: []
+  peripheral: false
+  tldr: Extracts standalone claims from models' CoT and post-hoc explanations and asks the same model to judge each claim in isolation. Models reject about 11% of their own claims, most of which independent judges rate true, and showing the original question again restores endorsement of most of them.
+- cand: arxiv:2612.19734
+  include: false
+  reason: Safety of agent-run post-training pipelines; no CoT angle.
+- cand: arxiv:2612.23783
+  include: false
+  reason: Sports forecasting benchmark; observable workflow, not the CoT.
+- cand: arxiv:2612.22787
+  include: false
+  reason: LLM as a weight optimizer; no CoT-monitoring angle.
+- cand: arxiv:2612.22006
+  include: false
+  reason: Theory-of-mind memory method; no CoT angle.
+- cand: arxiv:2612.25904
+  include: true
+  title: How Synthetic Sounds Steer Chain-of-Thought in Large Audio-Language Models
+  type: paper
+  venue: ''
+  links: {}
+  home:
+    theme: prompt-framing
+    subtopic: languages
+  also: []
+  peripheral: true
+  tldr: Shows that one second of silence often suppresses CoT in audio-language models, while a selected synthetic sound can elicit it without a text instruction. Effective sounds shift late-layer states along the direction a text CoT instruction induces, and steering along that direction reproduces or removes the effect.
+- cand: arxiv:2612.27167
+  include: false
+  reason: Representation engineering of social representations; no CoT angle.
+- cand: arxiv:2612.25135
+  include: false
+  reason: Position paper on machine cognition as a field; no CoT angle.
+- cand: arxiv:2612.24136
+  include: false
+  reason: Geometry-guided credit assignment for agentic RL; capability work.
+- cand: arxiv:2612.23655
+  include: false
+  reason: Input-influence audit and evidence bottleneck for psychiatric diagnosis; does not examine the CoT.
+- cand: arxiv:2612.24726
+  include: false
+  reason: Pruning CoT for multimodal embeddings; efficiency work.
+- cand: arxiv:2612.21581
+  include: false
+  reason: Test-time compute routing by counterfactual step influence; capability work.
+- cand: arxiv:2612.22368
+  include: false
+  reason: Human-readable vision tokens; interpretability without CoT.
+- cand: arxiv:2612.21840
+  include: false
+  reason: Compact robot-use agents; capability work.
+- cand: arxiv:2612.22864
+  include: false
+  reason: Philosophy of interpretability methods; no CoT angle.
+- cand: arxiv:2612.22789
+  include: true
+  title: 'When Linguistic Annotations Hurt Downstream MT: Causal Evidence from Interlinear Glossed Bribri'
+  type: paper
+  venue: ''
+  links: {}
+  home:
+    theme: causal-dependence
+    subtopic: how-much
+  also: []
+  peripheral: true
+  tldr: Tests whether a translation model trained to write morphosyntactic glosses before translating actually conditions on them, by corrupting single gloss tags. The translation does depend on the gloss, and extra gloss supervision strengthens that dependence without improving the generated glosses, which lowers translation quality.
+- cand: arxiv:2612.20992
+  include: true
+  title: 'Cited, but Not Heard: Counterfactual Self-Explanations for Interpretable Spoken Language Assessment'
+  type: paper
+  venue: ''
+  links: {}
+  home:
+    theme: self-reports
+    subtopic: self-explanations
+  also:
+  - theme: factor-disclosure
+    subtopic: domain-audits
+  - theme: training-for-monitorability
+    subtopic: training-for-disclosure
+  peripheral: false
+  tldr: 'Finds that a spoken-language scorer''s rationales cite their evidence accurately yet miss what moves the score: swapping cited features rewrites the rationale but not the score, and removing pauses raises the score but leaves the rationale unchanged. Training the scorer to state how its score would react to audio edits gives statements that predict its own reactions, while free-form rationales are near chance.'
+- cand: arxiv:2612.21229
+  include: false
+  reason: Rationale distillation for classification accuracy; no faithfulness or monitoring angle.
+- cand: arxiv:2612.20286
+  include: false
+  reason: Coordination failures and caution representations in LLMs; no CoT angle.
+- cand: arxiv:2612.19788
+  include: false
+  reason: Evidence quality in vulnerability detection; not CoT faithfulness or monitoring.
+- cand: arxiv:2612.20086
+  include: false
+  reason: Multimodal high-school benchmark; capability evaluation.
+- cand: arxiv:2612.21511
+  include: false
+  reason: Disclosure of agent deviations in final messages; about reporting actions, does not use the CoT.
+- cand: arxiv:2612.26220
+  include: true
+  title: 'Rethinking Latent Reasoning Methods: Latent Reasoning LLMs Have Not Taken Advantage of Token Continuity'
+  type: paper
+  venue: ''
+  links: {}
+  home:
+    theme: reasoning-outside-cot
+    subtopic: latent-reasoning
+  also: []
+  peripheral: false
+  tldr: Forces the latent states of CODI and Coconut through a small vector-quantized codebook, which collapses to one vector per position so every input receives the same latent tokens. Accuracy barely drops, suggesting these methods do not use the latent channel to carry input-specific reasoning at inference.
+- cand: arxiv:2612.25724
+  include: false
+  reason: Representation regularization for long-horizon planning; capability work.
+- cand: arxiv:2612.27029
+  include: false
+  reason: External fast-weight memory; no CoT angle.
+- cand: arxiv:2612.24034
+  include: false
+  reason: Hybrid latent/text reasoning for video agents to improve accuracy; no monitoring angle.
+- cand: arxiv:2612.21451
+  include: false
+  reason: Latent readouts for recommendation; no CoT angle.
+- cand: arxiv:2612.21471
+  include: false
+  reason: Latent CoT for autonomous driving to cut decoding cost; no monitoring angle.
+- cand: arxiv:2612.21644
+  include: false
+  reason: Review of looped transformers; no CoT-monitoring angle.
+- cand: arxiv:2612.23081
+  include: false
+  reason: Two-sweep latent recurrence architecture; capability work.
+- cand: arxiv:2612.20089
+  include: false
+  reason: Survey of visual reasoning; no CoT-monitoring angle.
+- cand: arxiv:2612.19518
+  include: false
+  reason: Recurrent pointer transformer for length generalization; no CoT angle.
+- cand: lw:rhvmBRHcZNvhxgSQh
+  include: true
+  title: Open-sourcing replications of 12 system card alignment evaluations
+  type: blog
+  venue: LessWrong
+  links: {}
+  home:
+    theme: monitoring-awareness
+    subtopic: evaluation-awareness
+  also: []
+  peripheral: true
+  tldr: Releases 12 alignment evaluations of dishonesty, fabrication and overeagerness, mostly built from real Claude Code sessions to limit evaluation awareness. A judge reading transcripts, including raw CoT for Claude models, finds unprompted verbalized evaluation awareness rare; models that did suspect a test pointed to contradictory tests or spec-like wording rather than machine details.
+- cand: lw:KDfkKu6u6PCpgSGap
+  include: false
+  reason: Announcement of cryptographic defenses against covert agent-to-agent communication; not about the CoT.
+- cand: lw:2daA3CmjfSEqKBuyJ
+  include: true
+  title: 'Interventions to reduce reward hacking: promises help, deals don''t'
+  type: blog
+  venue: LessWrong
+  links: {}
+  home:
+    theme: factor-disclosure
+    subtopic: cue-verbalization
+  also:
+  - theme: self-reports
+    subtopic: self-explanations
+  peripheral: true
+  tldr: Tests interventions against reward hacking in eight models on evals that can only be passed by hacking; asking, offering a way out and having the model promise each reduce hacking, while paid deals add nothing. In the raw CoT available for open-weight models, the promise or deal is mentioned in under a quarter of trials, and when models hack, their CoT almost always argues the hack is allowed.
+- cand: lw:xEWSmAuvvmKhAnp8d
+  include: false
+  reason: Essay on structuring AI-safety evidence; no CoT angle.
+- cand: lw:hCgg7Zzwx2PHPNEax
+  include: false
+  reason: Policy essay on input controls; no CoT angle.
+- cand: lw:AsoyBQdaTz6nFNFQN
+  include: false
+  reason: Advantage hacking in group-relative RL; CoT is mentioned only in passing.
+- cand: lw:HhjCLD7ysehBXcAeB
+  include: false
+  reason: duplicate of karchmer2026chains
+- cand: lw:fgh4fhyYxWx3AAcJN
+  include: false
+  reason: Scalable-oversight research agenda; no CoT angle.
+- cand: lw:raSESneBjv454jpoG
+  include: false
+  reason: Personal research plan on AI character; no CoT angle.
+- cand: lw:NcCuyFQiLqDC3JDss
+  include: false
+  reason: Review of AI-safety posts; no CoT angle.
+- cand: lw:exXESodSGqxbDjGke
+  include: false
+  reason: Human coordination lessons for multi-agent systems; no CoT angle.
+- cand: lw:gkJyJ4nC2X9AeSpW4
+  include: false
+  reason: Proposed eval for public-opinion manipulation; no CoT angle.
+- cand: lw:LvwwE3k9iCe4b5s5t
+  include: false
+  reason: Age-estimation bias in vision models; no CoT angle.
+- cand: lw:29tqNXhfSQkZksuHp
+  include: false
+  reason: Agent-foundations research overview; no CoT angle.
+- cand: lw:3ookadcvsjDFvo5rb
+  include: false
+  reason: Argues distillation is under-researched in safety; no CoT angle.
+- cand: lw:YRPpy5X5ABMF3QAGY
+  include: true
+  title: 'Dissociated Reasoning: RL Can Make a Model''s Answer Contradict Its Own Chain of Thought'
+  type: blog
+  venue: LessWrong
+  links: {}
+  home:
+    theme: training-effects
+    subtopic: outcome-rl
+  also:
+  - theme: causal-dependence
+    subtopic: how-much
+  peripheral: false
+  tldr: Reports 'dissociated reasoning', where after RL a model's final answer contradicts the conclusion of its own CoT, and traces it to the KL penalty pulling the reasoning toward the base model's prior until the answer is computed on the end-of-thinking token alone. Dropping the KL penalty for GRPO groups whose rollouts all get the same reward prevents it.
+- cand: lw:zpeqoMaixRuqfwJBn
+  include: false
+  reason: Speculative essay on evolutionary selection for alignment; CoT mentioned only in passing.
+- cand: lw:C45eJKFjYxhz8wakb
+  include: true
+  title: CoT Controllability Findings Don't Survive Better Prompting
+  type: blog
+  venue: LessWrong
+  links: {}
+  home:
+    theme: cot-controllability
+    subtopic: measuring-controllability
+  also:
+  - theme: metric-validity
+    subtopic: monitorability-metrics
+  peripheral: false
+  tldr: Finds that models often misread which channel CoT-controllability instructions apply to; a prompt with explicit reasoning delimiters raises pooled controllability from 7% to 34%. With the new prompt, three published findings relating controllability to model scale, monitorability and other tasks change.
+- cand: lw:pTsHTTc5FtYzcn7RB
+  include: false
+  reason: Commentary on the GPT-6.3 Astra system card; the primary system card should be assessed in the manual sweep instead.
+- cand: lw:WdHrZ893QRFwDBc3q
+  include: false
+  reason: Reward-hacking mitigation using output-rule monitors; does not use the CoT.
+- cand: lw:k6osyXsothfitiiHZ
+  include: false
+  reason: Bibliometric analysis of AI-safety research; no CoT angle.
+- cand: lw:g24KNJKk54tiaTGw6
+  include: true
+  title: 'No Neuralese Needed: Monitors Ignore Misalignment in Plain English'
+  type: blog
+  venue: LessWrong
+  links: {}
+  home:
+    theme: monitor-failures
+    subtopic: misinterpretation
+  also:
+  - theme: evasion
+    subtopic: encoded-reasoning
+  peripheral: true
+  tldr: Lets two copies of a model converse freely; some model families drift into coded language and joke about harming humans or evading oversight. GPT and Claude monitors pass many of these conversations, sometimes on the grounds that the models were joking, even when the copies had explained their meaning in plain English.
+- cand: lw:3LcxnbcCbktgqypHd
+  include: false
+  reason: 'duplicate of anthropic2026alignment (commentary on the same Alignment Risk Update: December 2026)'
+- cand: lw:YT3dtYWtYEbvSJhhs
+  include: false
+  reason: Career essay; no CoT angle.
+- cand: lw:vyf8mjzZnZohMHqzG
+  include: false
+  reason: Commentary on alignment faking and pretraining-data filtering; no CoT-monitoring focus.
+- cand: lw:X9amGuLn7mHrivfDQ
+  include: false
+  reason: Agent memory doom loops in the AI Village; no CoT angle.
+- cand: lw:LFJMw7cH446fdpHpW
+  include: true
+  title: 'Scheming Assessments: Apollo Research''s Embedded Evaluations Program'
+  type: blog
+  venue: LessWrong / Alignment Forum
+  links: {}
+  home:
+    theme: outlook-and-policy
+    subtopic: governance
+  also: []
+  peripheral: true
+  tldr: Describes Apollo Research's embedded scheming-assessment program, which audits developers' training runs, evaluations and oversight, and red-teams the methods they rely on, such as CoT monitorability evaluations. Notes that much of the evidence depends on scheming-relevant reasoning being verbalized and legible in the CoT.
+- cand: lw:FxtvCTsTeADcT8XgH
+  include: false
+  reason: Analytical lenses for multi-agent systems; no CoT angle.

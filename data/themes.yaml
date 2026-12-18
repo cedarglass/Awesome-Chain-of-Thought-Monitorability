@@ -1,0 +1,179 @@
+# Themes: one page each. `slug` is stable; `section` maps to the current survey outline and can change freely.
+# Each paper has exactly one home (theme + subtopic); cross-listings go in `also`.
+
+- slug: causal-dependence
+  title: Causal dependence
+  question: Does the answer actually depend on the written CoT?
+  section: "2.1"
+  subtopics:
+    - {slug: how-much, title: How much the answer depends on the CoT}
+    - {slug: which-steps, title: Which steps carry the influence}
+    - {slug: when-settled, title: When the answer is settled}
+    - {slug: comparing-measures, title: Comparing dependence measures}
+
+- slug: factor-disclosure
+  title: Factor disclosure
+  question: Does the CoT reveal what actually influenced the answer?
+  section: "2.2"
+  subtopics:
+    - {slug: cue-verbalization, title: Verbalizing hints and cues}
+    - {slug: predicting-behavior, title: Predicting behavior on changed inputs}
+    - {slug: internal-cross-checks, title: Checking the CoT against internal evidence}
+    - {slug: domain-audits, title: Disclosure in applied domains}
+
+- slug: answer-sufficiency
+  title: Answer sufficiency
+  question: Can a reader recover the answer or decision from the CoT alone?
+  section: "2.3"
+  subtopics:
+    - {slug: general, title: Answer sufficiency}
+
+- slug: necessity
+  title: CoT necessity
+  question: When does a task force reasoning into the CoT, and does that make it monitorable?
+  section: "3.1"
+  subtopics:
+    - {slug: necessity-helps, title: Evidence that necessity forces reasoning into the CoT}
+    - {slug: necessity-limits, title: Necessary but still not disclosed}
+
+- slug: reasoning-outside-cot
+  title: Reasoning outside the CoT
+  question: How much reasoning can happen without a readable CoT?
+  section: "3.2"
+  subtopics:
+    - {slug: no-cot-capability, title: Capability without CoT}
+    - {slug: filler-tokens, title: Filler tokens and uninformative intermediate tokens}
+    - {slug: latent-reasoning, title: Latent reasoning architectures}
+    - {slug: theory, title: Theory and limits}
+
+- slug: prompt-framing
+  title: Prompt and input framing
+  question: How do prompts, roles and languages change the CoT?
+  section: "3.3"
+  subtopics:
+    - {slug: prompts-and-roles, title: Prompts and roles}
+    - {slug: languages, title: Languages and modalities}
+
+- slug: training-effects
+  title: Training effects
+  question: How do existing training objectives change the CoT?
+  section: "4.1"
+  subtopics:
+    - {slug: outcome-rl, title: Outcome-based RL}
+    - {slug: training-against-monitors, title: Training against monitors and CoT pressure}
+    - {slug: length-and-compression, title: Length pressure and compression}
+    - {slug: distillation-and-sft, title: Distillation and supervised fine-tuning}
+    - {slug: post-training-stages, title: Preference optimization and other post-training stages}
+
+- slug: training-for-monitorability
+  title: Training for monitorability
+  question: Can training make the CoT more faithful or more useful to a monitor?
+  section: "4.2"
+  subtopics:
+    - {slug: training-for-dependence, title: Training for dependence on the CoT}
+    - {slug: training-for-disclosure, title: Training for disclosure and legibility}
+    - {slug: using-monitors-in-training, title: Using monitors safely during training}
+    - {slug: inference-time-methods, title: Inference-time methods (no retraining)}
+
+- slug: monitoring-awareness
+  title: Evaluation and monitoring awareness
+  question: Do models notice they are being evaluated or monitored, and does it change their behavior?
+  section: "5.1"
+  subtopics:
+    - {slug: evaluation-awareness, title: Evaluation awareness}
+    - {slug: monitoring-awareness, title: Awareness of CoT monitoring}
+    - {slug: dispositions, title: Dispositions toward oversight}
+
+- slug: cot-controllability
+  title: CoT controllability
+  question: Can models deliberately shape what their CoT says?
+  section: "5.2"
+  subtopics:
+    - {slug: measuring-controllability, title: Measuring controllability}
+    - {slug: controllability-and-monitorability, title: Controllability and monitorability}
+
+- slug: evasion
+  title: Evading CoT monitors
+  question: Can models be prompted or trained to get misbehavior past a CoT monitor?
+  section: "5.3"
+  subtopics:
+    - {slug: omission, title: Omitting or bypassing CoT evidence}
+    - {slug: encoded-reasoning, title: Encoded reasoning and steganography}
+    - {slug: misleading-the-monitor, title: Misleading or persuading the monitor}
+    - {slug: backdoors-and-poisoning, title: Backdoors and poisoning}
+
+- slug: monitor-failures
+  title: Monitor failures
+  question: Why do monitors miss misbehavior that the CoT contains?
+  section: "6"
+  subtopics:
+    - {slug: illegibility, title: Illegible CoT}
+    - {slug: misinterpretation, title: Readable CoT misread}
+
+- slug: hybrid-monitoring
+  title: Combining CoT with actions
+  question: What does reading the CoT add over watching actions and outputs?
+  section: "7.1"
+  subtopics:
+    - {slug: general, title: CoT, action and full-context monitors}
+
+- slug: white-box-monitoring
+  title: White-box monitoring
+  question: Can internal activations reveal what the CoT does not?
+  section: "7.2"
+  subtopics:
+    - {slug: probes, title: Probes and activation monitors}
+    - {slug: decoding-hidden-reasoning, title: Decoding hidden or latent reasoning}
+
+- slug: monitor-methods
+  title: Improving monitors
+  question: How can monitors be made better at reading the CoT?
+  section: "8"
+  subtopics:
+    - {slug: inference-procedures, title: "Inference procedures: context, rewriting, compute, querying"}
+    - {slug: architecture, title: Monitor architecture}
+    - {slug: monitor-training, title: Training monitors}
+
+- slug: benchmarks
+  title: Benchmarks and testbeds
+  question: Which datasets and environments test CoT monitoring?
+  section: "9"
+  subtopics:
+    - {slug: monitorability-benchmarks, title: Monitorability and faithfulness benchmarks}
+    - {slug: sabotage-and-control-settings, title: Sabotage and control settings}
+
+- slug: metric-validity
+  title: Validity of metrics
+  question: Do faithfulness and monitorability metrics measure what they claim?
+  section: "9.1"
+  subtopics:
+    - {slug: faithfulness-metrics, title: Faithfulness metrics}
+    - {slug: monitorability-metrics, title: Monitorability metrics}
+    - {slug: judges-and-proxies, title: LLM judges and proxies}
+
+- slug: monitoring-effectiveness
+  title: Evidence for monitoring effectiveness
+  question: Does CoT monitoring actually catch misbehavior, and do the tests show it?
+  section: "9.2"
+  subtopics:
+    - {slug: cot-contribution, title: Isolating what the CoT contributes}
+    - {slug: evasion-test-validity, title: Validity of evasion and red-team tests}
+    - {slug: generalization, title: Generalization to new misbehavior}
+    - {slug: deployment-evidence, title: Evidence from frontier models and deployment}
+
+- slug: outlook-and-policy
+  title: Outlook and policy
+  question: Will CoT monitoring stay useful, and what should developers and policymakers do?
+  section: "1.2 / 10"
+  subtopics:
+    - {slug: positions, title: Positions and research agendas}
+    - {slug: trends, title: Trends in monitorability}
+    - {slug: governance, title: Governance and disclosure}
+
+- slug: self-reports
+  title: Self-reports and self-explanations
+  question: Do models' answers about their own reasoning match what they did?
+  section: "App. A"
+  subtopics:
+    - {slug: self-explanations, title: Self-explanations}
+    - {slug: introspection, title: Introspection and elicited reports}
