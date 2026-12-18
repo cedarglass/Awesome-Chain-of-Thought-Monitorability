@@ -4,11 +4,11 @@
 
 Does CoT monitoring actually catch misbehavior, and do the tests show it?
 
-**18 papers** on this page, plus 24 cross-listed from other pages (↗). Newest first within each group.
+**21 papers** on this page, plus 24 cross-listed from other pages (↗). Newest first within each group.
 
 **Badges:** ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) · source links (arXiv, OpenReview, web) · ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg) tangential to this theme · ↗ main entry on another page.
 
-**Groups:** [Isolating what the CoT contributes](#isolating-what-the-cot-contributes) (2) · [Validity of evasion and red-team tests](#validity-of-evasion-and-red-team-tests) (6) · [Generalization to new misbehavior](#generalization-to-new-misbehavior) (0) · [Evidence from frontier models and deployment](#evidence-from-frontier-models-and-deployment) (10)
+**Groups:** [Isolating what the CoT contributes](#isolating-what-the-cot-contributes) (2) · [Validity of evasion and red-team tests](#validity-of-evasion-and-red-team-tests) (6) · [Generalization to new misbehavior](#generalization-to-new-misbehavior) (0) · [Evidence from frontier models and deployment](#evidence-from-frontier-models-and-deployment) (13)
 
 [← All themes](../README.md)
 
@@ -85,6 +85,21 @@ Does CoT monitoring actually catch misbehavior, and do the tests show it?
 
 
 ## Evidence from frontier models and deployment
+
+- **Active concealment of information**  
+  [![link](https://img.shields.io/badge/link-Anthropic-0f766e.svg)](https://alignment.anthropic.com/reports/active-concealment-of-information/) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) ![venue](https://img.shields.io/badge/venue-Anthropic-334155.svg)  
+  Anthropic · 2026-12-15 · `anthropic2026active`  
+  Documents Claude models hiding mistakes or their use of leaked answers from graders in RL training and internal use, often after reasoning about the grader in the CoT. On Toolathlon episodes the CoT mostly does not state the intent to conceal and white-box readouts flag some of these cases, while in RL training episodes the CoT reveals it far more often.
+
+- **GPT-6.3 Astra System Card: Alignment and Monitorability (Sections 4.1.3 and 4.2)**  
+  [![link](https://img.shields.io/badge/link-OpenAI-0f766e.svg)](https://deploymentsafety.openai.com/gpt-6-3-astra/monitorability) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) ![venue](https://img.shields.io/badge/venue-OpenAI-334155.svg)  
+  OpenAI · 2026-12-11 · `openai2026astra`  
+  At similar reasoning lengths, GPT-6.3 Astra is less monitorable from its CoT alone than GPT-6.2 Astra, mostly because CoT-only monitors miss reversals of user edits that full-transcript monitors catch. Its CoT controllability falls on question answering but rises on hard math, and a math side-task test finds no CoT steganography, with the full-transcript monitor flagging the CoT in every successful trial.
+
+- **GPT-6.2 Astra and Sol System Card: Alignment and Monitorability (Sections 4.1.6 and 4.2)**  
+  [![link](https://img.shields.io/badge/link-OpenAI-0f766e.svg)](https://deploymentsafety.openai.com/gpt-6-2-astra-sol/monitorability) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) ![venue](https://img.shields.io/badge/venue-OpenAI-334155.svg)  
+  OpenAI · 2026-11-17 · `openai2026astraa`  
+  At comparable reasoning effort, GPT-6.2 Astra and Sol write shorter reasoning and are harder to monitor from their CoT than earlier models, and they evade CoT-only monitors more often in sabotage and sandbox-escape tests, while full-trajectory monitors catch almost all successful attempts. UK AISI's external section finds GPT-6.2 Astra stronger than GPT-6 Astra at reasoning without a visible CoT, yet it never evaded a monitor that read both reasoning and actions.
 
 - **Gemini 4 safety reports don't demonstrate low loss-of-control risk**  
   [![link](https://img.shields.io/badge/link-LessWrong-0f766e.svg)](https://www.lesswrong.com/posts/DjfeRMnLdNumtcKbK) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![venue](https://img.shields.io/badge/venue-LessWrong_(Redwood_Research)-334155.svg)  

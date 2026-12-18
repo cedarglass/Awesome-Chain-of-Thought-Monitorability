@@ -4,17 +4,22 @@
 
 Do faithfulness and monitorability metrics measure what they claim?
 
-**36 papers** on this page, plus 27 cross-listed from other pages (↗). Newest first within each group.
+**37 papers** on this page, plus 28 cross-listed from other pages (↗). Newest first within each group.
 
 **Badges:** ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) · source links (arXiv, OpenReview, web) · ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg) tangential to this theme · ↗ main entry on another page.
 
-**Groups:** [Faithfulness metrics](#faithfulness-metrics) (25) · [Monitorability metrics](#monitorability-metrics) (7) · [LLM judges and proxies](#llm-judges-and-proxies) (4)
+**Groups:** [Faithfulness metrics](#faithfulness-metrics) (26) · [Monitorability metrics](#monitorability-metrics) (7) · [LLM judges and proxies](#llm-judges-and-proxies) (4)
 
 [← All themes](../README.md)
 
 ---
 
 ## Faithfulness metrics
+
+- **Necessary but Not Sufficient: Auditing Same-Answer Counterfactuals for Chain-of-Thought Faithfulness**  
+  [![OpenReview](https://img.shields.io/badge/OpenReview-forum-8c1b13.svg)](CnfYD03szl) [![link](https://img.shields.io/badge/link-neurips.cc-0f766e.svg)](https://neurips.cc/virtual/2026/loc/sydney/169103) ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![venue](https://img.shields.io/badge/venue-NeurIPS_2026_Workshop_(IAB;_AI4GOOD)-334155.svg)  
+  Shikhar Shiromani, Leo Richter, Noah Siegel · 2026-12-11 · `shiromani2026necessary`  
+  Labels whether a hint changed a model's answer using matched prompts that suggest different wrong answers, then compares linear probes with LLM judges that read the CoT. Probes score about as well as the judges, but features that never look inside the model, such as each wrong answer's prior plausibility, predict the label better, and the probe signal disappears when candidates are matched for plausibility.
 
 - **Reasoning in Two Dimensions: Quantifying Chain-of-Thought Faithfulness and Efficiency**  
   [![arXiv](https://img.shields.io/badge/arXiv-2611.27100-b31b1b.svg)](https://arxiv.org/abs/2611.27100) [![alphaXiv](https://img.shields.io/badge/alphaXiv-overview-4b5563.svg)](https://www.alphaxiv.org/overview/2611.27100) ![type](https://img.shields.io/badge/type-paper-2563eb.svg)  
@@ -194,6 +199,7 @@ Do faithfulness and monitorability metrics measure what they claim?
   Defines two parts of default monitorability, legibility (can a human follow the reasoning) and coverage (does the CoT contain all the reasoning needed to reach the output), and scores them with a shared autorater prompt. Frontier models score high on challenging benchmarks; the authors note this complements, not replaces, adversarial stress tests.
 
 
+- ↗ **CoT Controllability Findings Don't Survive Better Prompting** · main entry in [CoT controllability](cot-controllability.md#measuring-controllability)
 - ↗ **Monitorability evaluations and policy proposals** · main entry in [Outlook and policy](outlook-and-policy.md#governance-and-disclosure)
 - ↗ **Learning to Be Monitored: Causal Bounds and Intervention-Aware Post-Training Recipes for Chain-of-Thought Monitorability** · main entry in [Training for monitorability](training-for-monitorability.md#training-for-disclosure-and-legibility)
 - ↗ **Copied, Mixed or Computed? Testing Latent Intermediate Values with Minimal Pairs** · main entry in [White-box monitoring](white-box-monitoring.md#decoding-hidden-or-latent-reasoning)

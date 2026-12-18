@@ -4,11 +4,11 @@
 
 Will CoT monitoring stay useful, and what should developers and policymakers do?
 
-**16 papers** on this page, plus 20 cross-listed from other pages (↗). Newest first within each group.
+**17 papers** on this page, plus 20 cross-listed from other pages (↗). Newest first within each group.
 
 **Badges:** ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) · source links (arXiv, OpenReview, web) · ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg) tangential to this theme · ↗ main entry on another page.
 
-**Groups:** [Positions and research agendas](#positions-and-research-agendas) (10) · [Trends in monitorability](#trends-in-monitorability) (2) · [Governance and disclosure](#governance-and-disclosure) (4)
+**Groups:** [Positions and research agendas](#positions-and-research-agendas) (10) · [Trends in monitorability](#trends-in-monitorability) (2) · [Governance and disclosure](#governance-and-disclosure) (5)
 
 [← All themes](../README.md)
 
@@ -100,6 +100,11 @@ Will CoT monitoring stay useful, and what should developers and policymakers do?
 
 
 ## Governance and disclosure
+
+- **Scheming Assessments: Apollo Research's Embedded Evaluations Program**  
+  [![link](https://img.shields.io/badge/link-LessWrong-0f766e.svg)](https://www.lesswrong.com/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![venue](https://img.shields.io/badge/venue-LessWrong_/_Alignment_Forum-334155.svg) ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg)  
+  Marius Hobbhahn · 2026-12-12 · `hobbhahn2026scheming`  
+  Describes Apollo Research's embedded scheming-assessment program, which audits developers' training runs, evaluations and oversight, and red-teams the methods they rely on, such as CoT monitorability evaluations. Notes that much of the evidence depends on scheming-relevant reasoning being verbalized and legible in the CoT.
 
 - **Transparency Disclosures for Chain-of-Thought Monitorability**  
   [![arXiv](https://img.shields.io/badge/arXiv-2611.13873-b31b1b.svg)](https://arxiv.org/abs/2611.13873) [![alphaXiv](https://img.shields.io/badge/alphaXiv-overview-4b5563.svg)](https://www.alphaxiv.org/overview/2611.13873) ![type](https://img.shields.io/badge/type-paper-2563eb.svg)  

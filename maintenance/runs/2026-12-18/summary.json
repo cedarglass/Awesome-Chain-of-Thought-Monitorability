@@ -1,0 +1,43 @@
+{
+ "added": 22,
+ "excluded": 60,
+ "by_theme": {
+  "causal-dependence": 1,
+  "cot-controllability": 1,
+  "evasion": 1,
+  "factor-disclosure": 2,
+  "metric-validity": 1,
+  "monitor-failures": 1,
+  "monitoring-awareness": 2,
+  "monitoring-effectiveness": 3,
+  "outlook-and-policy": 1,
+  "prompt-framing": 1,
+  "reasoning-outside-cot": 4,
+  "self-reports": 2,
+  "training-effects": 2
+ },
+ "added_titles": [
+  "To Fool a Judge, Fool Yourself: CoT and White-Box Monitors Can Miss Biases Learned via RL with LLM Judges (training-effects)",
+  "Keep in mind: Can LLMs imagine object relations without speaking? (reasoning-outside-cot)",
+  "Structural Limits of Parallel Search in Continuous Chain-of-Thought (reasoning-outside-cot)",
+  "Malicious Thoughts: Compiling Malware into Language Models without Training (evasion)",
+  "Measurable planning signals rarely govern action in chain-of-thought language agents (factor-disclosure)",
+  "Deep Latent State Propagation for Autoregressive Transformers (reasoning-outside-cot)",
+  "Language Models Reject Claims Made in Their Own Explanations (self-reports)",
+  "How Synthetic Sounds Steer Chain-of-Thought in Large Audio-Language Models (prompt-framing)",
+  "When Linguistic Annotations Hurt Downstream MT: Causal Evidence from Interlinear Glossed Bribri (causal-dependence)",
+  "Cited, but Not Heard: Counterfactual Self-Explanations for Interpretable Spoken Language Assessment (self-reports)",
+  "Rethinking Latent Reasoning Methods: Latent Reasoning LLMs Have Not Taken Advantage of Token Continuity (reasoning-outside-cot)",
+  "Open-sourcing replications of 12 system card alignment evaluations (monitoring-awareness)",
+  "Interventions to reduce reward hacking: promises help, deals don't (factor-disclosure)",
+  "Dissociated Reasoning: RL Can Make a Model's Answer Contradict Its Own Chain of Thought (training-effects)",
+  "CoT Controllability Findings Don't Survive Better Prompting (cot-controllability)",
+  "No Neuralese Needed: Monitors Ignore Misalignment in Plain English (monitor-failures)",
+  "Scheming Assessments: Apollo Research's Embedded Evaluations Program (outlook-and-policy)",
+  "GPT-6.3 Astra System Card: Alignment and Monitorability (Sections 4.1.3 and 4.2) (monitoring-effectiveness)",
+  "Active concealment of information (monitoring-effectiveness)",
+  "Training on Friendly Update-Aware Reasoning Can Generalize to Covert Goal-Guarding (monitoring-awareness)",
+  "GPT-6.2 Astra and Sol System Card: Alignment and Monitorability (Sections 4.1.6 and 4.2) (monitoring-effectiveness)",
+  "Necessary but Not Sufficient: Auditing Same-Answer Counterfactuals for Chain-of-Thought Faithfulness (metric-validity)"
+ ]
+}

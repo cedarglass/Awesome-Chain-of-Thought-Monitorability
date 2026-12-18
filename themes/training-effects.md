@@ -4,17 +4,27 @@
 
 How do existing training objectives change the CoT?
 
-**32 papers** on this page, plus 39 cross-listed from other pages (↗). Newest first within each group.
+**34 papers** on this page, plus 40 cross-listed from other pages (↗). Newest first within each group.
 
 **Badges:** ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) · source links (arXiv, OpenReview, web) · ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg) tangential to this theme · ↗ main entry on another page.
 
-**Groups:** [Outcome-based RL](#outcome-based-rl) (13) · [Training against monitors and CoT pressure](#training-against-monitors-and-cot-pressure) (12) · [Length pressure and compression](#length-pressure-and-compression) (3) · [Distillation and supervised fine-tuning](#distillation-and-supervised-fine-tuning) (2) · [Preference optimization and other post-training stages](#preference-optimization-and-other-post-training-stages) (2)
+**Groups:** [Outcome-based RL](#outcome-based-rl) (15) · [Training against monitors and CoT pressure](#training-against-monitors-and-cot-pressure) (12) · [Length pressure and compression](#length-pressure-and-compression) (3) · [Distillation and supervised fine-tuning](#distillation-and-supervised-fine-tuning) (2) · [Preference optimization and other post-training stages](#preference-optimization-and-other-post-training-stages) (2)
 
 [← All themes](../README.md)
 
 ---
 
 ## Outcome-based RL
+
+- **To Fool a Judge, Fool Yourself: CoT and White-Box Monitors Can Miss Biases Learned via RL with LLM Judges**  
+  [![arXiv](https://img.shields.io/badge/arXiv-2612.29341-b31b1b.svg)](https://arxiv.org/abs/2612.29341) [![alphaXiv](https://img.shields.io/badge/alphaXiv-overview-4b5563.svg)](https://www.alphaxiv.org/overview/2612.29341) ![type](https://img.shields.io/badge/type-paper-2563eb.svg)  
+  Adam Karvonen et al. · 2026-12-17 · `karvonen2026fool`  
+  Trains models with RL to favour biased answers, with or without an LLM judge that grades the explanation but not the CoT. Most runs do not verbalize the bias in their CoT; judge-trained models learn motivated reasoning, and white-box auditing tools that flag most no-judge runs miss all but one judge-trained run.
+
+- **Dissociated Reasoning: RL Can Make a Model's Answer Contradict Its Own Chain of Thought**  
+  [![link](https://img.shields.io/badge/link-LessWrong-0f766e.svg)](https://www.lesswrong.com/posts/YRPpy5X5ABMF3QAGY/dissociated-reasoning-rl-can-make-a-model-s-answer-1) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![venue](https://img.shields.io/badge/venue-LessWrong-334155.svg)  
+  chrisge, alessandromorosini · 2026-12-14 · `chrisge2026dissociated`  
+  Reports 'dissociated reasoning', where after RL a model's final answer contradicts the conclusion of its own CoT, and traces it to the KL penalty pulling the reasoning toward the base model's prior until the answer is computed on the end-of-thinking token alone. Dropping the KL penalty for GRPO groups whose rollouts all get the same reward prevents it.
 
 - **RLVR Makes Agents Win More, but Not Necessarily Reason More Reliably**  
   [![arXiv](https://img.shields.io/badge/arXiv-2612.06002-b31b1b.svg)](https://arxiv.org/abs/2612.06002) [![alphaXiv](https://img.shields.io/badge/alphaXiv-overview-4b5563.svg)](https://www.alphaxiv.org/overview/2612.06002) ![type](https://img.shields.io/badge/type-paper-2563eb.svg)  
@@ -218,6 +228,7 @@ How do existing training objectives change the CoT?
   CoTs generated with the gold answer shown rationalize backward from it and state it early. Students trained on them do much worse on verifiable math and code than students trained on answer-blind chains, and correctness filters cannot catch the problem.
 
 
+- ↗ **Training on Friendly Update-Aware Reasoning Can Generalize to Covert Goal-Guarding** · main entry in [Evaluation and monitoring awareness](monitoring-awareness.md#dispositions-toward-oversight)
 - ↗ **Controllable Chains of Thought Can Reveal Less, Even Without Evasion Training** · main entry in [CoT controllability](cot-controllability.md#controllability-and-monitorability)
 - ↗ **Correct Answers, Invalid Traces: What Verifiable Grade-School Math Reveals About Chain-of-Thought Traces** · main entry in [Causal dependence](causal-dependence.md#how-much-the-answer-depends-on-the-cot)
 - ↗ **Beyond Semantics: The Unreasonable Effectiveness of Reasonless Intermediate Tokens** · main entry in [Reasoning outside the CoT](reasoning-outside-cot.md#filler-tokens-and-uninformative-intermediate-tokens)

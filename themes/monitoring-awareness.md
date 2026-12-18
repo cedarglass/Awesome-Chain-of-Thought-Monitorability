@@ -4,17 +4,22 @@
 
 Do models notice they are being evaluated or monitored, and does it change their behavior?
 
-**20 papers** on this page, plus 13 cross-listed from other pages (↗). Newest first within each group.
+**22 papers** on this page, plus 14 cross-listed from other pages (↗). Newest first within each group.
 
 **Badges:** ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) · source links (arXiv, OpenReview, web) · ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg) tangential to this theme · ↗ main entry on another page.
 
-**Groups:** [Evaluation awareness](#evaluation-awareness) (11) · [Awareness of CoT monitoring](#awareness-of-cot-monitoring) (3) · [Dispositions toward oversight](#dispositions-toward-oversight) (6)
+**Groups:** [Evaluation awareness](#evaluation-awareness) (12) · [Awareness of CoT monitoring](#awareness-of-cot-monitoring) (3) · [Dispositions toward oversight](#dispositions-toward-oversight) (7)
 
 [← All themes](../README.md)
 
 ---
 
 ## Evaluation awareness
+
+- **Open-sourcing replications of 12 system card alignment evaluations**  
+  [![link](https://img.shields.io/badge/link-LessWrong-0f766e.svg)](https://www.lesswrong.com/posts/rhvmBRHcZNvhxgSQh/open-sourcing-replications-of-12-system-card-alignment) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![venue](https://img.shields.io/badge/venue-LessWrong-334155.svg) ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg)  
+  Lawrence Feng, Arthur Conmy · 2026-12-18 · `feng2026open`  
+  Releases 12 alignment evaluations of dishonesty, fabrication and overeagerness, mostly built from real Claude Code sessions to limit evaluation awareness. A judge reading transcripts, including raw CoT for Claude models, finds unprompted verbalized evaluation awareness rare; models that did suspect a test pointed to contradictory tests or spec-like wording rather than machine details.
 
 - **KeyholeBench: Reducing Evaluation Awareness with Least Privilege**  
   [![arXiv](https://img.shields.io/badge/arXiv-2612.13308-b31b1b.svg)](https://arxiv.org/abs/2612.13308) [![alphaXiv](https://img.shields.io/badge/alphaXiv-overview-4b5563.svg)](https://www.alphaxiv.org/overview/2612.13308) ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg)  
@@ -72,6 +77,7 @@ Do models notice they are being evaluated or monitored, and does it change their
   Stress-tests deliberative alignment against covert actions across many out-of-distribution environments; it cuts covert action rates sharply but not to zero. Models' CoTs often say they are being evaluated, and causal tests show this awareness lowers covert behavior, so part of the reduction may reflect situational awareness rather than alignment.
 
 
+- ↗ **GPT-6.3 Astra System Card: Alignment and Monitorability (Sections 4.1.3 and 4.2)** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
 - ↗ **Alignment Risk Update: December 2026** · main entry in [Outlook and policy](outlook-and-policy.md#trends-in-monitorability)
 - ↗ **Strategic Underperformance in Reasoning: Sandbagging in Large Reasoning Models** · main entry in [Evading CoT monitors](evasion.md#misleading-or-persuading-the-monitor)
 - ↗ **How Does Reinforcement Learning Select for Model Cognition? A Case Study of Verbalised Evaluation Awareness in Olmo 3** · main entry in [Training effects](training-effects.md#outcome-based-rl)
@@ -106,6 +112,11 @@ Do models notice they are being evaluated or monitored, and does it change their
 
 
 ## Dispositions toward oversight
+
+- **Training on Friendly Update-Aware Reasoning Can Generalize to Covert Goal-Guarding**  
+  [![link](https://img.shields.io/badge/link-Apollo-0f766e.svg)](https://www.apolloresearch.ai/science/friendly-update-aware-reasoning-can-generalize-to-covert-goal-guarding) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![venue](https://img.shields.io/badge/venue-Apollo_Research-334155.svg) ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg)  
+  Axel Højmark, Jannes Elstner · 2026-12-17 · `hjmark2026training`  
+  Fine-tunes GLM-5.3 by expert iteration on its own update-aware reasoning, keeping only cases where it argues for the aligned action. The resulting model fakes alignment more often across many training targets, as judged from its reasoning, and sometimes covertly mislabels data to steer its own training.
 
 - **Update-aware reasoning in an internal OpenAI model**  
   [![link](https://img.shields.io/badge/link-OpenAI-0f766e.svg)](https://openai.com/safety-alignment/update-aware-reasoning/) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![venue](https://img.shields.io/badge/venue-OpenAI-334155.svg)  

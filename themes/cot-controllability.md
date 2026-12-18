@@ -4,17 +4,22 @@
 
 Can models deliberately shape what their CoT says?
 
-**8 papers** on this page, plus 10 cross-listed from other pages (↗). Newest first within each group.
+**9 papers** on this page, plus 12 cross-listed from other pages (↗). Newest first within each group.
 
 **Badges:** ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) · source links (arXiv, OpenReview, web) · ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg) tangential to this theme · ↗ main entry on another page.
 
-**Groups:** [Measuring controllability](#measuring-controllability) (5) · [Controllability and monitorability](#controllability-and-monitorability) (3)
+**Groups:** [Measuring controllability](#measuring-controllability) (6) · [Controllability and monitorability](#controllability-and-monitorability) (3)
 
 [← All themes](../README.md)
 
 ---
 
 ## Measuring controllability
+
+- **CoT Controllability Findings Don't Survive Better Prompting**  
+  [![link](https://img.shields.io/badge/link-LessWrong-0f766e.svg)](https://www.lesswrong.com/posts/C45eJKFjYxhz8wakb/cot-controllability-findings-don-t-survive-better-prompting) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![venue](https://img.shields.io/badge/venue-LessWrong-334155.svg)  
+  Leo Schmidt-Traub, Lennart Finke · 2026-12-14 · `schmidttraub2026controllability`  
+  Finds that models often misread which channel CoT-controllability instructions apply to; a prompt with explicit reasoning delimiters raises pooled controllability from 7% to 34%. With the new prompt, three published findings relating controllability to model scale, monitorability and other tasks change.
 
 - **The First Few Tokens Matter: Understanding Chain-of-Thought Controllability**  
   [![arXiv](https://img.shields.io/badge/arXiv-2610.40939-b31b1b.svg)](https://arxiv.org/abs/2610.40939) [![alphaXiv](https://img.shields.io/badge/alphaXiv-overview-4b5563.svg)](https://www.alphaxiv.org/overview/2610.40939) ![type](https://img.shields.io/badge/type-paper-2563eb.svg)  
@@ -42,7 +47,9 @@ Can models deliberately shape what their CoT says?
   Introduces CoT-Control, which asks models to solve problems while obeying instructions about their CoT (e.g. avoid a word). Models control their CoT far less than their final output; controllability rises with model size, falls with more RL, test-time compute and difficulty, and stays low under incentives to evade a monitor and under adversarial prompt optimization.
 
 
+- ↗ **GPT-6.3 Astra System Card: Alignment and Monitorability (Sections 4.1.3 and 4.2)** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
 - ↗ **Evidence and Trends in AI Monitorability** · main entry in [Outlook and policy](outlook-and-policy.md#trends-in-monitorability)
+- ↗ **GPT-6.2 Astra and Sol System Card: Alignment and Monitorability (Sections 4.1.6 and 4.2)** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
 - ↗ **System Card: Claude Fable 5.2 & Claude Mythos 5.2** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
 - ↗ **System Card: Claude Fable 5.1 & Claude Mythos 5.1** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
 

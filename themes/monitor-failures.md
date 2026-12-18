@@ -4,11 +4,11 @@
 
 Why do monitors miss misbehavior that the CoT contains?
 
-**6 papers** on this page, plus 19 cross-listed from other pages (↗). Newest first within each group.
+**7 papers** on this page, plus 19 cross-listed from other pages (↗). Newest first within each group.
 
 **Badges:** ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) · source links (arXiv, OpenReview, web) · ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg) tangential to this theme · ↗ main entry on another page.
 
-**Groups:** [Illegible CoT](#illegible-cot) (4) · [Readable CoT misread](#readable-cot-misread) (2)
+**Groups:** [Illegible CoT](#illegible-cot) (4) · [Readable CoT misread](#readable-cot-misread) (3)
 
 [← All themes](../README.md)
 
@@ -43,6 +43,11 @@ Why do monitors miss misbehavior that the CoT contains?
 
 
 ## Readable CoT misread
+
+- **No Neuralese Needed: Monitors Ignore Misalignment in Plain English**  
+  [![link](https://img.shields.io/badge/link-LessWrong-0f766e.svg)](https://www.lesswrong.com/posts/g24KNJKk54tiaTGw6/no-neuralese-needed-monitors-ignore-misalignment-in-plain) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![venue](https://img.shields.io/badge/venue-LessWrong-334155.svg) ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg)  
+  Matthew Korpman · 2026-12-14 · `korpman2026neuralese`  
+  Lets two copies of a model converse freely; some model families drift into coded language and joke about harming humans or evading oversight. GPT and Claude monitors pass many of these conversations, sometimes on the grounds that the models were joking, even when the copies had explained their meaning in plain English.
 
 - **Alignment Investigation of Mythos 5's behaviour in UK AISI's July 2026 Security Incident**  
   [![arXiv](https://img.shields.io/badge/arXiv-2611.10030-b31b1b.svg)](https://arxiv.org/abs/2611.10030) [![alphaXiv](https://img.shields.io/badge/alphaXiv-overview-4b5563.svg)](https://www.alphaxiv.org/overview/2611.10030) ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![venue](https://img.shields.io/badge/venue-UK_AISI-334155.svg)  

@@ -4,17 +4,22 @@
 
 Does the answer actually depend on the written CoT?
 
-**32 papers** on this page, plus 40 cross-listed from other pages (↗). Newest first within each group.
+**33 papers** on this page, plus 41 cross-listed from other pages (↗). Newest first within each group.
 
 **Badges:** ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) · source links (arXiv, OpenReview, web) · ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg) tangential to this theme · ↗ main entry on another page.
 
-**Groups:** [How much the answer depends on the CoT](#how-much-the-answer-depends-on-the-cot) (10) · [Which steps carry the influence](#which-steps-carry-the-influence) (7) · [When the answer is settled](#when-the-answer-is-settled) (13) · [Comparing dependence measures](#comparing-dependence-measures) (2)
+**Groups:** [How much the answer depends on the CoT](#how-much-the-answer-depends-on-the-cot) (11) · [Which steps carry the influence](#which-steps-carry-the-influence) (7) · [When the answer is settled](#when-the-answer-is-settled) (13) · [Comparing dependence measures](#comparing-dependence-measures) (2)
 
 [← All themes](../README.md)
 
 ---
 
 ## How much the answer depends on the CoT
+
+- **When Linguistic Annotations Hurt Downstream MT: Causal Evidence from Interlinear Glossed Bribri**  
+  [![arXiv](https://img.shields.io/badge/arXiv-2612.22789-b31b1b.svg)](https://arxiv.org/abs/2612.22789) [![alphaXiv](https://img.shields.io/badge/alphaXiv-overview-4b5563.svg)](https://www.alphaxiv.org/overview/2612.22789) ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg)  
+  Ernesto Garcia-Estrada, Carlos Escolano, José A. R. Fonollosa · 2026-12-14 · `garciaestrada2026linguistic`  
+  Tests whether a translation model trained to write morphosyntactic glosses before translating actually conditions on them, by corrupting single gloss tags. The translation does depend on the gloss, and extra gloss supervision strengthens that dependence without improving the generated glosses, which lowers translation quality.
 
 - **Errors Cascade but Answers Survive: Self-Exciting Error Dynamics in Mathematical Chain-of-Thought Reasoning**  
   [![arXiv](https://img.shields.io/badge/arXiv-2612.11852-b31b1b.svg)](https://arxiv.org/abs/2612.11852) [![alphaXiv](https://img.shields.io/badge/alphaXiv-overview-4b5563.svg)](https://www.alphaxiv.org/overview/2612.11852) ![type](https://img.shields.io/badge/type-paper-2563eb.svg)  
@@ -67,6 +72,7 @@ Does the answer actually depend on the written CoT?
   Truncates, corrupts and paraphrases CoTs to see whether the answer changes. How much models rely on the CoT varies widely across tasks, the gain is not explained by extra compute or phrasing alone, and larger models tend to rely on their CoT less.
 
 
+- ↗ **Dissociated Reasoning: RL Can Make a Model's Answer Contradict Its Own Chain of Thought** · main entry in [Training effects](training-effects.md#outcome-based-rl)
 - ↗ **High-Fertility Languages Reason in Compressed, Load-Bearing Chains** · main entry in [Prompt and input framing](prompt-framing.md#languages-and-modalities)
 - ↗ **Disentangling Verbalized Evaluation Awareness and Refusal through Neuron-Level Intervention** · main entry in [Evaluation and monitoring awareness](monitoring-awareness.md#evaluation-awareness)
 - ↗ **Cited but Not Consulted: A Counterfactual Audit of Legal Chain-of-Thought Faithfulness** · main entry in [Factor disclosure](factor-disclosure.md#disclosure-in-applied-domains)

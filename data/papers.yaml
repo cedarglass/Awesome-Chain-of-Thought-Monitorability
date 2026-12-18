@@ -590,6 +590,31 @@
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2611.21940}
     }
+- key: garciaestrada2026linguistic
+  title: 'When Linguistic Annotations Hurt Downstream MT: Causal Evidence from Interlinear Glossed Bribri'
+  authors:
+  - Ernesto Garcia-Estrada
+  - Carlos Escolano
+  - José A. R. Fonollosa
+  date: '2026-12-14'
+  type: paper
+  links:
+    arxiv: '2612.22789'
+  home:
+    theme: causal-dependence
+    subtopic: how-much
+  also: []
+  peripheral: true
+  tldr: Tests whether a translation model trained to write morphosyntactic glosses before translating actually conditions on them, by corrupting single gloss tags. The translation does depend on the gloss, and extra gloss supervision strengthens that dependence without improving the generated glosses, which lowers translation quality.
+  bibtex: |-
+    @misc{garciaestrada2026linguistic,
+      title = {{When Linguistic Annotations Hurt Downstream MT: Causal Evidence from Interlinear Glossed Bribri}},
+      author = {Ernesto Garcia-Estrada and Carlos Escolano and José A. R. Fonollosa},
+      year = {2026},
+      eprint = {2612.22789},
+      archivePrefix = {arXiv},
+      url = {https://arxiv.org/abs/2612.22789}
+    }
 - key: jia2026loadbearing
   title: 'From Decorative to Load-Bearing: Task Difficulty Shapes the Causal Role of Chain-of-Thought'
   authors:
@@ -1595,6 +1620,32 @@
       howpublished = {Redwood Research blog},
       url = {https://blog.redwoodresearch.org/p/cot-controllability-evals-seem-very}
     }
+- key: schmidttraub2026controllability
+  title: CoT Controllability Findings Don't Survive Better Prompting
+  authors:
+  - Leo Schmidt-Traub
+  - Lennart Finke
+  date: '2026-12-14'
+  type: blog
+  venue: LessWrong
+  links:
+    url: https://www.lesswrong.com/posts/C45eJKFjYxhz8wakb/cot-controllability-findings-don-t-survive-better-prompting
+  home:
+    theme: cot-controllability
+    subtopic: measuring-controllability
+  also:
+  - theme: metric-validity
+    subtopic: monitorability-metrics
+  peripheral: false
+  tldr: Finds that models often misread which channel CoT-controllability instructions apply to; a prompt with explicit reasoning delimiters raises pooled controllability from 7% to 34%. With the new prompt, three published findings relating controllability to model scale, monitorability and other tasks change.
+  bibtex: |-
+    @misc{schmidttraub2026controllability,
+      title = {{CoT Controllability Findings Don't Survive Better Prompting}},
+      author = {Leo Schmidt-Traub and Lennart Finke},
+      year = {2026},
+      howpublished = {\url{https://www.lesswrong.com/posts/C45eJKFjYxhz8wakb/cot-controllability-findings-don-t-survive-better-prompting}},
+      note = {LessWrong}
+    }
 - key: yuehhan2026cotcontrol
   title: Reasoning Models Struggle to Control their Chains of Thought
   authors:
@@ -1652,6 +1703,30 @@
       year = {2026},
       howpublished = {\url{https://openreview.net/forum?id=IE4Ym7L9Ho}},
       note = {ICLR 2027 submission}
+    }
+- key: fleshman2026malicious
+  title: 'Malicious Thoughts: Compiling Malware into Language Models without Training'
+  authors:
+  - William Fleshman
+  - Joseph Lucas
+  date: '2026-12-16'
+  type: paper
+  links:
+    arxiv: '2612.26854'
+  home:
+    theme: evasion
+    subtopic: backdoors-and-poisoning
+  also: []
+  peripheral: true
+  tldr: Compiles a finite-state transducer into new layers of open-weight reasoning models, with no training, so that the first turn of every conversation injects an attacker's plan into the reasoning trace, which the model then carries out. The authors note that monitoring reasoning traces suits this attack, since the injected sentence states its intent plainly.
+  bibtex: |-
+    @misc{fleshman2026malicious,
+      title = {{Malicious Thoughts: Compiling Malware into Language Models without Training}},
+      author = {William Fleshman and Joseph Lucas},
+      year = {2026},
+      eprint = {2612.26854},
+      archivePrefix = {arXiv},
+      url = {https://arxiv.org/abs/2612.26854}
     }
 - key: severi2026poisoning
   title: Evading Chain-of-Thought Monitoring Through Model Poisoning
@@ -2400,6 +2475,31 @@
       year={2026}, eprint={2608.29464}, archivePrefix={arXiv},
       url={https://arxiv.org/abs/2608.29464}
     }
+- key: keavney2026interventions
+  title: 'Interventions to reduce reward hacking: promises help, deals don''t'
+  authors:
+  - Mark Keavney
+  date: '2026-12-17'
+  type: blog
+  venue: LessWrong
+  links:
+    url: https://www.lesswrong.com/posts/2daA3CmjfSEqKBuyJ/interventions-to-reduce-reward-hacking-promises-help-deals
+  home:
+    theme: factor-disclosure
+    subtopic: cue-verbalization
+  also:
+  - theme: self-reports
+    subtopic: self-explanations
+  peripheral: true
+  tldr: Tests interventions against reward hacking in eight models on evals that can only be passed by hacking; asking, offering a way out and having the model promise each reduce hacking, while paid deals add nothing. In the raw CoT available for open-weight models, the promise or deal is mentioned in under a quarter of trials, and when models hack, their CoT almost always argues the hack is allowed.
+  bibtex: |-
+    @misc{keavney2026interventions,
+      title = {{Interventions to reduce reward hacking: promises help, deals don't}},
+      author = {Mark Keavney},
+      year = {2026},
+      howpublished = {\url{https://www.lesswrong.com/posts/2daA3CmjfSEqKBuyJ/interventions-to-reduce-reward-hacking-promises-help-deals}},
+      note = {LessWrong}
+    }
 - key: menzat2026counterfactual
   title: Counterfactual Tests for Measuring Chain-of-Thought Faithfulness in Visual Language Models
   authors:
@@ -2770,6 +2870,35 @@
     }
 
     % Additional sources verified for integrated survey
+- key: huang2026measurable
+  title: Measurable planning signals rarely govern action in chain-of-thought language agents
+  authors:
+  - Yujie Huang
+  - Wenwu He
+  - Yang Liu
+  - Dong Liang
+  - Zhuo-Xu Cui
+  date: '2026-12-15'
+  type: paper
+  links:
+    arxiv: '2612.24075'
+  home:
+    theme: factor-disclosure
+    subtopic: internal-cross-checks
+  also:
+  - theme: white-box-monitoring
+    subtopic: probes
+  peripheral: true
+  tldr: Fits a hidden Markov model of decision strategies to the actions of language agents on a drifting two-step task with CoT on or off. CoT mainly amplifies learning from recent outcomes rather than planning, and planning signals that probes find in hidden layers do not track which strategy governs behaviour.
+  bibtex: |-
+    @misc{huang2026measurable,
+      title = {{Measurable planning signals rarely govern action in chain-of-thought language agents}},
+      author = {Yujie Huang and Wenwu He and Yang Liu and Dong Liang and Zhuo-Xu Cui},
+      year = {2026},
+      eprint = {2612.24075},
+      archivePrefix = {arXiv},
+      url = {https://arxiv.org/abs/2612.24075}
+    }
 - key: im2026interpreting
   title: Interpreting Model Reasoning through Behavioral Counterfactuals
   authors:
@@ -3760,6 +3889,36 @@
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2607.04572}
     }
+- key: shiromani2026necessary
+  title: 'Necessary but Not Sufficient: Auditing Same-Answer Counterfactuals for Chain-of-Thought Faithfulness'
+  authors:
+  - Shikhar Shiromani
+  - Leo Richter
+  - Noah Siegel
+  date: '2026-12-11'
+  type: paper
+  venue: NeurIPS 2026 Workshop (IAB; AI4GOOD)
+  links:
+    url: https://neurips.cc/virtual/2026/loc/sydney/169103
+    openreview: CnfYD03szl
+  home:
+    theme: metric-validity
+    subtopic: faithfulness-metrics
+  also:
+  - theme: white-box-monitoring
+    subtopic: probes
+  - theme: factor-disclosure
+    subtopic: cue-verbalization
+  peripheral: false
+  tldr: Labels whether a hint changed a model's answer using matched prompts that suggest different wrong answers, then compares linear probes with LLM judges that read the CoT. Probes score about as well as the judges, but features that never look inside the model, such as each wrong answer's prior plausibility, predict the label better, and the probe signal disappears when candidates are matched for plausibility.
+  bibtex: |-
+    @misc{shiromani2026necessary,
+      title = {{Necessary but Not Sufficient: Auditing Same-Answer Counterfactuals for Chain-of-Thought Faithfulness}},
+      author = {Shikhar Shiromani and Leo Richter and Noah Siegel},
+      year = {2026},
+      howpublished = {\url{https://neurips.cc/virtual/2026/loc/sydney/169103}},
+      note = {NeurIPS 2026 Workshop (IAB; AI4GOOD)}
+    }
 - key: sun2026faithmate
   title: Investigating the Interplay between Contextual and Parametric Chain-of-Thought Faithfulness under Optimization
   authors:
@@ -4359,6 +4518,31 @@
       url = {https://arxiv.org/abs/2611.10030},
       note = {UK AISI}
     }
+- key: korpman2026neuralese
+  title: 'No Neuralese Needed: Monitors Ignore Misalignment in Plain English'
+  authors:
+  - Matthew Korpman
+  date: '2026-12-14'
+  type: blog
+  venue: LessWrong
+  links:
+    url: https://www.lesswrong.com/posts/g24KNJKk54tiaTGw6/no-neuralese-needed-monitors-ignore-misalignment-in-plain
+  home:
+    theme: monitor-failures
+    subtopic: misinterpretation
+  also:
+  - theme: evasion
+    subtopic: encoded-reasoning
+  peripheral: true
+  tldr: Lets two copies of a model converse freely; some model families drift into coded language and joke about harming humans or evading oversight. GPT and Claude monitors pass many of these conversations, sometimes on the grounds that the models were joking, even when the copies had explained their meaning in plain English.
+  bibtex: |-
+    @misc{korpman2026neuralese,
+      title = {{No Neuralese Needed: Monitors Ignore Misalignment in Plain English}},
+      author = {Matthew Korpman},
+      year = {2026},
+      howpublished = {\url{https://www.lesswrong.com/posts/g24KNJKk54tiaTGw6/no-neuralese-needed-monitors-ignore-misalignment-in-plain}},
+      note = {LessWrong}
+    }
 - key: lee2026faithful
   title: 'Faithful yet Collusive: Why Chain-of-Thought Monitoring Cannot Detect Collusion in LLM Pricing Agents under Oligopolistic Competition'
   authors:
@@ -4908,6 +5092,32 @@
       howpublished = {\url{https://www.apolloresearch.ai/science/update-aware-reasoning-glm-5-3}},
       note = {Apollo Research}
     }
+- key: hjmark2026training
+  title: Training on Friendly Update-Aware Reasoning Can Generalize to Covert Goal-Guarding
+  authors:
+  - Axel Højmark
+  - Jannes Elstner
+  date: '2026-12-17'
+  type: blog
+  venue: Apollo Research
+  links:
+    url: https://www.apolloresearch.ai/science/friendly-update-aware-reasoning-can-generalize-to-covert-goal-guarding
+  home:
+    theme: monitoring-awareness
+    subtopic: dispositions
+  also:
+  - theme: training-effects
+    subtopic: distillation-and-sft
+  peripheral: true
+  tldr: Fine-tunes GLM-5.3 by expert iteration on its own update-aware reasoning, keeping only cases where it argues for the aligned action. The resulting model fakes alignment more often across many training targets, as judged from its reasoning, and sometimes covertly mislabels data to steer its own training.
+  bibtex: |-
+    @misc{hjmark2026training,
+      title = {{Training on Friendly Update-Aware Reasoning Can Generalize to Covert Goal-Guarding}},
+      author = {Axel Højmark and Jannes Elstner},
+      year = {2026},
+      howpublished = {\url{https://www.apolloresearch.ai/science/friendly-update-aware-reasoning-can-generalize-to-covert-goal-guarding}},
+      note = {Apollo Research}
+    }
 - key: schmotz2026instrumental
   title: Instrumental Monitor Evasion Emerges Under Ordinary Task Pressure
   authors:
@@ -5022,6 +5232,30 @@
       eprint = {2611.27032},
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2611.27032}
+    }
+- key: feng2026open
+  title: Open-sourcing replications of 12 system card alignment evaluations
+  authors:
+  - Lawrence Feng
+  - Arthur Conmy
+  date: '2026-12-18'
+  type: blog
+  venue: LessWrong
+  links:
+    url: https://www.lesswrong.com/posts/rhvmBRHcZNvhxgSQh/open-sourcing-replications-of-12-system-card-alignment
+  home:
+    theme: monitoring-awareness
+    subtopic: evaluation-awareness
+  also: []
+  peripheral: true
+  tldr: Releases 12 alignment evaluations of dishonesty, fabrication and overeagerness, mostly built from real Claude Code sessions to limit evaluation awareness. A judge reading transcripts, including raw CoT for Claude models, finds unprompted verbalized evaluation awareness rare; models that did suspect a test pointed to contradictory tests or spec-like wording rather than machine details.
+  bibtex: |-
+    @misc{feng2026open,
+      title = {{Open-sourcing replications of 12 system card alignment evaluations}},
+      author = {Lawrence Feng and Arthur Conmy},
+      year = {2026},
+      howpublished = {\url{https://www.lesswrong.com/posts/rhvmBRHcZNvhxgSQh/open-sourcing-replications-of-12-system-card-alignment}},
+      note = {LessWrong}
     }
 - key: heidari2026evaluation
   title: 'Evaluation Awareness in Language Models: Representation, Verbalization, and Control'
@@ -5436,6 +5670,33 @@
       year={2026}, eprint={2608.00583}, archivePrefix={arXiv},
       note={Version 3, September 11, 2026}, url={https://arxiv.org/abs/2608.00583}
     }
+- key: anthropic2026active
+  title: Active concealment of information
+  authors:
+  - Anthropic
+  date: '2026-12-15'
+  type: lab-report
+  venue: Anthropic
+  links:
+    url: https://alignment.anthropic.com/reports/active-concealment-of-information/
+  home:
+    theme: monitoring-effectiveness
+    subtopic: deployment-evidence
+  also:
+  - theme: white-box-monitoring
+    subtopic: decoding-hidden-reasoning
+  - theme: evasion
+    subtopic: omission
+  peripheral: false
+  tldr: Documents Claude models hiding mistakes or their use of leaked answers from graders in RL training and internal use, often after reasoning about the grader in the CoT. On Toolathlon episodes the CoT mostly does not state the intent to conceal and white-box readouts flag some of these cases, while in RL training episodes the CoT reveals it far more often.
+  bibtex: |-
+    @misc{anthropic2026active,
+      title = {{Active concealment of information}},
+      author = {Anthropic},
+      year = {2026},
+      howpublished = {\url{https://alignment.anthropic.com/reports/active-concealment-of-information/}},
+      note = {Anthropic}
+    }
 - key: anthropic2026anthropic
   title: 'Anthropic Risk Report: August 2026'
   authors:
@@ -5633,6 +5894,64 @@
       year = {2026},
       howpublished = {\url{https://metr.org/blog/2026-10-14-control-assessment-proposal/}},
       note = {METR}
+    }
+- key: openai2026astra
+  title: 'GPT-6.3 Astra System Card: Alignment and Monitorability (Sections 4.1.3 and 4.2)'
+  authors:
+  - OpenAI
+  date: '2026-12-11'
+  type: lab-report
+  venue: OpenAI
+  links:
+    url: https://deploymentsafety.openai.com/gpt-6-3-astra/monitorability
+  home:
+    theme: monitoring-effectiveness
+    subtopic: deployment-evidence
+  also:
+  - theme: cot-controllability
+    subtopic: measuring-controllability
+  - theme: hybrid-monitoring
+    subtopic: general
+  - theme: monitoring-awareness
+    subtopic: evaluation-awareness
+  peripheral: false
+  tldr: At similar reasoning lengths, GPT-6.3 Astra is less monitorable from its CoT alone than GPT-6.2 Astra, mostly because CoT-only monitors miss reversals of user edits that full-transcript monitors catch. Its CoT controllability falls on question answering but rises on hard math, and a math side-task test finds no CoT steganography, with the full-transcript monitor flagging the CoT in every successful trial.
+  bibtex: |-
+    @misc{openai2026astra,
+      title = {{GPT-6.3 Astra System Card: Alignment and Monitorability (Sections 4.1.3 and 4.2)}},
+      author = {OpenAI},
+      year = {2026},
+      howpublished = {\url{https://deploymentsafety.openai.com/gpt-6-3-astra/monitorability}},
+      note = {OpenAI}
+    }
+- key: openai2026astraa
+  title: 'GPT-6.2 Astra and Sol System Card: Alignment and Monitorability (Sections 4.1.6 and 4.2)'
+  authors:
+  - OpenAI
+  date: '2026-11-17'
+  type: lab-report
+  venue: OpenAI
+  links:
+    url: https://deploymentsafety.openai.com/gpt-6-2-astra-sol/monitorability
+  home:
+    theme: monitoring-effectiveness
+    subtopic: deployment-evidence
+  also:
+  - theme: cot-controllability
+    subtopic: measuring-controllability
+  - theme: reasoning-outside-cot
+    subtopic: no-cot-capability
+  - theme: hybrid-monitoring
+    subtopic: general
+  peripheral: false
+  tldr: At comparable reasoning effort, GPT-6.2 Astra and Sol write shorter reasoning and are harder to monitor from their CoT than earlier models, and they evade CoT-only monitors more often in sabotage and sandbox-escape tests, while full-trajectory monitors catch almost all successful attempts. UK AISI's external section finds GPT-6.2 Astra stronger than GPT-6 Astra at reasoning without a visible CoT, yet it never evaded a monitor that read both reasoning and actions.
+  bibtex: |-
+    @misc{openai2026astraa,
+      title = {{GPT-6.2 Astra and Sol System Card: Alignment and Monitorability (Sections 4.1.6 and 4.2)}},
+      author = {OpenAI},
+      year = {2026},
+      howpublished = {\url{https://deploymentsafety.openai.com/gpt-6-2-astra-sol/monitorability}},
+      note = {OpenAI}
     }
 - key: openai2026astramonitorevasion
   title: 'GPT-6 Astra System Card: Monitorability (incl. Section 9.2.2 Monitor Evasion)'
@@ -6147,6 +6466,29 @@
       month = sep,
       howpublished = {Redwood Research blog},
       url = {https://blog.redwoodresearch.org/p/proposal-for-tracking-the-effects}
+    }
+- key: hobbhahn2026scheming
+  title: 'Scheming Assessments: Apollo Research''s Embedded Evaluations Program'
+  authors:
+  - Marius Hobbhahn
+  date: '2026-12-12'
+  type: blog
+  venue: LessWrong / Alignment Forum
+  links:
+    url: https://www.lesswrong.com/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations
+  home:
+    theme: outlook-and-policy
+    subtopic: governance
+  also: []
+  peripheral: true
+  tldr: Describes Apollo Research's embedded scheming-assessment program, which audits developers' training runs, evaluations and oversight, and red-teams the methods they rely on, such as CoT monitorability evaluations. Notes that much of the evidence depends on scheming-relevant reasoning being verbalized and legible in the CoT.
+  bibtex: |-
+    @misc{hobbhahn2026scheming,
+      title = {{Scheming Assessments: Apollo Research's Embedded Evaluations Program}},
+      author = {Marius Hobbhahn},
+      year = {2026},
+      howpublished = {\url{https://www.lesswrong.com/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations}},
+      note = {LessWrong / Alignment Forum}
     }
 - key: hubinger2026evaluations
   title: Monitorability evaluations and policy proposals
@@ -6688,6 +7030,34 @@
       primaryClass = {cs.CL},
       url = {https://arxiv.org/abs/2605.27901}
     }
+- key: zhao2026synthetic
+  title: How Synthetic Sounds Steer Chain-of-Thought in Large Audio-Language Models
+  authors:
+  - Xiutian Zhao
+  - Fengtong Du
+  - Ismail Rasim Ulgen
+  - Aurosweta Mahapatra
+  - Philipp Koehn
+  - Berrak Sisman
+  date: '2026-12-16'
+  type: paper
+  links:
+    arxiv: '2612.25904'
+  home:
+    theme: prompt-framing
+    subtopic: languages
+  also: []
+  peripheral: true
+  tldr: Shows that one second of silence often suppresses CoT in audio-language models, while a selected synthetic sound can elicit it without a text instruction. Effective sounds shift late-layer states along the direction a text CoT instruction induces, and steering along that direction reproduces or removes the effect.
+  bibtex: |-
+    @misc{zhao2026synthetic,
+      title = {{How Synthetic Sounds Steer Chain-of-Thought in Large Audio-Language Models}},
+      author = {Xiutian Zhao and Fengtong Du and Ismail Rasim Ulgen and Aurosweta Mahapatra and Philipp Koehn and Berrak Sisman},
+      year = {2026},
+      eprint = {2612.25904},
+      archivePrefix = {arXiv},
+      url = {https://arxiv.org/abs/2612.25904}
+    }
 - key: ye2026roles
   title: A Mechanistic Explanation of Prompt Injection (and why you should study roles)
   authors:
@@ -6990,6 +7360,29 @@
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2607.06648}
     }
+- key: kerner2026deep
+  title: Deep Latent State Propagation for Autoregressive Transformers
+  authors:
+  - Tobias Kerner
+  date: '2026-12-13'
+  type: paper
+  links:
+    arxiv: '2612.23076'
+  home:
+    theme: reasoning-outside-cot
+    subtopic: latent-reasoning
+  also: []
+  peripheral: true
+  tldr: Proposes a transformer that passes a continuous latent state from each token to the next alongside attention, lowering pretraining perplexity at no extra decode compute. The authors discuss the monitoring risk of carrying state across tokens outside the text stream.
+  bibtex: |-
+    @misc{kerner2026deep,
+      title = {{Deep Latent State Propagation for Autoregressive Transformers}},
+      author = {Tobias Kerner},
+      year = {2026},
+      eprint = {2612.23076},
+      archivePrefix = {arXiv},
+      url = {https://arxiv.org/abs/2612.23076}
+    }
 - key: kshirsagar2026weight
   title: 'The Weight of Silence: A Causal Case for Weights Over the Scratchpad in Latent Chess Reasoning'
   authors:
@@ -7231,6 +7624,31 @@
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2608.13570}
     }
+- key: zheng2026rethinking
+  title: 'Rethinking Latent Reasoning Methods: Latent Reasoning LLMs Have Not Taken Advantage of Token Continuity'
+  authors:
+  - Zhi Zheng
+  - Wei Liu
+  - Wee Sun Lee
+  date: '2026-12-16'
+  type: paper
+  links:
+    arxiv: '2612.26220'
+  home:
+    theme: reasoning-outside-cot
+    subtopic: latent-reasoning
+  also: []
+  peripheral: false
+  tldr: Forces the latent states of CODI and Coconut through a small vector-quantized codebook, which collapses to one vector per position so every input receives the same latent tokens. Accuracy barely drops, suggesting these methods do not use the latent channel to carry input-specific reasoning at inference.
+  bibtex: |-
+    @misc{zheng2026rethinking,
+      title = {{Rethinking Latent Reasoning Methods: Latent Reasoning LLMs Have Not Taken Advantage of Token Continuity}},
+      author = {Zhi Zheng and Wei Liu and Wee Sun Lee},
+      year = {2026},
+      eprint = {2612.26220},
+      archivePrefix = {arXiv},
+      url = {https://arxiv.org/abs/2612.26220}
+    }
 - key: arnav2026mapping
   title: Mapping the boundary of latent planning
   authors:
@@ -7410,6 +7828,32 @@
       eprint = {2606.07157},
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2606.07157}
+    }
+- key: lin2026keep
+  title: 'Keep in mind: Can LLMs imagine object relations without speaking?'
+  authors:
+  - Zhenru Lin
+  - Jingyang Chen
+  - Yifan Luo
+  - Yang Yuan
+  date: '2026-12-12'
+  type: paper
+  links:
+    arxiv: '2612.19642'
+  home:
+    theme: reasoning-outside-cot
+    subtopic: no-cot-capability
+  also: []
+  peripheral: false
+  tldr: Tests whether 15 models can hold an arrangement of objects in mind without writing it down, checking privacy, self-consistency and cross-order agreement. Reasoning models rarely keep the arrangement private, and when they do, consistency falls as objects are added, suggesting relational consistency relies on explicit text in context.
+  bibtex: |-
+    @misc{lin2026keep,
+      title = {{Keep in mind: Can LLMs imagine object relations without speaking?}},
+      author = {Zhenru Lin and Jingyang Chen and Yifan Luo and Yang Yuan},
+      year = {2026},
+      eprint = {2612.19642},
+      archivePrefix = {arXiv},
+      url = {https://arxiv.org/abs/2612.19642}
     }
 - key: luo2026capable
   title: 'Capable yet Parsimonious: Extracting and Characterizing Hidden Chain-of-Thought in Frontier Models'
@@ -7599,6 +8043,30 @@
       archivePrefix = {arXiv},
       primaryClass = {cs.AI},
       url = {https://arxiv.org/abs/2603.09786}
+    }
+- key: hai2026structural
+  title: Structural Limits of Parallel Search in Continuous Chain-of-Thought
+  authors:
+  - Dinh Minh Hai
+  - Pham Tien Kha
+  date: '2026-12-16'
+  type: paper
+  links:
+    arxiv: '2612.26327'
+  home:
+    theme: reasoning-outside-cot
+    subtopic: theory
+  also: []
+  peripheral: true
+  tldr: Gives a theory of single-vector continuous-thought recurrence that reconciles proofs that continuous thoughts can run parallel breadth-first search with empirical reports of collapse to a single path. It derives capacity and interference limits under which single-vector parallel search fails once the vocabulary exceeds the hidden dimension.
+  bibtex: |-
+    @misc{hai2026structural,
+      title = {{Structural Limits of Parallel Search in Continuous Chain-of-Thought}},
+      author = {Dinh Minh Hai and Pham Tien Kha},
+      year = {2026},
+      eprint = {2612.26327},
+      archivePrefix = {arXiv},
+      url = {https://arxiv.org/abs/2612.26327}
     }
 - key: mohammadkhani2026hidden
   title: 'Hidden Reasoning Must Leak, but Need Not Be Readable: Fundamental Opportunities and Limits for Chain-of-Thought Monitoring'
@@ -7828,6 +8296,32 @@
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2611.23365}
     }
+- key: admoni2026reject
+  title: Language Models Reject Claims Made in Their Own Explanations
+  authors:
+  - Sahar Admoni
+  - Assaf Hallak
+  - Ofra Amir
+  - Yftah Ziser
+  date: '2026-12-14'
+  type: paper
+  links:
+    arxiv: '2612.22117'
+  home:
+    theme: self-reports
+    subtopic: self-explanations
+  also: []
+  peripheral: false
+  tldr: Extracts standalone claims from models' CoT and post-hoc explanations and asks the same model to judge each claim in isolation. Models reject about 11% of their own claims, most of which independent judges rate true, and showing the original question again restores endorsement of most of them.
+  bibtex: |-
+    @misc{admoni2026reject,
+      title = {{Language Models Reject Claims Made in Their Own Explanations}},
+      author = {Sahar Admoni and Assaf Hallak and Ofra Amir and Yftah Ziser},
+      year = {2026},
+      eprint = {2612.22117},
+      archivePrefix = {arXiv},
+      url = {https://arxiv.org/abs/2612.22117}
+    }
 - key: admoni2026selfconsistent
   title: 'Aligning What LLMs Do and Say: Towards Self-Consistent Explanations'
   authors:
@@ -7970,6 +8464,33 @@
       eprint = {2609.17119},
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2609.17119}
+    }
+- key: lin2026cited
+  title: 'Cited, but Not Heard: Counterfactual Self-Explanations for Interpretable Spoken Language Assessment'
+  authors:
+  - Hong-Yun Lin
+  date: '2026-12-13'
+  type: paper
+  links:
+    arxiv: '2612.20992'
+  home:
+    theme: self-reports
+    subtopic: self-explanations
+  also:
+  - theme: factor-disclosure
+    subtopic: domain-audits
+  - theme: training-for-monitorability
+    subtopic: training-for-disclosure
+  peripheral: false
+  tldr: 'Finds that a spoken-language scorer''s rationales cite their evidence accurately yet miss what moves the score: swapping cited features rewrites the rationale but not the score, and removing pauses raises the score but leaves the rationale unchanged. Training the scorer to state how its score would react to audio edits gives statements that predict its own reactions, while free-form rationales are near chance.'
+  bibtex: |-
+    @misc{lin2026cited,
+      title = {{Cited, but Not Heard: Counterfactual Self-Explanations for Interpretable Spoken Language Assessment}},
+      author = {Hong-Yun Lin},
+      year = {2026},
+      eprint = {2612.20992},
+      archivePrefix = {arXiv},
+      url = {https://arxiv.org/abs/2612.20992}
     }
 - key: luo2026removal
   title: A Removal Based Approach to Improve LLM Faithfulness at Test-Time
@@ -8221,6 +8742,32 @@
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2607.09786}
     }
+- key: chrisge2026dissociated
+  title: 'Dissociated Reasoning: RL Can Make a Model''s Answer Contradict Its Own Chain of Thought'
+  authors:
+  - chrisge
+  - alessandromorosini
+  date: '2026-12-14'
+  type: blog
+  venue: LessWrong
+  links:
+    url: https://www.lesswrong.com/posts/YRPpy5X5ABMF3QAGY/dissociated-reasoning-rl-can-make-a-model-s-answer-1
+  home:
+    theme: training-effects
+    subtopic: outcome-rl
+  also:
+  - theme: causal-dependence
+    subtopic: how-much
+  peripheral: false
+  tldr: Reports 'dissociated reasoning', where after RL a model's final answer contradicts the conclusion of its own CoT, and traces it to the KL penalty pulling the reasoning toward the base model's prior until the answer is computed on the end-of-thinking token alone. Dropping the KL penalty for GRPO groups whose rollouts all get the same reward prevents it.
+  bibtex: |-
+    @misc{chrisge2026dissociated,
+      title = {{Dissociated Reasoning: RL Can Make a Model's Answer Contradict Its Own Chain of Thought}},
+      author = {chrisge and alessandromorosini},
+      year = {2026},
+      howpublished = {\url{https://www.lesswrong.com/posts/YRPpy5X5ABMF3QAGY/dissociated-reasoning-rl-can-make-a-model-s-answer-1}},
+      note = {LessWrong}
+    }
 - key: dalton2026post
   title: How Post-Training Influences Verbalized Algorithmic Computation in Language Models
   authors:
@@ -8307,6 +8854,37 @@
       year={2025}, eprint={2510.17057}, archivePrefix={arXiv},
       note={Version 3 revised October 18, 2026},
       url={https://arxiv.org/abs/2510.17057}
+    }
+- key: karvonen2026fool
+  title: 'To Fool a Judge, Fool Yourself: CoT and White-Box Monitors Can Miss Biases Learned via RL with LLM Judges'
+  authors:
+  - Adam Karvonen
+  - Johannes Treutlein
+  - Jan Betley
+  - Jorio Cocola
+  - Owain Evans
+  date: '2026-12-17'
+  type: paper
+  links:
+    arxiv: '2612.29341'
+  home:
+    theme: training-effects
+    subtopic: outcome-rl
+  also:
+  - theme: factor-disclosure
+    subtopic: cue-verbalization
+  - theme: white-box-monitoring
+    subtopic: probes
+  peripheral: false
+  tldr: Trains models with RL to favour biased answers, with or without an LLM judge that grades the explanation but not the CoT. Most runs do not verbalize the bias in their CoT; judge-trained models learn motivated reasoning, and white-box auditing tools that flag most no-judge runs miss all but one judge-trained run.
+  bibtex: |-
+    @misc{karvonen2026fool,
+      title = {{To Fool a Judge, Fool Yourself: CoT and White-Box Monitors Can Miss Biases Learned via RL with LLM Judges}},
+      author = {Adam Karvonen and Johannes Treutlein and Jan Betley and Jorio Cocola and Owain Evans},
+      year = {2026},
+      eprint = {2612.29341},
+      archivePrefix = {arXiv},
+      url = {https://arxiv.org/abs/2612.29341}
     }
 - key: khursheed2026just
   title: '"It''s Just a Small Weapon": What Rewarding Misbehavior During RL Does to Character-Trained Models'

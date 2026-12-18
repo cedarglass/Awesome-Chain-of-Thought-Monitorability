@@ -1,0 +1,98 @@
+# Fixed search used by scripts/fetch_candidates.py for weekly updates.
+# Change it deliberately (and note the change in the run log); every run logs hits per query.
+
+# arXiv API search_query strings (abs: = abstract, ti: = title). Each is combined with a submittedDate window.
+arxiv:
+  # core
+  - 'abs:"chain of thought" AND abs:monitorability'
+  - 'abs:"chain-of-thought" AND abs:monitorability'
+  - 'abs:"CoT monitoring"'
+  - 'abs:"chain-of-thought monitoring"'
+  - 'abs:"chain of thought monitoring"'
+  - 'abs:"CoT monitor"'
+  - 'abs:"reasoning trace" AND abs:monitor'
+  - 'abs:"reasoning traces" AND abs:oversight'
+  # faithfulness / causal dependence
+  - 'abs:"chain-of-thought faithfulness"'
+  - 'abs:"CoT faithfulness"'
+  - 'abs:"unfaithful" AND abs:"chain-of-thought"'
+  - 'abs:"faithful" AND abs:"reasoning trace"'
+  - 'abs:"post-hoc rationalization" AND abs:reasoning'
+  - 'abs:"answer commitment"'
+  - 'abs:"thought anchors"'
+  - 'abs:"verbalization" AND abs:hint AND abs:reasoning'
+  - 'abs:"counterfactual simulatability"'
+  # latent / no-CoT
+  - 'abs:neuralese'
+  - 'abs:"latent reasoning" AND (abs:monitor OR abs:interpretab OR abs:faithful)'
+  - 'abs:"latent chain of thought"'
+  - 'abs:"continuous thought" AND abs:reasoning'
+  - 'abs:"filler tokens"'
+  - 'abs:"opaque serial depth"'
+  - 'abs:"without chain of thought" AND abs:reasoning'
+  - 'abs:"hidden computation" AND abs:"language model"'
+  # evasion / awareness / controllability
+  - 'abs:steganography AND (abs:reasoning OR abs:"chain of thought")'
+  - 'abs:"encoded reasoning"'
+  - 'abs:"obfuscated reasoning"'
+  - 'abs:obfuscation AND abs:"chain-of-thought"'
+  - 'abs:evade AND abs:monitor AND abs:reasoning'
+  - 'abs:"CoT controllability"'
+  - 'abs:"chain-of-thought controllability"'
+  - 'abs:"evaluation awareness"'
+  - 'abs:"monitoring awareness"'
+  - 'abs:sandbagging AND abs:reasoning'
+  - 'abs:scheming AND abs:"chain of thought"'
+  # training
+  - 'abs:"optimization pressure" AND abs:"chain of thought"'
+  - 'abs:"process supervision" AND abs:obfuscation'
+  - 'abs:"reward hacking" AND abs:"chain-of-thought"'
+  - 'abs:"reward hacking" AND abs:"reasoning model"'
+  - 'abs:legibility AND abs:reasoning AND abs:training'
+  # monitors and evaluation
+  - 'abs:"hybrid monitor"'
+  - 'abs:"trusted monitoring" AND abs:reasoning'
+  - 'abs:probe AND abs:"reasoning model" AND abs:deception'
+  - 'abs:"monitorability benchmark"'
+  - 'abs:"faithfulness benchmark" AND abs:reasoning'
+  - 'abs:"red teaming" AND abs:"CoT monitor"'
+  - 'abs:sabotage AND abs:monitor AND abs:agent'
+
+# Semantic Scholar citation chaining: papers citing these (arXiv ids), filtered to the window.
+seeds:
+  - "2507.11473"   # Korbak et al., CoT monitorability (position)
+  - "2503.11926"   # Baker et al., monitoring reasoning models for misbehavior
+  - "2307.13702"   # Lanham et al., measuring faithfulness
+  - "2305.04388"   # Turpin et al., unfaithful explanations
+  - "2505.05410"   # Chen et al., reasoning models don't always say what they think
+  - "2507.05246"   # Emmons et al., when CoT is necessary
+  - "2512.18311"   # Guan et al., monitoring monitorability
+  - "2505.23575"   # Arnav et al., CoT red-handed
+  - "2412.06769"   # Hao et al., Coconut
+
+# LessWrong / Alignment Forum: new posts in the window whose title or body matches any of these (case-insensitive regex).
+lesswrong_patterns:
+  - 'chain[- ]of[- ]thought'
+  - '\bCoTs?\b'
+  - 'monitorab'
+  - 'reasoning trace'
+  - 'neuralese'
+  - 'latent reasoning'
+  - 'no[- ]CoT'
+  - 'steganograph'
+  - 'encoded reasoning'
+  - 'evaluation awareness'
+  - 'filler tokens'
+
+# Sites the agent checks by hand (blogs without feeds the script can query reliably).
+manual_sites:
+  - https://alignment.openai.com/
+  - https://openai.com/safety/
+  - https://alignment.anthropic.com/
+  - https://www.anthropic.com/research
+  - https://deepmind.google/discover/blog/
+  - https://www.aisi.gov.uk/research
+  - https://metr.org/blog/
+  - https://blog.redwoodresearch.org/
+  - https://www.apolloresearch.ai/research
+  - https://openreview.net/  # ICLR/ICML submissions mentioning chain-of-thought monitoring (web search; site blocks scripts)

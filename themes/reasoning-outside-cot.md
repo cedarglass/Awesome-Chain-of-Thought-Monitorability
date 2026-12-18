@@ -4,17 +4,22 @@
 
 How much reasoning can happen without a readable CoT?
 
-**34 papers** on this page, plus 28 cross-listed from other pages (↗). Newest first within each group.
+**38 papers** on this page, plus 29 cross-listed from other pages (↗). Newest first within each group.
 
 **Badges:** ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) · source links (arXiv, OpenReview, web) · ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg) tangential to this theme · ↗ main entry on another page.
 
-**Groups:** [Capability without CoT](#capability-without-cot) (12) · [Filler tokens and uninformative intermediate tokens](#filler-tokens-and-uninformative-intermediate-tokens) (6) · [Latent reasoning architectures](#latent-reasoning-architectures) (13) · [Theory and limits](#theory-and-limits) (3)
+**Groups:** [Capability without CoT](#capability-without-cot) (13) · [Filler tokens and uninformative intermediate tokens](#filler-tokens-and-uninformative-intermediate-tokens) (6) · [Latent reasoning architectures](#latent-reasoning-architectures) (15) · [Theory and limits](#theory-and-limits) (4)
 
 [← All themes](../README.md)
 
 ---
 
 ## Capability without CoT
+
+- **Keep in mind: Can LLMs imagine object relations without speaking?**  
+  [![arXiv](https://img.shields.io/badge/arXiv-2612.19642-b31b1b.svg)](https://arxiv.org/abs/2612.19642) [![alphaXiv](https://img.shields.io/badge/alphaXiv-overview-4b5563.svg)](https://www.alphaxiv.org/overview/2612.19642) ![type](https://img.shields.io/badge/type-paper-2563eb.svg)  
+  Zhenru Lin et al. · 2026-12-12 · `lin2026keep`  
+  Tests whether 15 models can hold an arrangement of objects in mind without writing it down, checking privacy, self-consistency and cross-order agreement. Reasoning models rarely keep the arrangement private, and when they do, consistency falls as objects are added, suggesting relational consistency relies on explicit text in context.
 
 - **Can Latent Reasoning Drive LLM Outputs Without a Trace?**  
   [![arXiv](https://img.shields.io/badge/arXiv-2611.31015-b31b1b.svg)](https://arxiv.org/abs/2611.31015) [![alphaXiv](https://img.shields.io/badge/alphaXiv-overview-4b5563.svg)](https://www.alphaxiv.org/overview/2611.31015) ![type](https://img.shields.io/badge/type-paper-2563eb.svg)  
@@ -79,6 +84,7 @@ How much reasoning can happen without a readable CoT?
 
 - ↗ **Alignment Risk Update: December 2026** · main entry in [Outlook and policy](outlook-and-policy.md#trends-in-monitorability)
 - ↗ **Evidence and Trends in AI Monitorability** · main entry in [Outlook and policy](outlook-and-policy.md#trends-in-monitorability)
+- ↗ **GPT-6.2 Astra and Sol System Card: Alignment and Monitorability (Sections 4.1.6 and 4.2)** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
 - ↗ **Looping a transformer increases no-CoT capabilities more than general capabilities** · main entry in [Reasoning outside the CoT](reasoning-outside-cot.md#latent-reasoning-architectures)
 - ↗ **What affects chain-of-thought monitorability across the model lifecycle?** · main entry in [Training effects](training-effects.md#outcome-based-rl)
 - ↗ **System Card: Claude Fable 5.2 & Claude Mythos 5.2** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
@@ -130,6 +136,16 @@ How much reasoning can happen without a readable CoT?
 
 
 ## Latent reasoning architectures
+
+- **Rethinking Latent Reasoning Methods: Latent Reasoning LLMs Have Not Taken Advantage of Token Continuity**  
+  [![arXiv](https://img.shields.io/badge/arXiv-2612.26220-b31b1b.svg)](https://arxiv.org/abs/2612.26220) [![alphaXiv](https://img.shields.io/badge/alphaXiv-overview-4b5563.svg)](https://www.alphaxiv.org/overview/2612.26220) ![type](https://img.shields.io/badge/type-paper-2563eb.svg)  
+  Zhi Zheng, Wei Liu, Wee Sun Lee · 2026-12-16 · `zheng2026rethinking`  
+  Forces the latent states of CODI and Coconut through a small vector-quantized codebook, which collapses to one vector per position so every input receives the same latent tokens. Accuracy barely drops, suggesting these methods do not use the latent channel to carry input-specific reasoning at inference.
+
+- **Deep Latent State Propagation for Autoregressive Transformers**  
+  [![arXiv](https://img.shields.io/badge/arXiv-2612.23076-b31b1b.svg)](https://arxiv.org/abs/2612.23076) [![alphaXiv](https://img.shields.io/badge/alphaXiv-overview-4b5563.svg)](https://www.alphaxiv.org/overview/2612.23076) ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg)  
+  Tobias Kerner · 2026-12-13 · `kerner2026deep`  
+  Proposes a transformer that passes a continuous latent state from each token to the next alongside attention, lowering pretraining perplexity at no extra decode compute. The authors discuss the monitoring risk of carrying state across tokens outside the text stream.
 
 - **Looping a transformer increases no-CoT capabilities more than general capabilities**  
   [![link](https://img.shields.io/badge/link-Alignment_Forum-0f766e.svg)](https://www.alignmentforum.org/posts/uxsDuWWHNTpKrsF6P/looping-a-transformer-increases-no-cot-capabilities-more) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![venue](https://img.shields.io/badge/venue-Alignment_Forum-334155.svg)  
@@ -209,6 +225,11 @@ How much reasoning can happen without a readable CoT?
 
 
 ## Theory and limits
+
+- **Structural Limits of Parallel Search in Continuous Chain-of-Thought**  
+  [![arXiv](https://img.shields.io/badge/arXiv-2612.26327-b31b1b.svg)](https://arxiv.org/abs/2612.26327) [![alphaXiv](https://img.shields.io/badge/alphaXiv-overview-4b5563.svg)](https://www.alphaxiv.org/overview/2612.26327) ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg)  
+  Dinh Minh Hai, Pham Tien Kha · 2026-12-16 · `hai2026structural`  
+  Gives a theory of single-vector continuous-thought recurrence that reconciles proofs that continuous thoughts can run parallel breadth-first search with empirical reports of collapse to a single path. It derives capacity and interference limits under which single-vector parallel search fails once the vocabulary exceeds the hidden dimension.
 
 - **An Operationalization of Opaque Serial Depth**  
   [![arXiv](https://img.shields.io/badge/arXiv-2611.17495-b31b1b.svg)](https://arxiv.org/abs/2611.17495) [![alphaXiv](https://img.shields.io/badge/alphaXiv-overview-4b5563.svg)](https://www.alphaxiv.org/overview/2611.17495) ![type](https://img.shields.io/badge/type-paper-2563eb.svg)  

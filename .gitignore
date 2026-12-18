@@ -10,3 +10,4 @@
 *.toc
 .venv/
 work/
+maintenance/runs/*/candidates.json

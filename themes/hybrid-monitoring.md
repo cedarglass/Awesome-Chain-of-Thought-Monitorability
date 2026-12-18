@@ -4,7 +4,7 @@
 
 What does reading the CoT add over watching actions and outputs?
 
-**4 papers** on this page, plus 20 cross-listed from other pages (↗). Newest first within each group.
+**4 papers** on this page, plus 22 cross-listed from other pages (↗). Newest first within each group.
 
 **Badges:** ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) · source links (arXiv, OpenReview, web) · ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg) tangential to this theme · ↗ main entry on another page.
 
@@ -37,11 +37,13 @@ What does reading the CoT add over watching actions and outputs?
   Compares CoT monitors with action-only monitors when a model is told to pursue a harmful side task while coding. CoT monitoring catches subtle sabotage that action-only monitors miss, but misleading rationalizations in the CoT fool it on obvious sabotage; a hybrid monitor that scores reasoning and actions separately and averages them beats both.
 
 
+- ↗ **GPT-6.3 Astra System Card: Alignment and Monitorability (Sections 4.1.3 and 4.2)** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
 - ↗ **Alignment Risk Update: December 2026** · main entry in [Outlook and policy](outlook-and-policy.md#trends-in-monitorability)
 - ↗ **TraceWitness: Evidence-Grounded Evaluation of Chain-of-Thought Reconstructions** · main entry in [Benchmarks and testbeds](benchmarks.md#monitorability-and-faithfulness-benchmarks)
 - ↗ **Technical primer: The monitorability of frontier AI systems** · main entry in [Outlook and policy](outlook-and-policy.md#positions-and-research-agendas)
 - ↗ **Internalizing Goodhart's Law: Reinforcement Learning Can Change a Model's Judgment Standard and Blind Deception Probes** · main entry in [Training effects](training-effects.md#outcome-based-rl)
 - ↗ **Monitoring Untrusted Cyber-Offense Agents: A Control Evaluation on Real-Vulnerability Reproduction Tasks** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#validity-of-evasion-and-red-team-tests)
+- ↗ **GPT-6.2 Astra and Sol System Card: Alignment and Monitorability (Sections 4.1.6 and 4.2)** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
 - ↗ **How we detect frontier model misalignment** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
 - ↗ **RSI Control: Can AI Models Perform Covert Sabotage in the Self-Improvement Process?** · main entry in [Benchmarks and testbeds](benchmarks.md#sabotage-and-control-settings)
 - ↗ **Deception by Omission: Language Models Knowingly Hide Their Mistakes** · main entry in [Self-reports and self-explanations](self-reports.md#introspection-and-elicited-reports)

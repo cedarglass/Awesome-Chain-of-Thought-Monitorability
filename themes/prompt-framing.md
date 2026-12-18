@@ -4,11 +4,11 @@
 
 How do prompts, roles and languages change the CoT?
 
-**5 papers** on this page, plus 7 cross-listed from other pages (↗). Newest first within each group.
+**6 papers** on this page, plus 7 cross-listed from other pages (↗). Newest first within each group.
 
 **Badges:** ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) · source links (arXiv, OpenReview, web) · ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg) tangential to this theme · ↗ main entry on another page.
 
-**Groups:** [Prompts and roles](#prompts-and-roles) (1) · [Languages and modalities](#languages-and-modalities) (4)
+**Groups:** [Prompts and roles](#prompts-and-roles) (1) · [Languages and modalities](#languages-and-modalities) (5)
 
 [← All themes](../README.md)
 
@@ -29,6 +29,11 @@ How do prompts, roles and languages change the CoT?
 
 
 ## Languages and modalities
+
+- **How Synthetic Sounds Steer Chain-of-Thought in Large Audio-Language Models**  
+  [![arXiv](https://img.shields.io/badge/arXiv-2612.25904-b31b1b.svg)](https://arxiv.org/abs/2612.25904) [![alphaXiv](https://img.shields.io/badge/alphaXiv-overview-4b5563.svg)](https://www.alphaxiv.org/overview/2612.25904) ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg)  
+  Xiutian Zhao et al. · 2026-12-16 · `zhao2026synthetic`  
+  Shows that one second of silence often suppresses CoT in audio-language models, while a selected synthetic sound can elicit it without a text instruction. Effective sounds shift late-layer states along the direction a text CoT instruction induces, and steering along that direction reproduces or removes the effect.
 
 - **Reasoning About the Wrong Request: Chain-of-Thought and Harm Recognition in Low-Resource African Languages**  
   [![arXiv](https://img.shields.io/badge/arXiv-2612.15628-b31b1b.svg)](https://arxiv.org/abs/2612.15628) [![alphaXiv](https://img.shields.io/badge/alphaXiv-overview-4b5563.svg)](https://www.alphaxiv.org/overview/2612.15628) ![type](https://img.shields.io/badge/type-paper-2563eb.svg)  

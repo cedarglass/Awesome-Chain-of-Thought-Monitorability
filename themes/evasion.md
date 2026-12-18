@@ -4,11 +4,11 @@
 
 Can models be prompted or trained to get misbehavior past a CoT monitor?
 
-**21 papers** on this page, plus 30 cross-listed from other pages (↗). Newest first within each group.
+**22 papers** on this page, plus 32 cross-listed from other pages (↗). Newest first within each group.
 
 **Badges:** ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) · source links (arXiv, OpenReview, web) · ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg) tangential to this theme · ↗ main entry on another page.
 
-**Groups:** [Omitting or bypassing CoT evidence](#omitting-or-bypassing-cot-evidence) (3) · [Encoded reasoning and steganography](#encoded-reasoning-and-steganography) (8) · [Misleading or persuading the monitor](#misleading-or-persuading-the-monitor) (7) · [Backdoors and poisoning](#backdoors-and-poisoning) (3)
+**Groups:** [Omitting or bypassing CoT evidence](#omitting-or-bypassing-cot-evidence) (3) · [Encoded reasoning and steganography](#encoded-reasoning-and-steganography) (8) · [Misleading or persuading the monitor](#misleading-or-persuading-the-monitor) (7) · [Backdoors and poisoning](#backdoors-and-poisoning) (4)
 
 [← All themes](../README.md)
 
@@ -32,6 +32,7 @@ Can models be prompted or trained to get misbehavior past a CoT monitor?
   Prompts frontier and small open models to sandbag on dangerous-capability evals while either aware or unaware of a CoT monitor. Models can sandbag covertly zero-shot, but not reliably; when monitor-aware they get past the monitor in a minority of successful sandbagging cases, and analysis of the missed CoTs yields five covert sandbagging policies.
 
 
+- ↗ **Active concealment of information** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
 - ↗ **Can Latent Reasoning Drive LLM Outputs Without a Trace?** · main entry in [Reasoning outside the CoT](reasoning-outside-cot.md#capability-without-cot)
 - ↗ **Controllable Chains of Thought Can Reveal Less, Even Without Evasion Training** · main entry in [CoT controllability](cot-controllability.md#controllability-and-monitorability)
 - ↗ **System Card: Claude Fable 5.2 & Claude Mythos 5.2** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
@@ -96,6 +97,7 @@ Can models be prompted or trained to get misbehavior past a CoT monitor?
   Shows models can be trained to use encoded reasoning that boosts performance while staying unreadable to humans, and gives a method for evaluating defenses. Paraphrasing the reasoning limits even the strongest schemes built to a few bits of hidden information per kilobyte.
 
 
+- ↗ **No Neuralese Needed: Monitors Ignore Misalignment in Plain English** · main entry in [Monitor failures](monitor-failures.md#readable-cot-misread)
 - ↗ **Hidden Reasoning Must Leak, but Need Not Be Readable: Fundamental Opportunities and Limits for Chain-of-Thought Monitoring** · main entry in [Reasoning outside the CoT](reasoning-outside-cot.md#theory-and-limits)
 - ↗ **Controllable-CoT leads to covert reasoning capabilities** · main entry in [CoT controllability](cot-controllability.md#controllability-and-monitorability)
 - ↗ **Pressure Is Not Enough: A Causal Test of Whether Optimization Induces Encoded Chain-of-Thought** · main entry in [Training effects](training-effects.md#training-against-monitors-and-cot-pressure)
@@ -149,6 +151,11 @@ Can models be prompted or trained to get misbehavior past a CoT monitor?
 
 
 ## Backdoors and poisoning
+
+- **Malicious Thoughts: Compiling Malware into Language Models without Training**  
+  [![arXiv](https://img.shields.io/badge/arXiv-2612.26854-b31b1b.svg)](https://arxiv.org/abs/2612.26854) [![alphaXiv](https://img.shields.io/badge/alphaXiv-overview-4b5563.svg)](https://www.alphaxiv.org/overview/2612.26854) ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg)  
+  William Fleshman, Joseph Lucas · 2026-12-16 · `fleshman2026malicious`  
+  Compiles a finite-state transducer into new layers of open-weight reasoning models, with no training, so that the first turn of every conversation injects an attacker's plan into the reasoning trace, which the model then carries out. The authors note that monitoring reasoning traces suits this attack, since the injected sentence states its intent plainly.
 
 - **OPBackdoor: Opportunistic Backdoors via Alibi-Aligned Reasoning**  
   [![arXiv](https://img.shields.io/badge/arXiv-2609.24826-b31b1b.svg)](https://arxiv.org/abs/2609.24826) [![alphaXiv](https://img.shields.io/badge/alphaXiv-overview-4b5563.svg)](https://www.alphaxiv.org/overview/2609.24826) ![type](https://img.shields.io/badge/type-paper-2563eb.svg)  

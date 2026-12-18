@@ -4,7 +4,7 @@
 
 Can internal activations reveal what the CoT does not?
 
-**19 papers** on this page, plus 43 cross-listed from other pages (↗). Newest first within each group.
+**19 papers** on this page, plus 47 cross-listed from other pages (↗). Newest first within each group.
 
 **Badges:** ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) · source links (arXiv, OpenReview, web) · ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg) tangential to this theme · ↗ main entry on another page.
 
@@ -87,6 +87,9 @@ Can internal activations reveal what the CoT does not?
   A linear probe on CoT activations predicts whether the final response will be safe better than text-based monitors, including LLMs and humans, and works on early CoT segments. The gap comes mostly from 'performative' CoTs whose reasoning contradicts the final response.
 
 
+- ↗ **To Fool a Judge, Fool Yourself: CoT and White-Box Monitors Can Miss Biases Learned via RL with LLM Judges** · main entry in [Training effects](training-effects.md#outcome-based-rl)
+- ↗ **Measurable planning signals rarely govern action in chain-of-thought language agents** · main entry in [Factor disclosure](factor-disclosure.md#checking-the-cot-against-internal-evidence)
+- ↗ **Necessary but Not Sufficient: Auditing Same-Answer Counterfactuals for Chain-of-Thought Faithfulness** · main entry in [Validity of metrics](metric-validity.md#faithfulness-metrics)
 - ↗ **Commit Then Explore: Early Answer Decodability and Reduced Late-Chain Causal Influence in Reasoning Models** · main entry in [Causal dependence](causal-dependence.md#when-the-answer-is-settled)
 - ↗ **Chains of Unintelligible Thought: Cryptographic Foundations and Agentic Risks** · main entry in [Evading CoT monitors](evasion.md#encoded-reasoning-and-steganography)
 - ↗ **Internalizing Goodhart's Law: Reinforcement Learning Can Change a Model's Judgment Standard and Blind Deception Probes** · main entry in [Training effects](training-effects.md#outcome-based-rl)
@@ -150,6 +153,7 @@ Can internal activations reveal what the CoT does not?
   Fine-tunes a reasoning model to think in ROT-13 and shows that logit lens on its activations translates the encoded reasoning, best in intermediate-to-late layers. Logit lens plus automated paraphrasing reconstructs much of the full reasoning without supervision.
 
 
+- ↗ **Active concealment of information** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
 - ↗ **Tracking Representations in LLM Reasoning Traces for Iterated Games** · main entry in [Causal dependence](causal-dependence.md#when-the-answer-is-settled)
 - ↗ **Interpreting Model Reasoning through Behavioral Counterfactuals** · main entry in [Factor disclosure](factor-disclosure.md#checking-the-cot-against-internal-evidence)
 - ↗ **Does Latent Chain-of-Thought Actually Reason? A Single, Unifying Taxonomy for Latent Reasoning** · main entry in [Reasoning outside the CoT](reasoning-outside-cot.md#latent-reasoning-architectures)

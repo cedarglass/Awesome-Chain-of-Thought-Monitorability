@@ -4,17 +4,27 @@
 
 Do models' answers about their own reasoning match what they did?
 
-**15 papers** on this page, plus 13 cross-listed from other pages (↗). Newest first within each group.
+**17 papers** on this page, plus 14 cross-listed from other pages (↗). Newest first within each group.
 
 **Badges:** ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) · source links (arXiv, OpenReview, web) · ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg) tangential to this theme · ↗ main entry on another page.
 
-**Groups:** [Self-explanations](#self-explanations) (9) · [Introspection and elicited reports](#introspection-and-elicited-reports) (6)
+**Groups:** [Self-explanations](#self-explanations) (11) · [Introspection and elicited reports](#introspection-and-elicited-reports) (6)
 
 [← All themes](../README.md)
 
 ---
 
 ## Self-explanations
+
+- **Language Models Reject Claims Made in Their Own Explanations**  
+  [![arXiv](https://img.shields.io/badge/arXiv-2612.22117-b31b1b.svg)](https://arxiv.org/abs/2612.22117) [![alphaXiv](https://img.shields.io/badge/alphaXiv-overview-4b5563.svg)](https://www.alphaxiv.org/overview/2612.22117) ![type](https://img.shields.io/badge/type-paper-2563eb.svg)  
+  Sahar Admoni et al. · 2026-12-14 · `admoni2026reject`  
+  Extracts standalone claims from models' CoT and post-hoc explanations and asks the same model to judge each claim in isolation. Models reject about 11% of their own claims, most of which independent judges rate true, and showing the original question again restores endorsement of most of them.
+
+- **Cited, but Not Heard: Counterfactual Self-Explanations for Interpretable Spoken Language Assessment**  
+  [![arXiv](https://img.shields.io/badge/arXiv-2612.20992-b31b1b.svg)](https://arxiv.org/abs/2612.20992) [![alphaXiv](https://img.shields.io/badge/alphaXiv-overview-4b5563.svg)](https://www.alphaxiv.org/overview/2612.20992) ![type](https://img.shields.io/badge/type-paper-2563eb.svg)  
+  Hong-Yun Lin · 2026-12-13 · `lin2026cited`  
+  Finds that a spoken-language scorer's rationales cite their evidence accurately yet miss what moves the score: swapping cited features rewrites the rationale but not the score, and removing pauses raises the score but leaves the rationale unchanged. Training the scorer to state how its score would react to audio edits gives statements that predict its own reactions, while free-form rationales are near chance.
 
 - **Does a model's stated reason for rejecting a candidate do any work?**  
   [![arXiv](https://img.shields.io/badge/arXiv-2609.30151-b31b1b.svg)](https://arxiv.org/abs/2609.30151) [![alphaXiv](https://img.shields.io/badge/alphaXiv-overview-4b5563.svg)](https://www.alphaxiv.org/overview/2609.30151) ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg)  
@@ -62,6 +72,7 @@ Do models' answers about their own reasoning match what they did?
   Checks counterfactual, feature-attribution and redaction self-explanations with self-consistency tests (e.g. if the model says words are important, it should fail without them). Faithfulness depends on the explanation type, model and task, so self-explanations cannot be trusted in general.
 
 
+- ↗ **Interventions to reduce reward hacking: promises help, deals don't** · main entry in [Factor disclosure](factor-disclosure.md#verbalizing-hints-and-cues)
 - ↗ **Navigating Disagreement Among Criteria for Evaluating Explanation Faithfulness** · main entry in [Validity of metrics](metric-validity.md#faithfulness-metrics)
 - ↗ **Did the Model Use That? Counterfactual Training Boosts Self-Attribution in Language Models** · main entry in [Training for monitorability](training-for-monitorability.md#training-for-disclosure-and-legibility)
 - ↗ **How the Audit Rule Shapes Faithful Factor Explanations in LLMs** · main entry in [Validity of metrics](metric-validity.md#faithfulness-metrics)
