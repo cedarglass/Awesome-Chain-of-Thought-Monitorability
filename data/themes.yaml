@@ -1,7 +1,9 @@
 # Themes: one page each. `slug` is stable; `section` maps to the current survey outline and can change freely.
+# `category` groups themes on the README (categories appear in the order first used).
 # Each paper has exactly one home (theme + subtopic); cross-listings go in `also`.
 
 - slug: causal-dependence
+  category: What the CoT shows
   title: Causal dependence
   question: Does the answer actually depend on the written CoT?
   section: "2.1"
@@ -12,6 +14,7 @@
     - {slug: comparing-measures, title: Comparing dependence measures}
 
 - slug: factor-disclosure
+  category: What the CoT shows
   title: Factor disclosure
   question: Does the CoT reveal what actually influenced the answer?
   section: "2.2"
@@ -22,6 +25,7 @@
     - {slug: domain-audits, title: Disclosure in applied domains}
 
 - slug: answer-sufficiency
+  category: What the CoT shows
   title: Answer sufficiency
   question: Can a reader recover the answer or decision from the CoT alone?
   section: "2.3"
@@ -29,6 +33,7 @@
     - {slug: general, title: Answer sufficiency}
 
 - slug: necessity
+  category: When reasoning appears in the CoT
   title: CoT necessity
   question: When does a task force reasoning into the CoT, and does that make it monitorable?
   section: "3.1"
@@ -37,6 +42,7 @@
     - {slug: necessity-limits, title: Necessary but still not disclosed}
 
 - slug: reasoning-outside-cot
+  category: When reasoning appears in the CoT
   title: Reasoning outside the CoT
   question: How much reasoning can happen without a readable CoT?
   section: "3.2"
@@ -47,6 +53,7 @@
     - {slug: theory, title: Theory and limits}
 
 - slug: prompt-framing
+  category: When reasoning appears in the CoT
   title: Prompt and input framing
   question: How do prompts, roles and languages change the CoT?
   section: "3.3"
@@ -55,6 +62,7 @@
     - {slug: languages, title: Languages and modalities}
 
 - slug: training-effects
+  category: How training changes the CoT
   title: Training effects
   question: How do existing training objectives change the CoT?
   section: "4.1"
@@ -66,6 +74,7 @@
     - {slug: post-training-stages, title: Preference optimization and other post-training stages}
 
 - slug: training-for-monitorability
+  category: How training changes the CoT
   title: Training for monitorability
   question: Can training make the CoT more faithful or more useful to a monitor?
   section: "4.2"
@@ -76,6 +85,7 @@
     - {slug: inference-time-methods, title: Inference-time methods (no retraining)}
 
 - slug: monitoring-awareness
+  category: Models adapting to oversight
   title: Evaluation and monitoring awareness
   question: Do models notice they are being evaluated or monitored, and does it change their behavior?
   section: "5.1"
@@ -85,6 +95,7 @@
     - {slug: dispositions, title: Dispositions toward oversight}
 
 - slug: cot-controllability
+  category: Models adapting to oversight
   title: CoT controllability
   question: Can models deliberately shape what their CoT says?
   section: "5.2"
@@ -93,6 +104,7 @@
     - {slug: controllability-and-monitorability, title: Controllability and monitorability}
 
 - slug: evasion
+  category: Models adapting to oversight
   title: Evading CoT monitors
   question: Can models be prompted or trained to get misbehavior past a CoT monitor?
   section: "5.3"
@@ -103,6 +115,7 @@
     - {slug: backdoors-and-poisoning, title: Backdoors and poisoning}
 
 - slug: monitor-failures
+  category: The monitor
   title: Monitor failures
   question: Why do monitors miss misbehavior that the CoT contains?
   section: "6"
@@ -111,6 +124,7 @@
     - {slug: misinterpretation, title: Readable CoT misread}
 
 - slug: hybrid-monitoring
+  category: The monitor
   title: Combining CoT with actions
   question: What does reading the CoT add over watching actions and outputs?
   section: "7.1"
@@ -118,6 +132,7 @@
     - {slug: general, title: CoT, action and full-context monitors}
 
 - slug: white-box-monitoring
+  category: The monitor
   title: White-box monitoring
   question: Can internal activations reveal what the CoT does not?
   section: "7.2"
@@ -126,6 +141,7 @@
     - {slug: decoding-hidden-reasoning, title: Decoding hidden or latent reasoning}
 
 - slug: monitor-methods
+  category: The monitor
   title: Improving monitors
   question: How can monitors be made better at reading the CoT?
   section: "8"
@@ -135,6 +151,7 @@
     - {slug: monitor-training, title: Training monitors}
 
 - slug: benchmarks
+  category: Evaluation
   title: Benchmarks and testbeds
   question: Which datasets and environments test CoT monitoring?
   section: "9"
@@ -143,6 +160,7 @@
     - {slug: sabotage-and-control-settings, title: Sabotage and control settings}
 
 - slug: metric-validity
+  category: Evaluation
   title: Validity of metrics
   question: Do faithfulness and monitorability metrics measure what they claim?
   section: "9.1"
@@ -152,6 +170,7 @@
     - {slug: judges-and-proxies, title: LLM judges and proxies}
 
 - slug: monitoring-effectiveness
+  category: Evaluation
   title: Evidence for monitoring effectiveness
   question: Does CoT monitoring actually catch misbehavior, and do the tests show it?
   section: "9.2"
@@ -162,6 +181,7 @@
     - {slug: deployment-evidence, title: Evidence from frontier models and deployment}
 
 - slug: outlook-and-policy
+  category: Outlook and related work
   title: Outlook and policy
   question: Will CoT monitoring stay useful, and what should developers and policymakers do?
   section: "1.2 / 10"
@@ -171,6 +191,7 @@
     - {slug: governance, title: Governance and disclosure}
 
 - slug: self-reports
+  category: Outlook and related work
   title: Self-reports and self-explanations
   question: Do models' answers about their own reasoning match what they did?
   section: "App. A"
