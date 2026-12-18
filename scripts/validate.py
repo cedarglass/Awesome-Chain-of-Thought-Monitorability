@@ -19,6 +19,9 @@ def main():
     papers = yaml.safe_load((ROOT / "data/papers.yaml").read_text()) or []
     valid = {t["slug"]: {s["slug"] for s in t["subtopics"]} for t in themes}
     errors, keys, arx, titles = [], {}, {}, {}
+    for t in themes:
+        if not t.get("category"):
+            errors.append(f"[theme {t['slug']}] missing category")
 
     def err(p, msg):
         errors.append(f"[{p.get('key', '?')}] {msg}")

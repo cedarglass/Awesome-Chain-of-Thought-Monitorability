@@ -12,26 +12,60 @@ Each work has one main entry, on the theme page where it fits best. Other pages 
 
 ## Themes
 
+[What the CoT shows](#what-the-cot-shows) · [When reasoning appears in the CoT](#when-reasoning-appears-in-the-cot) · [How training changes the CoT](#how-training-changes-the-cot) · [Models adapting to oversight](#models-adapting-to-oversight) · [The monitor](#the-monitor) · [Evaluation](#evaluation) · [Outlook and related work](#outlook-and-related-work)
+
+### What the CoT shows
+
 | Theme | Question | Papers | Cross-listed |
 | --- | --- | ---: | ---: |
 | [Causal dependence](themes/causal-dependence.md) | Does the answer actually depend on the written CoT? | 33 | 41 |
 | [Factor disclosure](themes/factor-disclosure.md) | Does the CoT reveal what actually influenced the answer? | 31 | 40 |
 | [Answer sufficiency](themes/answer-sufficiency.md) | Can a reader recover the answer or decision from the CoT alone? | 4 | 2 |
+
+### When reasoning appears in the CoT
+
+| Theme | Question | Papers | Cross-listed |
+| --- | --- | ---: | ---: |
 | [CoT necessity](themes/necessity.md) | When does a task force reasoning into the CoT, and does that make it monitorable? | 7 | 8 |
 | [Reasoning outside the CoT](themes/reasoning-outside-cot.md) | How much reasoning can happen without a readable CoT? | 38 | 29 |
 | [Prompt and input framing](themes/prompt-framing.md) | How do prompts, roles and languages change the CoT? | 6 | 7 |
+
+### How training changes the CoT
+
+| Theme | Question | Papers | Cross-listed |
+| --- | --- | ---: | ---: |
 | [Training effects](themes/training-effects.md) | How do existing training objectives change the CoT? | 34 | 40 |
 | [Training for monitorability](themes/training-for-monitorability.md) | Can training make the CoT more faithful or more useful to a monitor? | 28 | 17 |
+
+### Models adapting to oversight
+
+| Theme | Question | Papers | Cross-listed |
+| --- | --- | ---: | ---: |
 | [Evaluation and monitoring awareness](themes/monitoring-awareness.md) | Do models notice they are being evaluated or monitored, and does it change their behavior? | 22 | 14 |
 | [CoT controllability](themes/cot-controllability.md) | Can models deliberately shape what their CoT says? | 9 | 12 |
 | [Evading CoT monitors](themes/evasion.md) | Can models be prompted or trained to get misbehavior past a CoT monitor? | 22 | 32 |
+
+### The monitor
+
+| Theme | Question | Papers | Cross-listed |
+| --- | --- | ---: | ---: |
 | [Monitor failures](themes/monitor-failures.md) | Why do monitors miss misbehavior that the CoT contains? | 7 | 19 |
 | [Combining CoT with actions](themes/hybrid-monitoring.md) | What does reading the CoT add over watching actions and outputs? | 4 | 22 |
 | [White-box monitoring](themes/white-box-monitoring.md) | Can internal activations reveal what the CoT does not? | 19 | 47 |
 | [Improving monitors](themes/monitor-methods.md) | How can monitors be made better at reading the CoT? | 14 | 17 |
+
+### Evaluation
+
+| Theme | Question | Papers | Cross-listed |
+| --- | --- | ---: | ---: |
 | [Benchmarks and testbeds](themes/benchmarks.md) | Which datasets and environments test CoT monitoring? | 11 | 9 |
 | [Validity of metrics](themes/metric-validity.md) | Do faithfulness and monitorability metrics measure what they claim? | 37 | 28 |
 | [Evidence for monitoring effectiveness](themes/monitoring-effectiveness.md) | Does CoT monitoring actually catch misbehavior, and do the tests show it? | 21 | 24 |
+
+### Outlook and related work
+
+| Theme | Question | Papers | Cross-listed |
+| --- | --- | ---: | ---: |
 | [Outlook and policy](themes/outlook-and-policy.md) | Will CoT monitoring stay useful, and what should developers and policymakers do? | 17 | 20 |
 | [Self-reports and self-explanations](themes/self-reports.md) | Do models' answers about their own reasoning match what they did? | 17 | 14 |
 

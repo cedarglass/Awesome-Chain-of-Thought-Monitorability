@@ -176,13 +176,16 @@ def build_readme(themes, papers, counts):
         "as a title-only link (↗). BibTeX for every entry is in [`references.bib`](references.bib); "
         "the key is shown on each entry.\n",
         "## Themes\n",
-        "| Theme | Question | Papers | Cross-listed |",
-        "| --- | --- | ---: | ---: |",
     ]
-    for t in themes:
-        h, c = counts[t["slug"]]
-        out.append(f"| [{t['title']}](themes/{t['slug']}.md) | {t['question']} | {h} | {c} |")
-    out.append("")
+    cats = list(dict.fromkeys(t["category"] for t in themes))
+    out.append(" · ".join(f"[{c}](#{anchor(c)})" for c in cats) + "\n")
+    for c in cats:
+        members = [t for t in themes if t["category"] == c]
+        out += [f"### {c}\n", "| Theme | Question | Papers | Cross-listed |", "| --- | --- | ---: | ---: |"]
+        for t in members:
+            h, x = counts[t["slug"]]
+            out.append(f"| [{t['title']}](themes/{t['slug']}.md) | {t['question']} | {h} | {x} |")
+        out.append("")
     recent = sorted([p for p in papers if str(p.get("date") or "") >= "2026-07-01"], key=sort_key, reverse=True)
     out += [
         "## Recently added\n",
