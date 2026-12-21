@@ -6,7 +6,7 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md) [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](LICENSE)
 
-**381 works** (317 papers, 53 blog and forum posts, 11 lab reports), organised into 20 themes. Last updated 2026-12-18.
+**381 works** (317 papers, 53 blog and forum posts, 11 lab reports), organised into 20 themes. Last updated 2026-12-21.
 
 Each work has one main entry, on the theme page where it fits best. Other pages it bears on list it as a title-only link (↗). BibTeX for every entry is in [`references.bib`](references.bib); the key is shown on each entry.
 
