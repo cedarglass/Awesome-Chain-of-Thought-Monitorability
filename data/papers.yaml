@@ -6037,13 +6037,14 @@
       howpublished = {\url{https://openai.com/index/how-we-detect-frontier-model-misalignment}},
       note = {OpenAI}
     }
-- key: anonymous2026red
+- key: shtepel2026red
   title: Red-Teaming Chain-of-Thought Monitors by Compressing Hidden Scratchpads
   authors:
-  - Anonymous
+  - Matan Shtepel
+  - Andrew Ilyas
   date: '2026-09-16'
   type: paper
-  venue: ICLR 2027 submission
+  venue: ICLR 2027
   links:
     openreview: https://openreview.net/forum?id=BrfyqUOt3X
     url: https://openreview.net/forum?id=BrfyqUOt3X
@@ -6056,12 +6057,12 @@
   peripheral: false
   tldr: Compares ways to elicit CoT-monitor evasion for red-teaming and finds that prompt optimisation and fine-tuning rarely beat plain prompting. An RL method that compresses a hidden scratchpad achieves much higher evasion than every other elicitation tested.
   bibtex: |-
-    @misc{anonymous2026red,
+    @misc{shtepel2026red,
       title = {{Red-Teaming Chain-of-Thought Monitors by Compressing Hidden Scratchpads}},
-      author = {Anonymous},
+      author = {Matan Shtepel and Andrew Ilyas},
       year = {2026},
       howpublished = {\url{https://openreview.net/forum?id=BrfyqUOt3X}},
-      note = {ICLR 2027 submission}
+      note = {ICLR 2027}
     }
 - key: chally2026untrusted
   title: 'Monitoring Untrusted Cyber-Offense Agents: A Control Evaluation on Real-Vulnerability Reproduction Tasks'

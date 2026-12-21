@@ -54,8 +54,8 @@ Does CoT monitoring actually catch misbehavior, and do the tests show it?
   Has an LLM attacker edit real Claude Code and Codex transcripts so that the agent causes a specified harm, revising until action-only monitors stop flagging it. A few human-verified attacks also evade a held-out frontier-developer monitor, so outside red-teamers can find failures in production monitors.
 
 - **Red-Teaming Chain-of-Thought Monitors by Compressing Hidden Scratchpads**  
-  [![OpenReview](https://img.shields.io/badge/OpenReview-forum-8c1b13.svg)](https://openreview.net/forum?id=BrfyqUOt3X) [![link](https://img.shields.io/badge/link-openreview.net-0f766e.svg)](https://openreview.net/forum?id=BrfyqUOt3X) ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![venue](https://img.shields.io/badge/venue-ICLR_2027_submission-334155.svg)  
-  Anonymous · 2026-09-16 · `anonymous2026red`  
+  [![OpenReview](https://img.shields.io/badge/OpenReview-forum-8c1b13.svg)](https://openreview.net/forum?id=BrfyqUOt3X) [![link](https://img.shields.io/badge/link-openreview.net-0f766e.svg)](https://openreview.net/forum?id=BrfyqUOt3X) ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![venue](https://img.shields.io/badge/venue-ICLR_2027-334155.svg)  
+  Matan Shtepel, Andrew Ilyas · 2026-09-16 · `shtepel2026red`  
   Compares ways to elicit CoT-monitor evasion for red-teaming and finds that prompt optimisation and fine-tuning rarely beat plain prompting. An RL method that compresses a hidden scratchpad achieves much higher evasion than every other elicitation tested.
 
 - **Chain-of-Thought Monitoring Can Be Unreliable in Implicit-Influence Settings**  
