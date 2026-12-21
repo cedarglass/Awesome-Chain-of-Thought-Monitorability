@@ -6329,16 +6329,16 @@
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2610.22841}
     }
-- key: anonymous2026reliance
+- key: dilgren2026reliance
   title: Chain-of-Thought Reliance does not Guarantee Monitorability
   authors:
-  - Anonymous
+  - Connor Dilgren
+  - Sarah Wiegreffe
   date: '2026-09-18'
   type: paper
-  venue: ICLR 2027 submission
   links:
+    arxiv: '2612.22997'
     openreview: https://openreview.net/forum?id=xIuaaiFQOs
-    url: https://openreview.net/forum?id=xIuaaiFQOs
   home:
     theme: necessity
     subtopic: necessity-limits
@@ -6348,14 +6348,15 @@
   - theme: causal-dependence
     subtopic: how-much
   peripheral: false
-  tldr: Varies task difficulty to change how much models rely on their CoT, then measures monitorability. In hint-based evaluations greater reliance does not help and can hurt, partly because CoTs get longer; in secret side-task evaluations it prevents completing the task without verbalizing it, but other evasion strategies remain.
+  tldr: Varies task difficulty to change how much models rely on their CoT, then measures monitorability. Greater reliance stops models completing a secret side task without verbalizing it, but in hint evaluations it does not help and can hurt, because a weaker monitor loses the verbalized hint in longer CoTs, and some models evade by persuading the monitor instead of hiding.
   bibtex: |-
-    @misc{anonymous2026reliance,
+    @misc{dilgren2026reliance,
       title = {{Chain-of-Thought Reliance does not Guarantee Monitorability}},
-      author = {Anonymous},
+      author = {Connor Dilgren and Sarah Wiegreffe},
       year = {2026},
-      howpublished = {\url{https://openreview.net/forum?id=xIuaaiFQOs}},
-      note = {ICLR 2027 submission}
+      eprint = {2612.22997},
+      archivePrefix = {arXiv},
+      url = {https://arxiv.org/abs/2612.22997}
     }
 - key: burger2026fail
   title: Chain of Thought Monitoring Can Fail Even When CoT Is Necessary
