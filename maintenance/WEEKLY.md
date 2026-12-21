@@ -19,7 +19,7 @@ For every candidate in `candidates.json`, decide **include** or **exclude**, and
 
 ## 3. Sweep sites the script cannot (agent)
 
-Check each site in `manual_sites` (search_queries.yaml) for items posted in the window about CoT monitorability: lab blogs, system cards and risk reports, and OpenReview submissions (web search; OpenReview blocks scripts). Add each in-scope item not already in `data/papers.yaml` to `decisions.yaml` with `cand: new:<short-slug>` and full metadata. For system cards and risk reports, read the CoT-monitorability sections of the primary document. Record which sites you checked, and what you found, in `maintenance/runs/<today>/manual_sweep.md`.
+Check each site in `manual_sites` (search_queries.yaml) for items posted in the window about CoT monitorability: lab blogs, system cards and risk reports, and OpenReview submissions (web search; OpenReview blocks scripts). Add each in-scope item not already in `data/papers.yaml` to `decisions.yaml` with `cand: new:<short-slug>` and full metadata. For system cards and risk reports, read the CoT-monitorability sections of the primary document. **OpenReview items:** OpenReview blocks automated access, so when an OpenReview submission cannot be read, search arXiv for its exact title and read it there. Also check whether entries listed with `Anonymous` authors have since appeared on arXiv or been de-anonymized (search the title); if so, update the entry's authors, links, venue, key and BibTeX directly in `data/papers.yaml` and list the change in the PR body. Record which sites you checked, and what you found, in `maintenance/runs/<today>/manual_sweep.md`.
 
 ### decisions.yaml format
 ```yaml
