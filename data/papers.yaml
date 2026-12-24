@@ -6354,6 +6354,64 @@
       howpublished = {\url{https://storage.googleapis.com/deepmind-media/gemini/gemini_4_safety_report.pdf}},
       note = {Google DeepMind}
     }
+- key: deepmind2026geminib
+  title: Gemini 4 Hydrogen Safety & Security Report
+  authors:
+  - Google DeepMind
+  date: '2026-11-12'
+  type: lab-report
+  venue: Google DeepMind
+  links:
+    url: https://storage.googleapis.com/deepmind-media/gemini/gemini_4_hydrogen_safety_report.pdf
+  home:
+    theme: monitoring-effectiveness
+    subtopic: deployment-evidence
+  also:
+  - theme: reasoning-outside-cot
+    subtopic: no-cot-capability
+  - theme: cot-controllability
+    subtopic: measuring-controllability
+  - theme: monitoring-awareness
+    subtopic: monitoring-awareness
+  peripheral: false
+  tldr: Refreshes the CoT transparency assessment for Gemini 4 Hydrogen and carries forward Argon's monitor-evasion and encoded-reasoning conclusions. An earlier Hydrogen checkpoint scores below Argon on no-CoT reasoning and CoT controllability, an audit finds no RL grader or monitor reading the CoT, and a review of flagged thoughts finds no CoT monitor evasion.
+  bibtex: |-
+    @misc{deepmind2026geminib,
+      title = {{Gemini 4 Hydrogen Safety \& Security Report}},
+      author = {Google DeepMind},
+      year = {2026},
+      howpublished = {\url{https://storage.googleapis.com/deepmind-media/gemini/gemini_4_hydrogen_safety_report.pdf}},
+      note = {Google DeepMind}
+    }
+- key: deepmind2026geminic
+  title: Gemini 4 Neon Safety & Security Report
+  authors:
+  - Google DeepMind
+  date: '2026-11-24'
+  type: lab-report
+  venue: Google DeepMind
+  links:
+    url: https://storage.googleapis.com/deepmind-media/gemini/gemini_4_neon_safety_report.pdf
+  home:
+    theme: monitoring-effectiveness
+    subtopic: deployment-evidence
+  also:
+  - theme: reasoning-outside-cot
+    subtopic: no-cot-capability
+  - theme: cot-controllability
+    subtopic: measuring-controllability
+  - theme: monitoring-awareness
+    subtopic: monitoring-awareness
+  peripheral: false
+  tldr: Refreshes the CoT transparency assessment for Gemini 4 Neon and reports no degradation in monitorability, again carrying forward Argon's monitor-evasion and encoded-reasoning conclusions. Neon's no-CoT reasoning score is above Hydrogen's but below Carbon's and Argon's, its CoT controllability is close to Carbon's, and some RL stages now add content-blind KL regularization on reasoning tokens.
+  bibtex: |-
+    @misc{deepmind2026geminic,
+      title = {{Gemini 4 Neon Safety \& Security Report}},
+      author = {Google DeepMind},
+      year = {2026},
+      howpublished = {\url{https://storage.googleapis.com/deepmind-media/gemini/gemini_4_neon_safety_report.pdf}},
+      note = {Google DeepMind}
+    }
 - key: greenblatt2026brief
   title: Brief independent investigation of agents' behavior, reasoning and collaboration in the OpenAI / Hugging Face hacking incident
   authors:
@@ -6839,6 +6897,35 @@
       year = {2026},
       howpublished = {\url{https://www.lesswrong.com/posts/CGBJmXgwWpiDqNvGB/control-evals-are-pretty-cursed}},
       note = {Alignment Forum}
+    }
+- key: jurkovic2026review
+  title: Review of the "Misalignment in high-stakes settings" section in Anthropic's Risk Report (August 2026)
+  authors:
+  - Nikola Jurkovic
+  - Tim Hua
+  - Beth Barnes
+  date: '2026-10-20'
+  type: lab-report
+  venue: METR
+  links:
+    url: https://metr.org/blog/2026-10-20-misalignment-risk-report-august-2026-review/
+  home:
+    theme: monitoring-effectiveness
+    subtopic: evasion-test-validity
+  also:
+  - theme: evasion
+    subtopic: misleading-the-monitor
+  - theme: hybrid-monitoring
+    subtopic: general
+  peripheral: false
+  tldr: METR agrees that misalignment risk from the covered models is low, mainly because of limited capabilities, but argues that Anthropic's covert-capability evaluations are a poor proxy for evading its production monitors. The hidden-CoT SHADE-Arena variant cannot test whether reasoning that rationalizes an action fools a monitor that reads the CoT, which METR notes happened in a later Mythos 5 incident.
+  bibtex: |-
+    @misc{jurkovic2026review,
+      title = {{Review of the "Misalignment in high-stakes settings" section in Anthropic's Risk Report (August 2026)}},
+      author = {Nikola Jurkovic and Tim Hua and Beth Barnes},
+      year = {2026},
+      howpublished = {\url{https://metr.org/blog/2026-10-20-misalignment-risk-report-august-2026-review/}},
+      note = {METR}
     }
 - key: kozhevnikov2026screwtape
   title: 'Screwtape: Adversarial Transcript Editing for Monitor Red-Teaming'
