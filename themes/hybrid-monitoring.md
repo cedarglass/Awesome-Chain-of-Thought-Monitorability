@@ -4,7 +4,7 @@
 
 What does reading the CoT add over watching actions and outputs?
 
-**4 papers** on this page, plus 22 cross-listed from other pages (↗). Newest first within each group.
+**4 papers** on this page, plus 25 cross-listed from other pages (↗). Newest first within each group.
 
 **Badges:** ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) · source links (arXiv, OpenReview, web) · ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg) tangential to this theme · ↗ main entry on another page.
 
@@ -37,6 +37,9 @@ What does reading the CoT add over watching actions and outputs?
   Compares CoT monitors with action-only monitors when a model is told to pursue a harmful side task while coding. CoT monitoring catches subtle sabotage that action-only monitors miss, but misleading rationalizations in the CoT fool it on obvious sabotage; a hybrid monitor that scores reasoning and actions separately and averages them beats both.
 
 
+- ↗ **IM2 Reinforcement Learning Safety Case (redacted)** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
+- ↗ **Independent Assessment of Anthropic’s Agent Control and Monitoring Systems** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
+- ↗ **GPT-Ada: Addendum to the GPT-6.3 Astra System Card (Monitorability, Section 4.2)** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
 - ↗ **GPT-6.3 Astra System Card: Alignment and Monitorability (Sections 4.1.3 and 4.2)** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
 - ↗ **Alignment Risk Update: December 2026** · main entry in [Outlook and policy](outlook-and-policy.md#trends-in-monitorability)
 - ↗ **TraceWitness: Evidence-Grounded Evaluation of Chain-of-Thought Reconstructions** · main entry in [Benchmarks and testbeds](benchmarks.md#monitorability-and-faithfulness-benchmarks)

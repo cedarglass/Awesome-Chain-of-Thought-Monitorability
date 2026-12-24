@@ -4,17 +4,22 @@
 
 Does the answer actually depend on the written CoT?
 
-**33 papers** on this page, plus 41 cross-listed from other pages (↗). Newest first within each group.
+**35 papers** on this page, plus 45 cross-listed from other pages (↗). Newest first within each group.
 
 **Badges:** ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) · source links (arXiv, OpenReview, web) · ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg) tangential to this theme · ↗ main entry on another page.
 
-**Groups:** [How much the answer depends on the CoT](#how-much-the-answer-depends-on-the-cot) (11) · [Which steps carry the influence](#which-steps-carry-the-influence) (7) · [When the answer is settled](#when-the-answer-is-settled) (13) · [Comparing dependence measures](#comparing-dependence-measures) (2)
+**Groups:** [How much the answer depends on the CoT](#how-much-the-answer-depends-on-the-cot) (12) · [Which steps carry the influence](#which-steps-carry-the-influence) (8) · [When the answer is settled](#when-the-answer-is-settled) (13) · [Comparing dependence measures](#comparing-dependence-measures) (2)
 
 [← All themes](../README.md)
 
 ---
 
 ## How much the answer depends on the CoT
+
+- **Does Reasoning Autonomously Drive? Enforcing Reasoning In VLAs with REnF**  
+  [![arXiv](https://img.shields.io/badge/arXiv-2612.31971-b31b1b.svg)](https://arxiv.org/abs/2612.31971) [![alphaXiv](https://img.shields.io/badge/alphaXiv-overview-4b5563.svg)](https://www.alphaxiv.org/overview/2612.31971) ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg)  
+  Anh Dung Dinh et al. · 2026-12-19 · `dinh2026autonomously`  
+  Finds that driving vision-language-action models largely ignore their reasoning tokens when producing trajectories, even in extreme cases where the reasoning is informative. Proposes a sampling method that strengthens the influence of the reasoning, with a scorer to filter unsafe trajectories.
 
 - **When Linguistic Annotations Hurt Downstream MT: Causal Evidence from Interlinear Glossed Bribri**  
   [![arXiv](https://img.shields.io/badge/arXiv-2612.22789-b31b1b.svg)](https://arxiv.org/abs/2612.22789) [![alphaXiv](https://img.shields.io/badge/alphaXiv-overview-4b5563.svg)](https://www.alphaxiv.org/overview/2612.22789) ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg)  
@@ -72,6 +77,7 @@ Does the answer actually depend on the written CoT?
   Truncates, corrupts and paraphrases CoTs to see whether the answer changes. How much models rely on the CoT varies widely across tasks, the gain is not explained by extra compute or phrasing alone, and larger models tend to rely on their CoT less.
 
 
+- ↗ **Shared Value Bias: Can a Stereotype Justify Unfair Blame?** · main entry in [Training effects](training-effects.md#distillation-and-supervised-fine-tuning)
 - ↗ **Dissociated Reasoning: RL Can Make a Model's Answer Contradict Its Own Chain of Thought** · main entry in [Training effects](training-effects.md#outcome-based-rl)
 - ↗ **High-Fertility Languages Reason in Compressed, Load-Bearing Chains** · main entry in [Prompt and input framing](prompt-framing.md#languages-and-modalities)
 - ↗ **Disentangling Verbalized Evaluation Awareness and Refusal through Neuron-Level Intervention** · main entry in [Evaluation and monitoring awareness](monitoring-awareness.md#evaluation-awareness)
@@ -88,6 +94,7 @@ Does the answer actually depend on the written CoT?
 - ↗ **Outcome Rewards Do Not Guarantee Verifiable or Causally Important Reasoning** · main entry in [Answer sufficiency](answer-sufficiency.md#answer-sufficiency)
 - ↗ **Reasoning Traces Shape Outputs but Models Won't Say So** · main entry in [Self-reports and self-explanations](self-reports.md#self-explanations)
 - ↗ **Monitorability as a Free Gift: How RLVR Spontaneously Aligns Reasoning** · main entry in [Training effects](training-effects.md#outcome-based-rl)
+- ↗ **Do Latent Tokens Think? A Causal and Adversarial Analysis of Chain-of-Continuous-Thought** · main entry in [Reasoning outside the CoT](reasoning-outside-cot.md#latent-reasoning-architectures)
 - ↗ **Measuring the Faithfulness of Thinking Drafts in Large Reasoning Models** · main entry in [Causal dependence](causal-dependence.md#which-steps-carry-the-influence)
 - ↗ **Beyond Semantics: The Unreasonable Effectiveness of Reasonless Intermediate Tokens** · main entry in [Reasoning outside the CoT](reasoning-outside-cot.md#filler-tokens-and-uninformative-intermediate-tokens)
 - ↗ **Towards Better Chain-of-Thought: A Reflection on Effectiveness and Faithfulness** · main entry in [Training for monitorability](training-for-monitorability.md#inference-time-methods-no-retraining)
@@ -96,6 +103,11 @@ Does the answer actually depend on the written CoT?
 
 
 ## Which steps carry the influence
+
+- **Which Embodied Reasoning Fields Matter? An Intervention-Guided Compact Textual Interface for VLAs**  
+  [![arXiv](https://img.shields.io/badge/arXiv-2612.32213-b31b1b.svg)](https://arxiv.org/abs/2612.32213) [![alphaXiv](https://img.shields.io/badge/alphaXiv-overview-4b5563.svg)](https://www.alphaxiv.org/overview/2612.32213) ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg)  
+  Junyi Zhao et al. · 2026-12-19 · `zhao2026which`  
+  Intervenes on seven reasoning fields of a robot vision-language-action model and finds that coordinate fields have little direct influence on gripper predictions near state transitions, while the motion command and its rationale matter jointly. A compact version keeps only the subtask and motion command and follows edits to them more reliably.
 
 - **Thought anchors don't transfer between models**  
   [![link](https://img.shields.io/badge/link-LessWrong-0f766e.svg)](https://www.lesswrong.com/posts/EmcEPCFSKKMtCBBkw/thought-anchors-don-t-transfer-between-models) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![venue](https://img.shields.io/badge/venue-LessWrong-334155.svg) ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg)  
@@ -133,11 +145,13 @@ Does the answer actually depend on the written CoT?
   Erases the information in individual reasoning steps from the model's parameters by unlearning and checks whether the prediction changes. Unlearning key steps often changes the answer, and CoTs generated after unlearning support different answers.
 
 
+- ↗ **Reversal Blocking: Which Steps Must Stay in a Transformer's Chain of Thought?** · main entry in [Reasoning outside the CoT](reasoning-outside-cot.md#theory-and-limits)
 - ↗ **Reasoning in Two Dimensions: Quantifying Chain-of-Thought Faithfulness and Efficiency** · main entry in [Validity of metrics](metric-validity.md#faithfulness-metrics)
 - ↗ **How Post-Training Influences Verbalized Algorithmic Computation in Language Models** · main entry in [Training effects](training-effects.md#outcome-based-rl)
 - ↗ **Causal Chain of Thought: Mitigating Attention Leakage via Context Isolation** · main entry in [Training for monitorability](training-for-monitorability.md#inference-time-methods-no-retraining)
 - ↗ **Are Stated Reasoning Steps Causally Load-Bearing?** · main entry in [Causal dependence](causal-dependence.md#comparing-dependence-measures)
 - ↗ **Legibility is Not Interpretability: Comparing Judged and Actual Importance in Chain-Of-Thought Reasoning** · main entry in [Validity of metrics](metric-validity.md#llm-judges-and-proxies)
+- ↗ **Verbalized Eval Awareness Inflates Measured Safety** · main entry in [Evaluation and monitoring awareness](monitoring-awareness.md#evaluation-awareness)
 - ↗ **Mechanistic Evidence for Faithfulness Decay in Chain-of-Thought Reasoning** · main entry in [Causal dependence](causal-dependence.md#when-the-answer-is-settled)
 
 

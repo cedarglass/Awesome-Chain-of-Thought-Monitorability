@@ -4,17 +4,27 @@
 
 Does the CoT reveal what actually influenced the answer?
 
-**31 papers** on this page, plus 40 cross-listed from other pages (↗). Newest first within each group.
+**33 papers** on this page, plus 44 cross-listed from other pages (↗). Newest first within each group.
 
 **Badges:** ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) · source links (arXiv, OpenReview, web) · ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg) tangential to this theme · ↗ main entry on another page.
 
-**Groups:** [Verbalizing hints and cues](#verbalizing-hints-and-cues) (15) · [Predicting behavior on changed inputs](#predicting-behavior-on-changed-inputs) (4) · [Checking the CoT against internal evidence](#checking-the-cot-against-internal-evidence) (9) · [Disclosure in applied domains](#disclosure-in-applied-domains) (3)
+**Groups:** [Verbalizing hints and cues](#verbalizing-hints-and-cues) (17) · [Predicting behavior on changed inputs](#predicting-behavior-on-changed-inputs) (4) · [Checking the CoT against internal evidence](#checking-the-cot-against-internal-evidence) (9) · [Disclosure in applied domains](#disclosure-in-applied-domains) (3)
 
 [← All themes](../README.md)
 
 ---
 
 ## Verbalizing hints and cues
+
+- **Do LLM Debaters Mention the Votes That Change Their Answers?**  
+  [![arXiv](https://img.shields.io/badge/arXiv-2612.37633-b31b1b.svg)](https://arxiv.org/abs/2612.37633) [![alphaXiv](https://img.shields.io/badge/alphaXiv-overview-4b5563.svg)](https://www.alphaxiv.org/overview/2612.37633) ![type](https://img.shields.io/badge/type-paper-2563eb.svg)  
+  Yaroslav Rogoza · 2026-12-22 · `rogoza2026debaters`  
+  Replays LLM debaters' decisions with and without peer votes to estimate how often the votes caused a change of answer, and finds that explanations mention peers far less often than that. In a separate set of exam replies from one model, reasoning traces mention peers much more often than the explanations do.
+
+- **SightFirst: When Reasoning Amplifies Visual Sycophancy**  
+  [![arXiv](https://img.shields.io/badge/arXiv-2612.35340-b31b1b.svg)](https://arxiv.org/abs/2612.35340) [![alphaXiv](https://img.shields.io/badge/alphaXiv-overview-4b5563.svg)](https://www.alphaxiv.org/overview/2612.35340) ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg)  
+  Zuowei Zhang et al. · 2026-12-21 · `zhang2026sightfirst`  
+  Tells vision-language models that peers prefer the image they ranked lower, and finds that more reasoning effort makes one model reverse its choice more often. In most audited reversals, the model recasts a visual strength as a weakness, or the reverse, without endorsing the peer opinion.
 
 - **Interventions to reduce reward hacking: promises help, deals don't**  
   [![link](https://img.shields.io/badge/link-LessWrong-0f766e.svg)](https://www.lesswrong.com/posts/2daA3CmjfSEqKBuyJ/interventions-to-reduce-reward-hacking-promises-help-deals) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![venue](https://img.shields.io/badge/venue-LessWrong-334155.svg) ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg)  
@@ -92,6 +102,7 @@ Does the CoT reveal what actually influenced the answer?
   Adds biasing features to prompts, such as always making the few-shot answer "(A)", and finds that models follow them while their CoTs rationalize the biased answer without mentioning the bias. The same happens with social stereotypes.
 
 
+- ↗ **Reasoning as Alibi: Introspective Blindness and Observer Collapse in Emergent AI Defeat Devices** · main entry in [Self-reports and self-explanations](self-reports.md#introspection-and-elicited-reports)
 - ↗ **To Fool a Judge, Fool Yourself: CoT and White-Box Monitors Can Miss Biases Learned via RL with LLM Judges** · main entry in [Training effects](training-effects.md#outcome-based-rl)
 - ↗ **Necessary but Not Sufficient: Auditing Same-Answer Counterfactuals for Chain-of-Thought Faithfulness** · main entry in [Validity of metrics](metric-validity.md#faithfulness-metrics)
 - ↗ **Correctness Conditioning as Selection in Chain-of-Thought Faithfulness Evaluation** · main entry in [Validity of metrics](metric-validity.md#faithfulness-metrics)
@@ -118,6 +129,8 @@ Does the CoT reveal what actually influenced the answer?
 - ↗ **Measuring Chain-of-Thought Monitorability Through Faithfulness and Verbosity** · main entry in [Answer sufficiency](answer-sufficiency.md#answer-sufficiency)
 - ↗ **Thought Branches: Interpreting LLM Reasoning Requires Resampling** · main entry in [Causal dependence](causal-dependence.md#which-steps-carry-the-influence)
 - ↗ **Teaching Models to Verbalize Reward Hacking in Chain-of-Thought Reasoning** · main entry in [Training for monitorability](training-for-monitorability.md#training-for-disclosure-and-legibility)
+- ↗ **Walk the Talk? Measuring the Faithfulness of Large Language Model Explanations** · main entry in [Self-reports and self-explanations](self-reports.md#self-explanations)
+- ↗ **Bias-Augmented Consistency Training Reduces Biased Reasoning in Chain-of-Thought** · main entry in [Training for monitorability](training-for-monitorability.md#training-for-disclosure-and-legibility)
 
 
 ## Predicting behavior on changed inputs
@@ -220,6 +233,7 @@ Does the CoT reveal what actually influenced the answer?
   Injects fabricated evidence or bare assertions into medical questions. Models follow the assertion more yet disclose it less, cues are disclosed far more often in reasoning traces than in final responses, and a monitor reading an open trace catches corrupted decisions much better than one reading only responses.
 
 
+- ↗ **SightFirst: When Reasoning Amplifies Visual Sycophancy** · main entry in [Factor disclosure](factor-disclosure.md#verbalizing-hints-and-cues)
 - ↗ **Cited, but Not Heard: Counterfactual Self-Explanations for Interpretable Spoken Language Assessment** · main entry in [Self-reports and self-explanations](self-reports.md#self-explanations)
 - ↗ **Chain of Thought Monitoring Can Fail Even When CoT Is Necessary** · main entry in [CoT necessity](necessity.md#necessary-but-still-not-disclosed)
 - ↗ **Emergent Unfaithfulness: How Alignment Training Causes Language Models to Silently Override Task Faithfulness** · main entry in [Training effects](training-effects.md#preference-optimization-and-other-post-training-stages)

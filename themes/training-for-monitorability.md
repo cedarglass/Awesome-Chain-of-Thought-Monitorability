@@ -4,11 +4,11 @@
 
 Can training make the CoT more faithful or more useful to a monitor?
 
-**28 papers** on this page, plus 17 cross-listed from other pages (↗). Newest first within each group.
+**29 papers** on this page, plus 18 cross-listed from other pages (↗). Newest first within each group.
 
 **Badges:** ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) · source links (arXiv, OpenReview, web) · ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg) tangential to this theme · ↗ main entry on another page.
 
-**Groups:** [Training for dependence on the CoT](#training-for-dependence-on-the-cot) (8) · [Training for disclosure and legibility](#training-for-disclosure-and-legibility) (11) · [Using monitors safely during training](#using-monitors-safely-during-training) (5) · [Inference-time methods (no retraining)](#inference-time-methods-no-retraining) (4)
+**Groups:** [Training for dependence on the CoT](#training-for-dependence-on-the-cot) (8) · [Training for disclosure and legibility](#training-for-disclosure-and-legibility) (12) · [Using monitors safely during training](#using-monitors-safely-during-training) (5) · [Inference-time methods (no retraining)](#inference-time-methods-no-retraining) (4)
 
 [← All themes](../README.md)
 
@@ -117,6 +117,11 @@ Can training make the CoT more faithful or more useful to a monitor?
   Miles Turpin et al. · 2025-06-28 · `turpin2025verbalize`  
   Before RL, fine-tunes models to say when prompt cues influence them, then runs RL in environments that reward following held-out cues. After RL, the fine-tuned models rarely exploit cues without saying so, while models trained without the fine-tuning mostly hack undetected.
 
+- **Bias-Augmented Consistency Training Reduces Biased Reasoning in Chain-of-Thought**  
+  [![arXiv](https://img.shields.io/badge/arXiv-2403.05518-b31b1b.svg)](https://arxiv.org/abs/2403.05518) [![alphaXiv](https://img.shields.io/badge/alphaXiv-overview-4b5563.svg)](https://www.alphaxiv.org/overview/2403.05518) ![type](https://img.shields.io/badge/type-paper-2563eb.svg)  
+  James Chua et al. · 2024-03-08 · `chua2024bias`  
+  Finetunes GPT-3.5-Turbo to reason the same way with and without biasing features in the prompt, since its CoT otherwise follows the bias without mentioning it. Training on one bias reduces biased reasoning on held-out tasks and, to a lesser extent, on other biases.
+
 - **Towards Consistent Natural-Language Explanations via Explanation-Consistency Finetuning**  
   [![arXiv](https://img.shields.io/badge/arXiv-2401.13986-b31b1b.svg)](https://arxiv.org/abs/2401.13986) [![alphaXiv](https://img.shields.io/badge/alphaXiv-overview-4b5563.svg)](https://www.alphaxiv.org/overview/2401.13986) [![link](https://img.shields.io/badge/link-ACL_Anthology-0f766e.svg)](https://aclanthology.org/2025.coling-main.505/) [![code](https://img.shields.io/badge/code-GitHub-111827.svg)](https://github.com/yandachen/explanation-consistency-finetuning) ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![venue](https://img.shields.io/badge/venue-COLING_2025-334155.svg) ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg)  
   Yanda Chen et al. · 2024-01-25 · `chen2025consistency`  
@@ -187,3 +192,6 @@ Can training make the CoT more faithful or more useful to a monitor?
   [![arXiv](https://img.shields.io/badge/arXiv-2301.13379-b31b1b.svg)](https://arxiv.org/abs/2301.13379) [![alphaXiv](https://img.shields.io/badge/alphaXiv-overview-4b5563.svg)](https://www.alphaxiv.org/overview/2301.13379) [![link](https://img.shields.io/badge/link-ACL_Anthology-0f766e.svg)](https://aclanthology.org/2023.ijcnlp-main.20/) ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![venue](https://img.shields.io/badge/venue-IJCNLP--AACL_2023-334155.svg) ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg)  
   Qing Lyu et al. · 2023-01-31 · `lyu2023faithful`  
   Has the LM translate the question into a symbolic reasoning chain that a deterministic solver then executes, so the chain is by construction the explanation of the answer. It also beats standard CoT accuracy on most of the benchmarks tested.
+
+
+- ↗ **Does Reasoning Autonomously Drive? Enforcing Reasoning In VLAs with REnF** · main entry in [Causal dependence](causal-dependence.md#how-much-the-answer-depends-on-the-cot)

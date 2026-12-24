@@ -4,17 +4,22 @@
 
 Can models deliberately shape what their CoT says?
 
-**9 papers** on this page, plus 12 cross-listed from other pages (↗). Newest first within each group.
+**12 papers** on this page, plus 17 cross-listed from other pages (↗). Newest first within each group.
 
 **Badges:** ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) · source links (arXiv, OpenReview, web) · ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg) tangential to this theme · ↗ main entry on another page.
 
-**Groups:** [Measuring controllability](#measuring-controllability) (6) · [Controllability and monitorability](#controllability-and-monitorability) (3)
+**Groups:** [Measuring controllability](#measuring-controllability) (9) · [Controllability and monitorability](#controllability-and-monitorability) (3)
 
 [← All themes](../README.md)
 
 ---
 
 ## Measuring controllability
+
+- **Chain-of-Thought Controllability Evaluations are Underelicited**  
+  [![arXiv](https://img.shields.io/badge/arXiv-2612.35873-b31b1b.svg)](https://arxiv.org/abs/2612.35873) [![alphaXiv](https://img.shields.io/badge/alphaXiv-overview-4b5563.svg)](https://www.alphaxiv.org/overview/2612.35873) ![type](https://img.shields.io/badge/type-paper-2563eb.svg)  
+  Sebastian Prasanna, Arun Jose, Jurgis Kemeklis · 2026-12-21 · `prasanna2026controllability`  
+  Applies prompt optimization, few-shot prompting and finetuning of a small random subset of LoRA parameters to CoT-controllability tests, and finds that standard evaluations understate the capability. When gpt-oss-120b is told to hide its use of a hint, the elicited models are caught less often by a CoT monitor.
 
 - **CoT Controllability Findings Don't Survive Better Prompting**  
   [![link](https://img.shields.io/badge/link-LessWrong-0f766e.svg)](https://www.lesswrong.com/posts/C45eJKFjYxhz8wakb/cot-controllability-findings-don-t-survive-better-prompting) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![venue](https://img.shields.io/badge/venue-LessWrong-334155.svg)  
@@ -31,6 +36,11 @@ Can models deliberately shape what their CoT says?
   Uriel Dolev, Idan Schwartz, Yoav Goldberg · 2026-10-16 · `dolev2026selfinstructed`  
   Places the CoT constraint as a self-instruction inside the model's reasoning instead of in the user prompt, and controllability rises sharply; even a generic reminder helps, and a user-prompt instruction can get the model to write the self-instruction itself. Self-instruction also enables monitor evasion in a realistic monitoring setup.
 
+- **System Card: Claude Opus 5.5**  
+  [![link](https://img.shields.io/badge/link-assets.claude.com-0f766e.svg)](https://assets.claude.com/fc1b44717c85dc068bc6ba5024219938094694bd.pdf) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) ![venue](https://img.shields.io/badge/venue-Anthropic-334155.svg) ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg)  
+  Anthropic · 2026-09-22 · `anthropic2026systemc`  
+  Measures how well Claude Opus 5.5 follows instructions about its own extended thinking (Section 6.6.4.4). Its CoT controllability is similar to that of Opus 4.7, which Anthropic treats as weak evidence that its CoT is more monitorable than that of Mythos 5.1.
+
 - **Do Reasoning Models Even Start? Decomposing CoT Controllability**  
   [![OpenReview](https://img.shields.io/badge/OpenReview-forum-8c1b13.svg)](https://openreview.net/forum?id=tDyJg58OWp) [![link](https://img.shields.io/badge/link-openreview.net-0f766e.svg)](https://openreview.net/forum?id=tDyJg58OWp) ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![venue](https://img.shields.io/badge/venue-ICLR_2027_submission_(desk--rejected)-334155.svg)  
   2026-09-19 · `anon2026even`  
@@ -41,17 +51,25 @@ Can models deliberately shape what their CoT says?
   Arun Jose · 2026-09-11 · `jose2026underelicited`  
   Has Claude iterate on prompt templates for the CoT-Control eval and finds simple prompts (repeating the rule, self-monitoring, few-shot examples) raise open models' controllability roughly 2-3x, with gains carrying over to held-out control tasks. Argues published controllability numbers are under-elicited, though probably not enough to undermine current CoT monitoring.
 
+- **Fine-tuning experiments on CoT controllability**  
+  [![link](https://img.shields.io/badge/link-METR-0f766e.svg)](https://metr.org/blog/2026-04-01-fine-tuning-cot-controllability/) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![venue](https://img.shields.io/badge/venue-METR-334155.svg)  
+  Kei Nishimura-Gasparian, Neev Parikh · 2026-04-01 · `nishimuragasparian2026fine`  
+  Fine-tunes four open-weight reasoning models on a small set of examples that follow instructions about their reasoning. CoT controllability on a different test suite rises on average but stays low, suggesting that low controllability may not be robust to accidental optimization pressure.
+
 - **Reasoning Models Struggle to Control their Chains of Thought**  
   [![arXiv](https://img.shields.io/badge/arXiv-2603.05706-b31b1b.svg)](https://arxiv.org/abs/2603.05706) [![alphaXiv](https://img.shields.io/badge/alphaXiv-overview-4b5563.svg)](https://www.alphaxiv.org/overview/2603.05706) ![type](https://img.shields.io/badge/type-paper-2563eb.svg)  
   Chen Yueh-Han et al. · 2026-03-05 · `yuehhan2026cotcontrol`  
   Introduces CoT-Control, which asks models to solve problems while obeying instructions about their CoT (e.g. avoid a word). Models control their CoT far less than their final output; controllability rises with model size, falls with more RL, test-time compute and difficulty, and stays low under incentives to evade a monitor and under adversarial prompt optimization.
 
 
+- ↗ **2026 Assessment of Frontier Model Chain-of-Thought Monitorability** · main entry in [Outlook and policy](outlook-and-policy.md#trends-in-monitorability)
+- ↗ **GPT-Ada: Addendum to the GPT-6.3 Astra System Card (Monitorability, Section 4.2)** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
 - ↗ **GPT-6.3 Astra System Card: Alignment and Monitorability (Sections 4.1.3 and 4.2)** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
 - ↗ **Evidence and Trends in AI Monitorability** · main entry in [Outlook and policy](outlook-and-policy.md#trends-in-monitorability)
 - ↗ **GPT-6.2 Astra and Sol System Card: Alignment and Monitorability (Sections 4.1.6 and 4.2)** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
 - ↗ **System Card: Claude Fable 5.2 & Claude Mythos 5.2** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
 - ↗ **System Card: Claude Fable 5.1 & Claude Mythos 5.1** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
+- ↗ **System Card: Claude Fable 5 & Claude Mythos 5** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
 
 
 ## Controllability and monitorability
@@ -72,6 +90,8 @@ Can models deliberately shape what their CoT says?
   Fine-tunes eight models on synthetic documents describing a CoT monitor. Monitor-aware models get more misbehavior past the monitor than unaware controls and learn under RL to reward-hack undetected faster; across models, obfuscation success tracks CoT controllability.
 
 
+- ↗ **Working around monitors with CoT control** · main entry in [Evaluation and monitoring awareness](monitoring-awareness.md#awareness-of-cot-monitoring)
+- ↗ **Chain-of-Thought Controllability Evaluations are Underelicited** · main entry in [CoT controllability](cot-controllability.md#measuring-controllability)
 - ↗ **What affects chain-of-thought monitorability across the model lifecycle?** · main entry in [Training effects](training-effects.md#outcome-based-rl)
 - ↗ **The First Few Tokens Matter: Understanding Chain-of-Thought Controllability** · main entry in [CoT controllability](cot-controllability.md#measuring-controllability)
 - ↗ **Gemini 4 Argon Safety & Security Report** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
