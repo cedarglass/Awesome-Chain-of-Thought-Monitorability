@@ -6,7 +6,7 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md) [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](LICENSE)
 
-**381 works** (317 papers, 53 blog and forum posts, 11 lab reports), organised into 20 themes. Last updated 2026-12-21.
+**437 works** (345 papers, 72 blog and forum posts, 20 lab reports), organised into 20 themes. Last updated 2026-12-24.
 
 Each work has one main entry, on the theme page where it fits best. Other pages it bears on list it as a title-only link (↗). BibTeX for every entry is in [`references.bib`](references.bib); the key is shown on each entry.
 
@@ -18,8 +18,8 @@ Each work has one main entry, on the theme page where it fits best. Other pages 
 
 | Theme | Question | Papers | Cross-listed |
 | --- | --- | ---: | ---: |
-| [Causal dependence](themes/causal-dependence.md) | Does the answer actually depend on the written CoT? | 33 | 41 |
-| [Factor disclosure](themes/factor-disclosure.md) | Does the CoT reveal what actually influenced the answer? | 31 | 40 |
+| [Causal dependence](themes/causal-dependence.md) | Does the answer actually depend on the written CoT? | 35 | 45 |
+| [Factor disclosure](themes/factor-disclosure.md) | Does the CoT reveal what actually influenced the answer? | 33 | 44 |
 | [Answer sufficiency](themes/answer-sufficiency.md) | Can a reader recover the answer or decision from the CoT alone? | 4 | 2 |
 
 ### When reasoning appears in the CoT
@@ -27,55 +27,79 @@ Each work has one main entry, on the theme page where it fits best. Other pages 
 | Theme | Question | Papers | Cross-listed |
 | --- | --- | ---: | ---: |
 | [CoT necessity](themes/necessity.md) | When does a task force reasoning into the CoT, and does that make it monitorable? | 7 | 8 |
-| [Reasoning outside the CoT](themes/reasoning-outside-cot.md) | How much reasoning can happen without a readable CoT? | 38 | 29 |
-| [Prompt and input framing](themes/prompt-framing.md) | How do prompts, roles and languages change the CoT? | 6 | 7 |
+| [Reasoning outside the CoT](themes/reasoning-outside-cot.md) | How much reasoning can happen without a readable CoT? | 50 | 43 |
+| [Prompt and input framing](themes/prompt-framing.md) | How do prompts, roles and languages change the CoT? | 7 | 7 |
 
 ### How training changes the CoT
 
 | Theme | Question | Papers | Cross-listed |
 | --- | --- | ---: | ---: |
-| [Training effects](themes/training-effects.md) | How do existing training objectives change the CoT? | 34 | 40 |
-| [Training for monitorability](themes/training-for-monitorability.md) | Can training make the CoT more faithful or more useful to a monitor? | 28 | 17 |
+| [Training effects](themes/training-effects.md) | How do existing training objectives change the CoT? | 41 | 46 |
+| [Training for monitorability](themes/training-for-monitorability.md) | Can training make the CoT more faithful or more useful to a monitor? | 29 | 18 |
 
 ### Models adapting to oversight
 
 | Theme | Question | Papers | Cross-listed |
 | --- | --- | ---: | ---: |
-| [Evaluation and monitoring awareness](themes/monitoring-awareness.md) | Do models notice they are being evaluated or monitored, and does it change their behavior? | 22 | 14 |
-| [CoT controllability](themes/cot-controllability.md) | Can models deliberately shape what their CoT says? | 9 | 12 |
-| [Evading CoT monitors](themes/evasion.md) | Can models be prompted or trained to get misbehavior past a CoT monitor? | 22 | 32 |
+| [Evaluation and monitoring awareness](themes/monitoring-awareness.md) | Do models notice they are being evaluated or monitored, and does it change their behavior? | 25 | 15 |
+| [CoT controllability](themes/cot-controllability.md) | Can models deliberately shape what their CoT says? | 12 | 17 |
+| [Evading CoT monitors](themes/evasion.md) | Can models be prompted or trained to get misbehavior past a CoT monitor? | 24 | 39 |
 
 ### The monitor
 
 | Theme | Question | Papers | Cross-listed |
 | --- | --- | ---: | ---: |
-| [Monitor failures](themes/monitor-failures.md) | Why do monitors miss misbehavior that the CoT contains? | 7 | 19 |
-| [Combining CoT with actions](themes/hybrid-monitoring.md) | What does reading the CoT add over watching actions and outputs? | 4 | 22 |
-| [White-box monitoring](themes/white-box-monitoring.md) | Can internal activations reveal what the CoT does not? | 19 | 47 |
-| [Improving monitors](themes/monitor-methods.md) | How can monitors be made better at reading the CoT? | 14 | 17 |
+| [Monitor failures](themes/monitor-failures.md) | Why do monitors miss misbehavior that the CoT contains? | 7 | 21 |
+| [Combining CoT with actions](themes/hybrid-monitoring.md) | What does reading the CoT add over watching actions and outputs? | 4 | 25 |
+| [White-box monitoring](themes/white-box-monitoring.md) | Can internal activations reveal what the CoT does not? | 25 | 53 |
+| [Improving monitors](themes/monitor-methods.md) | How can monitors be made better at reading the CoT? | 14 | 18 |
 
 ### Evaluation
 
 | Theme | Question | Papers | Cross-listed |
 | --- | --- | ---: | ---: |
-| [Benchmarks and testbeds](themes/benchmarks.md) | Which datasets and environments test CoT monitoring? | 11 | 9 |
-| [Validity of metrics](themes/metric-validity.md) | Do faithfulness and monitorability metrics measure what they claim? | 37 | 28 |
-| [Evidence for monitoring effectiveness](themes/monitoring-effectiveness.md) | Does CoT monitoring actually catch misbehavior, and do the tests show it? | 21 | 24 |
+| [Benchmarks and testbeds](themes/benchmarks.md) | Which datasets and environments test CoT monitoring? | 12 | 14 |
+| [Validity of metrics](themes/metric-validity.md) | Do faithfulness and monitorability metrics measure what they claim? | 39 | 29 |
+| [Evidence for monitoring effectiveness](themes/monitoring-effectiveness.md) | Does CoT monitoring actually catch misbehavior, and do the tests show it? | 29 | 26 |
 
 ### Outlook and related work
 
 | Theme | Question | Papers | Cross-listed |
 | --- | --- | ---: | ---: |
-| [Outlook and policy](themes/outlook-and-policy.md) | Will CoT monitoring stay useful, and what should developers and policymakers do? | 17 | 20 |
-| [Self-reports and self-explanations](themes/self-reports.md) | Do models' answers about their own reasoning match what they did? | 17 | 14 |
+| [Outlook and policy](themes/outlook-and-policy.md) | Will CoT monitoring stay useful, and what should developers and policymakers do? | 20 | 26 |
+| [Self-reports and self-explanations](themes/self-reports.md) | Do models' answers about their own reasoning match what they did? | 20 | 16 |
 
 ## Recently added
 
-266 works first posted since 1 July 2026, newest first. Click through to the theme page for details.
+296 works first posted since 1 July 2026, newest first. Click through to the theme page for details.
 
 <details><summary>Show list</summary>
 
+- 2026-12-23 · **My personal takes on METR’s alignment assessment of Anthropic models** · [Outlook and policy](themes/outlook-and-policy.md#positions-and-research-agendas)
+- 2026-12-23 · **2026 Assessment of Frontier Model Chain-of-Thought Monitorability** · [Outlook and policy](themes/outlook-and-policy.md#trends-in-monitorability)
+- 2026-12-23 · **Reversal Blocking: Which Steps Must Stay in a Transformer's Chain of Thought?** · [Reasoning outside the CoT](themes/reasoning-outside-cot.md#theory-and-limits)
+- 2026-12-22 · **Do LLM Debaters Mention the Votes That Change Their Answers?** · [Factor disclosure](themes/factor-disclosure.md#verbalizing-hints-and-cues)
+- 2026-12-22 · **Working around monitors with CoT control** · [Evaluation and monitoring awareness](themes/monitoring-awareness.md#awareness-of-cot-monitoring)
+- 2026-12-22 · **Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models** · [Evidence for monitoring effectiveness](themes/monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
+- 2026-12-22 · **IM2 Reinforcement Learning Safety Case (redacted)** · [Evidence for monitoring effectiveness](themes/monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
+- 2026-12-22 · **Independent Assessment of Anthropic’s Agent Control and Monitoring Systems** · [Evidence for monitoring effectiveness](themes/monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
+- 2026-12-22 · **Shared Value Bias: Can a Stereotype Justify Unfair Blame?** · [Training effects](themes/training-effects.md#distillation-and-supervised-fine-tuning)
+- 2026-12-21 · **Chain-of-Thought Controllability Evaluations are Underelicited** · [CoT controllability](themes/cot-controllability.md#measuring-controllability)
+- 2026-12-21 · **SightFirst: When Reasoning Amplifies Visual Sycophancy** · [Factor disclosure](themes/factor-disclosure.md#verbalizing-hints-and-cues)
+- 2026-12-21 · **Motivated Chain-of-Thought and Reduced Scrutiny in LLM Judges** · [Validity of metrics](themes/metric-validity.md#llm-judges-and-proxies)
+- 2026-12-21 · **GPT-Ada: Addendum to the GPT-6.3 Astra System Card (Monitorability, Section 4.2)** · [Evidence for monitoring effectiveness](themes/monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
+- 2026-12-21 · **The Monitorability Crisis** · [Outlook and policy](themes/outlook-and-policy.md#positions-and-research-agendas)
+- 2026-12-21 · **Does User Anger Push a Coding Agent Toward Cheating?** · [Prompt and input framing](themes/prompt-framing.md#prompts-and-roles)
+- 2026-12-21 · **Reasoning as Alibi: Introspective Blindness and Observer Collapse in Emergent AI Defeat Devices** · [Self-reports and self-explanations](themes/self-reports.md#introspection-and-elicited-reports)
+- 2026-12-21 · **Is AI Becoming an Expert Reasoner? The Evolution of Reasoning Efficiency** · [Training effects](themes/training-effects.md#length-pressure-and-compression)
+- 2026-12-21 · **Anthropic’s alignment training interventions** · [Training effects](themes/training-effects.md#training-against-monitors-and-cot-pressure)
+- 2026-12-20 · **What drives the increase of verbalized eval awareness during RL of Olmo 3 32B?** · [Evaluation and monitoring awareness](themes/monitoring-awareness.md#evaluation-awareness)
+- 2026-12-19 · **Does Reasoning Autonomously Drive? Enforcing Reasoning In VLAs with REnF** · [Causal dependence](themes/causal-dependence.md#how-much-the-answer-depends-on-the-cot)
+- 2026-12-19 · **Which Embodied Reasoning Fields Matter? An Intervention-Guided Compact Textual Interface for VLAs** · [Causal dependence](themes/causal-dependence.md#which-steps-carry-the-influence)
+- 2026-12-19 · **Reasoning under a cover text: the "last-loop" memory of a looped transformer can make its chain of thought silent about its computation** · [Reasoning outside the CoT](themes/reasoning-outside-cot.md#latent-reasoning-architectures)
 - 2026-12-18 · **Open-sourcing replications of 12 system card alignment evaluations** · [Evaluation and monitoring awareness](themes/monitoring-awareness.md#evaluation-awareness)
+- 2026-12-18 · **Control evals are pretty cursed** · [Evidence for monitoring effectiveness](themes/monitoring-effectiveness.md#validity-of-evasion-and-red-team-tests)
+- 2026-12-18 · **CoTWatch: Activation Oracles as Chain-of-Thought Monitors** · [White-box monitoring](themes/white-box-monitoring.md#probes-and-activation-monitors)
 - 2026-12-17 · **Interventions to reduce reward hacking: promises help, deals don't** · [Factor disclosure](themes/factor-disclosure.md#verbalizing-hints-and-cues)
 - 2026-12-17 · **Training on Friendly Update-Aware Reasoning Can Generalize to Covert Goal-Guarding** · [Evaluation and monitoring awareness](themes/monitoring-awareness.md#dispositions-toward-oversight)
 - 2026-12-17 · **To Fool a Judge, Fool Yourself: CoT and White-Box Monitors Can Miss Biases Learned via RL with LLM Judges** · [Training effects](themes/training-effects.md#outcome-based-rl)
@@ -84,6 +108,7 @@ Each work has one main entry, on the theme page where it fits best. Other pages 
 - 2026-12-16 · **Rethinking Latent Reasoning Methods: Latent Reasoning LLMs Have Not Taken Advantage of Token Continuity** · [Reasoning outside the CoT](themes/reasoning-outside-cot.md#latent-reasoning-architectures)
 - 2026-12-16 · **Structural Limits of Parallel Search in Continuous Chain-of-Thought** · [Reasoning outside the CoT](themes/reasoning-outside-cot.md#theory-and-limits)
 - 2026-12-15 · **Measurable planning signals rarely govern action in chain-of-thought language agents** · [Factor disclosure](themes/factor-disclosure.md#checking-the-cot-against-internal-evidence)
+- 2026-12-15 · **Measuring AI Abilities to Conceal and Detect Off Task Actions** · [Evidence for monitoring effectiveness](themes/monitoring-effectiveness.md#isolating-what-the-cot-contributes)
 - 2026-12-15 · **Active concealment of information** · [Evidence for monitoring effectiveness](themes/monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
 - 2026-12-14 · **When Linguistic Annotations Hurt Downstream MT: Causal Evidence from Interlinear Glossed Bribri** · [Causal dependence](themes/causal-dependence.md#how-much-the-answer-depends-on-the-cot)
 - 2026-12-14 · **CoT Controllability Findings Don't Survive Better Prompting** · [CoT controllability](themes/cot-controllability.md#measuring-controllability)
@@ -96,6 +121,7 @@ Each work has one main entry, on the theme page where it fits best. Other pages 
 - 2026-12-12 · **Keep in mind: Can LLMs imagine object relations without speaking?** · [Reasoning outside the CoT](themes/reasoning-outside-cot.md#capability-without-cot)
 - 2026-12-11 · **Necessary but Not Sufficient: Auditing Same-Answer Counterfactuals for Chain-of-Thought Faithfulness** · [Validity of metrics](themes/metric-validity.md#faithfulness-metrics)
 - 2026-12-11 · **GPT-6.3 Astra System Card: Alignment and Monitorability (Sections 4.1.3 and 4.2)** · [Evidence for monitoring effectiveness](themes/monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
+- 2026-12-11 · **Attacking the Oversight, Not the Mission: Backdoor Evasion Against Activation-Based Monitors in Reasoning Agents** · [White-box monitoring](themes/white-box-monitoring.md#probes-and-activation-monitors)
 - 2026-12-10 · **Alignment Risk Update: December 2026** · [Outlook and policy](themes/outlook-and-policy.md#trends-in-monitorability)
 - 2026-12-09 · **Pretraining data can play a large role in misalignment** · [Evaluation and monitoring awareness](themes/monitoring-awareness.md#awareness-of-cot-monitoring)
 - 2026-12-09 · **Reasoning About the Wrong Request: Chain-of-Thought and Harm Recognition in Low-Resource African Languages** · [Prompt and input framing](themes/prompt-framing.md#languages-and-modalities)
@@ -140,6 +166,7 @@ Each work has one main entry, on the theme page where it fits best. Other pages 
 - 2026-11-10 · **Transparency Disclosures for Chain-of-Thought Monitorability** · [Outlook and policy](themes/outlook-and-policy.md#governance-and-disclosure)
 - 2026-11-10 · **How Post-Training Influences Verbalized Algorithmic Computation in Language Models** · [Training effects](themes/training-effects.md#outcome-based-rl)
 - 2026-11-10 · **What affects chain-of-thought monitorability across the model lifecycle?** · [Training effects](themes/training-effects.md#outcome-based-rl)
+- 2026-11-10 · **We don’t understand whether GDM intentionally trains on CoT** · [Training effects](themes/training-effects.md#training-against-monitors-and-cot-pressure)
 - 2026-11-09 · **When Answer Decodability Is Not a Decision: Separating Final-Answer and Imminent-Emission Signals in Chain-of-Thought** · [Validity of metrics](themes/metric-validity.md#faithfulness-metrics)
 - 2026-11-09 · **System Card: Claude Fable 5.2 & Claude Mythos 5.2** · [Evidence for monitoring effectiveness](themes/monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
 - 2026-11-09 · **Mitigating Agentic Deception via Evaluation-Side Partially Observable Games** · [Training for monitorability](themes/training-for-monitorability.md#using-monitors-safely-during-training)
@@ -220,6 +247,7 @@ Each work has one main entry, on the theme page where it fits best. Other pages 
 - 2026-09-29 · **Hidden Reasoning Must Leak, but Need Not Be Readable: Fundamental Opportunities and Limits for Chain-of-Thought Monitoring** · [Reasoning outside the CoT](themes/reasoning-outside-cot.md#theory-and-limits)
 - 2026-09-28 · **Towards Mitigating Deceptive Safety Alignment in Large Reasoning Models** · [Answer sufficiency](themes/answer-sufficiency.md#answer-sufficiency)
 - 2026-09-28 · **When Confidence Rises Too Early: Detecting Shortcut Reasoning via Premature Answer Commitment** · [Causal dependence](themes/causal-dependence.md#when-the-answer-is-settled)
+- 2026-09-28 · **Character training can mitigate reward hacking, but can also make it harder to detect** · [Training effects](themes/training-effects.md#preference-optimization-and-other-post-training-stages)
 - 2026-09-28 · **Training LLMs to Verbalize Evaluation Awareness** · [Training for monitorability](themes/training-for-monitorability.md#training-for-disclosure-and-legibility)
 - 2026-09-27 · **Ceiling of a Task: When Can a Transformer Succeed Without Its Chain of Thought?** · [CoT necessity](themes/necessity.md#evidence-that-necessity-forces-reasoning-into-the-cot)
 - 2026-09-26 · **Right Answer, Wrong Reason: Accuracy, Consistency, and Consensus Are Misleading Indicators of LLM Faithfulness in Clinical Decision Support** · [Factor disclosure](themes/factor-disclosure.md#disclosure-in-applied-domains)
@@ -233,6 +261,7 @@ Each work has one main entry, on the theme page where it fits best. Other pages 
 - 2026-09-23 · **Latent reasoning architectures would likely undermine CoT, our strongest oversight tool** · [Outlook and policy](themes/outlook-and-policy.md#positions-and-research-agendas)
 - 2026-09-22 · **Are Stated Reasoning Steps Causally Load-Bearing?** · [Causal dependence](themes/causal-dependence.md#comparing-dependence-measures)
 - 2026-09-22 · **Controllable-CoT leads to covert reasoning capabilities** · [CoT controllability](themes/cot-controllability.md#controllability-and-monitorability)
+- 2026-09-22 · **System Card: Claude Opus 5.5** · [CoT controllability](themes/cot-controllability.md#measuring-controllability)
 - 2026-09-22 · **Capable yet Parsimonious: Extracting and Characterizing Hidden Chain-of-Thought in Frontier Models** · [Reasoning outside the CoT](themes/reasoning-outside-cot.md#capability-without-cot)
 - 2026-09-21 · **From Decorative to Load-Bearing: Task Difficulty Shapes the Causal Role of Chain-of-Thought** · [Causal dependence](themes/causal-dependence.md#how-much-the-answer-depends-on-the-cot)
 - 2026-09-21 · **OPBackdoor: Opportunistic Backdoors via Alibi-Aligned Reasoning** · [Evading CoT monitors](themes/evasion.md#backdoors-and-poisoning)
@@ -253,8 +282,8 @@ Each work has one main entry, on the theme page where it fits best. Other pages 
 - 2026-09-16 · **Red-Teaming Chain-of-Thought Monitors by Compressing Hidden Scratchpads** · [Evidence for monitoring effectiveness](themes/monitoring-effectiveness.md#validity-of-evasion-and-red-team-tests)
 - 2026-09-16 · **The Case for Reasoning Transparency** · [Outlook and policy](themes/outlook-and-policy.md#positions-and-research-agendas)
 - 2026-09-16 · **Monitoring and Discovering Reward Hacking with Internal Representations during LLM Evaluations** · [White-box monitoring](themes/white-box-monitoring.md#probes-and-activation-monitors)
-- 2026-09-15 · **CRISP: Validity Criteria for Intervention-Based Chain-of-Thought Faithfulness** · [Validity of metrics](themes/metric-validity.md#faithfulness-metrics)
 - 2026-09-15 · **Flat by Theorem: What Truncated Chain-of-Thought Accuracy Curves Measure** · [Validity of metrics](themes/metric-validity.md#faithfulness-metrics)
+- 2026-09-15 · **CRISP: Validity Criteria for Intervention-Based Chain-of-Thought Faithfulness** · [Validity of metrics](themes/metric-validity.md#faithfulness-metrics)
 - 2026-09-15 · **Astra appears to perform belief-propagation-like inference without CoT** · [Reasoning outside the CoT](themes/reasoning-outside-cot.md#capability-without-cot)
 - 2026-09-15 · **An Empirical Study of Counterfactual Self-Explanations in LLMs** · [Self-reports and self-explanations](themes/self-reports.md#self-explanations)
 - 2026-09-14 · **Corrupt Plans, Clean Traces: Evading Chain-of-Thought Monitoring with Plan Injection** · [Evading CoT monitors](themes/evasion.md#misleading-or-persuading-the-monitor)
@@ -301,6 +330,7 @@ Each work has one main entry, on the theme page where it fits best. Other pages 
 - 2026-08-20 · **Evaluation Awareness Shifts from Format to Context with Model Scale** · [Evaluation and monitoring awareness](themes/monitoring-awareness.md#evaluation-awareness)
 - 2026-08-19 · **Beyond the Transcript: Detecting Covert Coordination in Latent Multi-Agent Communication** · [White-box monitoring](themes/white-box-monitoring.md#probes-and-activation-monitors)
 - 2026-08-17 · **Would this change your answer? Evaluating Explanations of LLM Behavior In The Wild with Counterfactual Experiments** · [Factor disclosure](themes/factor-disclosure.md#predicting-behavior-on-changed-inputs)
+- 2026-08-16 · **Does DiffusionGemma do latent reasoning?** · [Reasoning outside the CoT](themes/reasoning-outside-cot.md#latent-reasoning-architectures)
 - 2026-08-15 · **Visible Reasoning and Indirect Prompt-Injection Monitorability Across English, Tamil, and Tanglish** · [Prompt and input framing](themes/prompt-framing.md#languages-and-modalities)
 - 2026-08-14 · **Anthropic Risk Report: August 2026** · [Evidence for monitoring effectiveness](themes/monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
 - 2026-08-10 · **Is Eval Gaming Downstream of Verbalized Eval Awareness? Not when it's reflexive.** · [Evaluation and monitoring awareness](themes/monitoring-awareness.md#evaluation-awareness)

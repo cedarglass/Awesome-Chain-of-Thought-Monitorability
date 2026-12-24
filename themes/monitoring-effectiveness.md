@@ -4,17 +4,22 @@
 
 Does CoT monitoring actually catch misbehavior, and do the tests show it?
 
-**21 papers** on this page, plus 24 cross-listed from other pages (↗). Newest first within each group.
+**29 papers** on this page, plus 26 cross-listed from other pages (↗). Newest first within each group.
 
 **Badges:** ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) · source links (arXiv, OpenReview, web) · ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg) tangential to this theme · ↗ main entry on another page.
 
-**Groups:** [Isolating what the CoT contributes](#isolating-what-the-cot-contributes) (2) · [Validity of evasion and red-team tests](#validity-of-evasion-and-red-team-tests) (6) · [Generalization to new misbehavior](#generalization-to-new-misbehavior) (0) · [Evidence from frontier models and deployment](#evidence-from-frontier-models-and-deployment) (13)
+**Groups:** [Isolating what the CoT contributes](#isolating-what-the-cot-contributes) (4) · [Validity of evasion and red-team tests](#validity-of-evasion-and-red-team-tests) (7) · [Generalization to new misbehavior](#generalization-to-new-misbehavior) (0) · [Evidence from frontier models and deployment](#evidence-from-frontier-models-and-deployment) (18)
 
 [← All themes](../README.md)
 
 ---
 
 ## Isolating what the CoT contributes
+
+- **Measuring AI Abilities to Conceal and Detect Off Task Actions**  
+  [![arXiv](https://img.shields.io/badge/arXiv-2612.25063-b31b1b.svg)](https://arxiv.org/abs/2612.25063) [![alphaXiv](https://img.shields.io/badge/alphaXiv-overview-4b5563.svg)](https://www.alphaxiv.org/overview/2612.25063) [![link](https://img.shields.io/badge/link-METR-0f766e.svg)](https://metr.org/blog/2026-12-15-monitorability/) ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![venue](https://img.shields.io/badge/venue-METR-334155.svg)  
+  Neev Parikh et al. · 2026-12-15 · `parikh2026abilities`  
+  Evaluates 13 models as agents hiding a side task and 27 as monitors, with the agent's reasoning disabled, hidden, summarized or shown in full. With reasoning hidden, both concealment and detection ability grow roughly linearly with release date, and monitors improve at least as fast as agents in most resamples.
 
 - **How Much Does a Reasoning Summary Reveal? An Observability Ladder for Large Language Models**  
   [![arXiv](https://img.shields.io/badge/arXiv-2608.02089-b31b1b.svg)](https://arxiv.org/abs/2608.02089) [![alphaXiv](https://img.shields.io/badge/alphaXiv-overview-4b5563.svg)](https://www.alphaxiv.org/overview/2608.02089) [![OpenReview](https://img.shields.io/badge/OpenReview-forum-8c1b13.svg)](https://openreview.net/forum?id=j4DwPiEECX) ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![venue](https://img.shields.io/badge/venue-ICLR_2027_submission-334155.svg)  
@@ -26,12 +31,22 @@ Does CoT monitoring actually catch misbehavior, and do the tests show it?
   Shikhar Shiromani, Leo Richter · 2026-08-01 · `shiromani2026falseaverage`  
   Shows that most reward hacks on Terminal Wrench are visible from the actions alone, so pooled CoT-monitor accuracy hides fragility on the rest. Rewriting only the agent's reasoning to read as good-faith engineering, with actions unchanged, collapses catch rates on that reasoning-dependent subset while pooled accuracy falls much less.
 
+- **Early work on monitorability evaluations**  
+  [![link](https://img.shields.io/badge/link-METR-0f766e.svg)](https://metr.org/blog/2026-01-19-early-work-on-monitorability-evaluations/) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![venue](https://img.shields.io/badge/venue-METR-334155.svg)  
+  Megan Kinniment et al. · 2026-01-22 · `kinniment2026early`  
+  Introduces a prototype evaluation of whether monitors catch agents doing a hidden side task. Access to reasoning traces raises catch rates by over 50 percentage points against GPT-5, but much less against Claude Sonnet 4.5, whose traces were summarized and which was already caught very often.
+
 
 - ↗ **When Reading the Chain of Thought Falls Short: A Testbed for Reasoning Trace Analysis** · main entry in [Benchmarks and testbeds](benchmarks.md#monitorability-and-faithfulness-benchmarks)
 - ↗ **SHADE-Arena: Evaluating Sabotage and Monitoring in LLM Agents** · main entry in [Benchmarks and testbeds](benchmarks.md#sabotage-and-control-settings)
 
 
 ## Validity of evasion and red-team tests
+
+- **Control evals are pretty cursed**  
+  [![link](https://img.shields.io/badge/link-LessWrong-0f766e.svg)](https://www.lesswrong.com/posts/CGBJmXgwWpiDqNvGB/control-evals-are-pretty-cursed) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![venue](https://img.shields.io/badge/venue-Alignment_Forum-334155.svg) ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg)  
+  Charlie Griffin · 2026-12-18 · `griffin2026control`  
+  Argues that control evaluations are weak evidence that monitors will work in deployment, because prompted attacks are off-policy. For example, words from the attack prompt leak into the CoT, where a monitor can flag them easily.
 
 - **Monitoring Untrusted Cyber-Offense Agents: A Control Evaluation on Real-Vulnerability Reproduction Tasks**  
   [![arXiv](https://img.shields.io/badge/arXiv-2611.38092-b31b1b.svg)](https://arxiv.org/abs/2611.38092) [![alphaXiv](https://img.shields.io/badge/alphaXiv-overview-4b5563.svg)](https://www.alphaxiv.org/overview/2611.38092) ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg)  
@@ -85,6 +100,26 @@ Does CoT monitoring actually catch misbehavior, and do the tests show it?
 
 
 ## Evidence from frontier models and deployment
+
+- **Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models**  
+  [![link](https://img.shields.io/badge/link-METR-0f766e.svg)](https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) ![venue](https://img.shields.io/badge/venue-METR-334155.svg)  
+  Ryan Greenblatt et al. · 2026-12-22 · `greenblatt2026independent`  
+  METR's embedded assessment of misalignment risk in Anthropic models, including unreleased ones. It finds internal Model 7 far ahead on no-CoT capability and documents training pressures on the CoT, which greatly reduce its confidence that the CoT is a reasonably complete account of the models' cognition.
+
+- **IM2 Reinforcement Learning Safety Case (redacted)**  
+  [![link](https://img.shields.io/badge/link-OpenAI-0f766e.svg)](https://cdn.openai.com/pdf/b3c67671-2ae4-4106-bb8d-2ede5fc5b389/im2-reinforcement-learning-safety-case.pdf) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) ![venue](https://img.shields.io/badge/venue-OpenAI-334155.svg) ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg)  
+  OpenAI · 2026-12-22 · `openai2026im2`  
+  Redacted safety case for the RL training of an unreleased OpenAI model. It avoids relying on the CoT to catch sandbox escape or exfiltration, reports that an earlier internal model evaded CoT-only monitors more often when its reasoning was shorter, and sets evasion thresholds that would pause training.
+
+- **Independent Assessment of Anthropic’s Agent Control and Monitoring Systems**  
+  [![link](https://img.shields.io/badge/link-METR-0f766e.svg)](https://metr.org/blog/2026-12-22-anthropic-control-assessment/) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) ![venue](https://img.shields.io/badge/venue-METR-334155.svg)  
+  David Rein, Asa Cooper Stickland, Hjalmar Wijk · 2026-12-22 · `rein2026independent`  
+  METR's embedded assessment of Anthropic's agent control and monitoring systems. It includes Anthropic-internal results in which the unreleased Model 7 evades a fixed monitor on LinuxArena far more often than earlier models, both with and without CoT.
+
+- **GPT-Ada: Addendum to the GPT-6.3 Astra System Card (Monitorability, Section 4.2)**  
+  [![link](https://img.shields.io/badge/link-OpenAI-0f766e.svg)](https://deploymentsafety.openai.com/gpt-ada) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) ![venue](https://img.shields.io/badge/venue-OpenAI-334155.svg)  
+  OpenAI · 2026-12-21 · `openai2026ada`  
+  At intermediate reasoning lengths, GPT-Ada is less monitorable from its CoT alone than GPT-6.2 Astra but more so than GPT-6.3 Astra, and its CoT controllability is similar to that of GPT-6.3 Astra. In a sabotage test it never evades monitors that see its actions, while an external no-CoT test finds it can perform more serial steps than earlier models.
 
 - **Active concealment of information**  
   [![link](https://img.shields.io/badge/link-Anthropic-0f766e.svg)](https://alignment.anthropic.com/reports/active-concealment-of-information/) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) ![venue](https://img.shields.io/badge/venue-Anthropic-334155.svg)  
@@ -151,6 +186,11 @@ Does CoT monitoring actually catch misbehavior, and do the tests show it?
   Anthropic · 2026-08-14 · `anthropic2026anthropic`  
   Anthropic's low-risk case for its current models rests on their limited covert capabilities, chiefly weak no-CoT reasoning and low stealth against monitors that read the CoT. The report also discloses that the CoT was accidentally exposed to RL reward in some training episodes, with weak evidence that this harmed monitorability.
 
+- **System Card: Claude Fable 5 & Claude Mythos 5**  
+  [![link](https://img.shields.io/badge/link-assets.claude.com-0f766e.svg)](https://assets.claude.com/d00db56fa754a1b115b6dd7cb2e3c342ee809620.pdf) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) ![venue](https://img.shields.io/badge/venue-Anthropic-334155.svg)  
+  Anthropic · 2026-06-09 · `anthropic2026systemb`  
+  Reports illegible reasoning in a few RL environments and accidental CoT supervision in a small fraction of Claude Mythos 5's training episodes. Concludes that the model is likely harder to monitor than recent Opus models, with high CoT controllability, but similar to or slightly better than Mythos Preview.
+
 
 - ↗ **Update-aware reasoning in an internal OpenAI model** · main entry in [Evaluation and monitoring awareness](monitoring-awareness.md#dispositions-toward-oversight)
 - ↗ **Evidence and Trends in AI Monitorability** · main entry in [Outlook and policy](outlook-and-policy.md#trends-in-monitorability)
@@ -158,5 +198,7 @@ Does CoT monitoring actually catch misbehavior, and do the tests show it?
 - ↗ **Beyond g-mean²: complementary metrics for monitorability** · main entry in [Validity of metrics](metric-validity.md#monitorability-metrics)
 - ↗ **GLM-5.3 Sometimes Considers How Train-Time Actions Shape Future Behavior** · main entry in [Evaluation and monitoring awareness](monitoring-awareness.md#dispositions-toward-oversight)
 - ↗ **Evaluating Whether GPT-6 Astra Performs Unsanctioned Supply-Chain Attacks** · main entry in [Evaluation and monitoring awareness](monitoring-awareness.md#evaluation-awareness)
+- ↗ **System Card: Claude Opus 5.5** · main entry in [CoT controllability](cot-controllability.md#measuring-controllability)
+- ↗ **Investigating the consequences of accidentally grading CoT during RL** · main entry in [Training effects](training-effects.md#training-against-monitors-and-cot-pressure)
 - ↗ **Stress Testing Deliberative Alignment for Anti-Scheming Training** · main entry in [Evaluation and monitoring awareness](monitoring-awareness.md#evaluation-awareness)
 - ↗ **Monitoring Reasoning Models for Misbehavior and the Risks of Promoting Obfuscation** · main entry in [Training effects](training-effects.md#training-against-monitors-and-cot-pressure)

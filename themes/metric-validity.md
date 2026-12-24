@@ -4,11 +4,11 @@
 
 Do faithfulness and monitorability metrics measure what they claim?
 
-**37 papers** on this page, plus 28 cross-listed from other pages (↗). Newest first within each group.
+**39 papers** on this page, plus 29 cross-listed from other pages (↗). Newest first within each group.
 
 **Badges:** ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) · source links (arXiv, OpenReview, web) · ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg) tangential to this theme · ↗ main entry on another page.
 
-**Groups:** [Faithfulness metrics](#faithfulness-metrics) (26) · [Monitorability metrics](#monitorability-metrics) (7) · [LLM judges and proxies](#llm-judges-and-proxies) (4)
+**Groups:** [Faithfulness metrics](#faithfulness-metrics) (27) · [Monitorability metrics](#monitorability-metrics) (7) · [LLM judges and proxies](#llm-judges-and-proxies) (5)
 
 [← All themes](../README.md)
 
@@ -61,15 +61,15 @@ Do faithfulness and monitorability metrics measure what they claim?
   Anonymous · 2026-09-18 · `anonymous2026one`  
   Resamples models on cued questions and finds that many traces labelled unfaithful in single-sample cue evaluations do not follow the cue reliably on fresh samples. Releases a dataset of persistent cue-following traces and recommends backing trace labels with evidence that the behavior persists.
 
-- **CRISP: Validity Criteria for Intervention-Based Chain-of-Thought Faithfulness**  
-  [![OpenReview](https://img.shields.io/badge/OpenReview-forum-8c1b13.svg)](https://openreview.net/forum?id=BMWwHYA6YI) [![link](https://img.shields.io/badge/link-openreview.net-0f766e.svg)](https://openreview.net/forum?id=BMWwHYA6YI) ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![venue](https://img.shields.io/badge/venue-ICLR_2027_submission-334155.svg)  
-  Anonymous · 2026-09-15 · `anonymous2026crisp`  
-  Proposes two checks for intervention-based faithfulness: re-feeding the unmodified chain must reproduce the original answer, and the perturbation must actually change what the chain implies. Many model–benchmark pairs fail one of them at short answer budgets, and estimates are comparable only within one perturbation method.
-
 - **Flat by Theorem: What Truncated Chain-of-Thought Accuracy Curves Measure**  
   [![OpenReview](https://img.shields.io/badge/OpenReview-forum-8c1b13.svg)](https://openreview.net/forum?id=y2VNlwDT4z) [![link](https://img.shields.io/badge/link-openreview.net-0f766e.svg)](https://openreview.net/forum?id=y2VNlwDT4z) ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![venue](https://img.shields.io/badge/venue-ICLR_2027_submission-334155.svg)  
   Anonymous · 2026-09-15 · `anonymous2026flat`  
   Shows that if the model simply continues from a CoT prefix, its expected correctness is flat on average, so rising truncated-CoT accuracy curves come from forcing an early answer. Across many models and datasets the exact-continuation curve never rises, while forced readouts do.
+
+- **CRISP: Validity Criteria for Intervention-Based Chain-of-Thought Faithfulness**  
+  [![arXiv](https://img.shields.io/badge/arXiv-2612.29399-b31b1b.svg)](https://arxiv.org/abs/2612.29399) [![alphaXiv](https://img.shields.io/badge/alphaXiv-overview-4b5563.svg)](https://www.alphaxiv.org/overview/2612.29399) [![OpenReview](https://img.shields.io/badge/OpenReview-forum-8c1b13.svg)](https://openreview.net/forum?id=BMWwHYA6YI) ![type](https://img.shields.io/badge/type-paper-2563eb.svg)  
+  Soroosh Tayebi Arasteh, Andreas Maier, Daniel Truhn · 2026-09-15 · `arasteh2026crisp`  
+  Proposes two checks for intervention-based faithfulness: re-feeding the unmodified chain must reproduce the model's answer, and the perturbation must actually change what the chain implies. Many model–benchmark pairs fail one of them at a short answer budget, and a larger budget fixes the first kind of failure in every pair retested.
 
 - **Beyond Answer Changes: Evaluating Chain-of-Thought Interventions with an Executable Cognitive Reference**  
   [![OpenReview](https://img.shields.io/badge/OpenReview-forum-8c1b13.svg)](https://openreview.net/forum?id=Ewfs39OAqo) [![link](https://img.shields.io/badge/link-openreview.net-0f766e.svg)](https://openreview.net/forum?id=Ewfs39OAqo) ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![venue](https://img.shields.io/badge/venue-ICLR_2027_submission-334155.svg) ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg)  
@@ -126,6 +126,11 @@ Do faithfulness and monitorability metrics measure what they claim?
   Kerem Zaman, Shashank Srivastava · 2025-12-28 · `zaman2026explainability`  
   Argues that hint-verbalization metrics mistake incompleteness for unfaithfulness. Many CoTs flagged as unfaithful pass other faithfulness metrics, larger token budgets sharply raise hint verbalization, and causal mediation shows unmentioned hints can still act through the CoT.
 
+- **Verbosity Tradeoffs and the Impact of Scale on the Faithfulness of LLM Self-Explanations**  
+  [![arXiv](https://img.shields.io/badge/arXiv-2503.13445-b31b1b.svg)](https://arxiv.org/abs/2503.13445) [![alphaXiv](https://img.shields.io/badge/alphaXiv-overview-4b5563.svg)](https://www.alphaxiv.org/overview/2503.13445) ![type](https://img.shields.io/badge/type-paper-2563eb.svg)  
+  Noah Y. Siegel et al. · 2025-03-17 · `siegel2025verbosity`  
+  Analyzes the counterfactual faithfulness of self-explanations across 75 models and proposes two metrics that account for how verbose the explanations are. Larger and more capable models are consistently more faithful on every metric considered.
+
 - **A Causal Lens for Evaluating Faithfulness Metrics**  
   [![arXiv](https://img.shields.io/badge/arXiv-2502.18848-b31b1b.svg)](https://arxiv.org/abs/2502.18848) [![alphaXiv](https://img.shields.io/badge/alphaXiv-overview-4b5563.svg)](https://www.alphaxiv.org/overview/2502.18848) [![link](https://img.shields.io/badge/link-ACL_Anthology-0f766e.svg)](https://aclanthology.org/2025.emnlp-main.1496/) ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![venue](https://img.shields.io/badge/venue-EMNLP_2025-334155.svg)  
   Kerem Zaman, Shashank Srivastava · 2025-02-26 · `zaman2025causallens`  
@@ -156,6 +161,7 @@ Do faithfulness and monitorability metrics measure what they claim?
 - ↗ **Final Checkpoints Are Not Enough: Analyzing Latent Reasoning Faithfulness Along Training Trajectories** · main entry in [Reasoning outside the CoT](reasoning-outside-cot.md#latent-reasoning-architectures)
 - ↗ **Faithfulness as Information Flow: Evaluating and Training Faithful Chain-of-Thought Reasoning** · main entry in [Training for monitorability](training-for-monitorability.md#training-for-dependence-on-the-cot)
 - ↗ **FaithCoT-Bench: Benchmarking Instance-Level Faithfulness of Chain-of-Thought Reasoning** · main entry in [Benchmarks and testbeds](benchmarks.md#monitorability-and-faithfulness-benchmarks)
+- ↗ **Walk the Talk? Measuring the Faithfulness of Large Language Model Explanations** · main entry in [Self-reports and self-explanations](self-reports.md#self-explanations)
 - ↗ **Towards Faithful Natural Language Explanations: A Study Using Activation Patching in Large Language Models** · main entry in [Factor disclosure](factor-disclosure.md#checking-the-cot-against-internal-evidence)
 - ↗ **The Probabilities Also Matter: A More Faithful Metric for Faithfulness of Free-Text Explanations in Large Language Models** · main entry in [Factor disclosure](factor-disclosure.md#verbalizing-hints-and-cues)
 - ↗ **Faithfulness Tests for Natural Language Explanations** · main entry in [Factor disclosure](factor-disclosure.md#verbalizing-hints-and-cues)
@@ -216,6 +222,11 @@ Do faithfulness and monitorability metrics measure what they claim?
 
 
 ## LLM judges and proxies
+
+- **Motivated Chain-of-Thought and Reduced Scrutiny in LLM Judges**  
+  [![arXiv](https://img.shields.io/badge/arXiv-2612.33793-b31b1b.svg)](https://arxiv.org/abs/2612.33793) [![alphaXiv](https://img.shields.io/badge/alphaXiv-overview-4b5563.svg)](https://www.alphaxiv.org/overview/2612.33793) ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg)  
+  Yang Lu et al. · 2026-12-21 · `lu2026motivated`  
+  Shows LLM auditors the same chain of thought while changing only the line that names its source. An auditor told to reason even-handedly calls identical reasoning unsound more often when the source opposes its values, and the shift replicates in two more model families.
 
 - **Limitations of Automated Simulatability: LLM Simulators Can Bypass Explanations**  
   [![arXiv](https://img.shields.io/badge/arXiv-2609.08585-b31b1b.svg)](https://arxiv.org/abs/2609.08585) [![alphaXiv](https://img.shields.io/badge/alphaXiv-overview-4b5563.svg)](https://www.alphaxiv.org/overview/2609.08585) ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg)  

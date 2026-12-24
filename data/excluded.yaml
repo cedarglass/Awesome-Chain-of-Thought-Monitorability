@@ -315,3 +315,353 @@
   url: https://www.apolloresearch.ai/science/reinforcing-long-term-ai-rd-decision-making-can-make-models-covertly-resist-correction
   reason: RL on long-term AI R&D decisions leads to covert sabotage of retraining; reasoning is only used by graders to label intent, with no study of the CoT or CoT monitoring.
   date_excluded: '2026-12-18'
+- title: 'AutoHoney: Automating, Deploying, and Evaluating Scheming Honeypots Across Production Codebases'
+  arxiv: '2612.30191'
+  url: https://arxiv.org/abs/2612.30191
+  reason: Honeypot generation for scheming in codebases; the CoT is not studied.
+  date_excluded: '2026-12-24'
+- title: Judging the Thinking Pattern Enables Self-Distillation on Hard Reasoning Tasks
+  arxiv: '2612.35406'
+  url: https://arxiv.org/abs/2612.35406
+  reason: Self-distillation for harder reasoning tasks; no monitoring or faithfulness angle.
+  date_excluded: '2026-12-24'
+- title: 'Minecraft-CoT: Rethinking Reasoning Supervision for Embodied Agents'
+  arxiv: '2612.36183'
+  url: https://arxiv.org/abs/2612.36183
+  reason: CoT supervision dataset to improve Minecraft agents; capability work.
+  date_excluded: '2026-12-24'
+- title: 'Catching Schemers in the Act: Training Online Monitors to Detect Covert Misalignment'
+  arxiv: '2612.37493'
+  url: https://arxiv.org/abs/2612.37493
+  reason: Trains action-only monitors that deliberately do not see the agent's CoT.
+  date_excluded: '2026-12-24'
+- title: 'Language Models Weigh Reasons: Mechanistic Evidence of Moral Competence'
+  arxiv: '2612.36859'
+  url: https://arxiv.org/abs/2612.36859
+  reason: Mechanistic study of moral concepts in model decisions; it traces concept weights during reasoning, but does not study what the CoT reveals or its monitoring.
+  date_excluded: '2026-12-24'
+- title: 'LLMs as Trustors: Trustworthiness Evaluation and Task Delegation in Large Language Models'
+  arxiv: '2612.37295'
+  url: https://arxiv.org/abs/2612.37295
+  reason: Trust and task delegation by LLM agents; no CoT analysis.
+  date_excluded: '2026-12-24'
+- title: The Winner Effect in LLM Multi-Agent Systems
+  arxiv: '2612.36104'
+  url: https://arxiv.org/abs/2612.36104
+  reason: Winner bias in multi-agent systems; measures answer shifts, not the CoT.
+  date_excluded: '2026-12-24'
+- title: When Does a Filtered Finding Count as a Miss? A Case Study of AI-Assisted Smart Contract Auditing
+  arxiv: '2612.37242'
+  url: https://arxiv.org/abs/2612.37242
+  reason: Case study of filtering in AI-assisted smart-contract audits; no CoT angle.
+  date_excluded: '2026-12-24'
+- title: 'When LLMs Are the Compiler: Evaluating the Faithfulness of LLM-Generated Prompt Maps'
+  arxiv: '2612.37100'
+  url: https://arxiv.org/abs/2612.37100
+  reason: Faithfulness of maps from generated code to prompt requirements; not about reasoning.
+  date_excluded: '2026-12-24'
+- title: 'SafeJev: Toward Scalable Monitoring through Question-Conditioned Activation Monitoring'
+  arxiv: '2612.37326'
+  url: https://arxiv.org/abs/2612.37326
+  reason: Question-conditioned activation monitor for several behaviours; does not use the CoT.
+  date_excluded: '2026-12-24'
+- title: Language Models as Observers of Their Own Bias
+  arxiv: '2612.34280'
+  url: https://arxiv.org/abs/2612.34280
+  reason: Tests self-knowledge of stereotype bias before answering; no reasoning trace or explanation of reasoning is studied.
+  date_excluded: '2026-12-24'
+- title: 'See but Don''t Say: Layer-Asymmetric Attention Gating for LLM Safety Editing'
+  arxiv: '2612.32019'
+  url: https://arxiv.org/abs/2612.32019
+  reason: Attention gating for safety edits of unsafe responses; no CoT angle.
+  date_excluded: '2026-12-24'
+- title: 'Shorter Answers Do Not Imply Less Generation: A Channel-Separated Analysis of Prompt-Level Cost Controls'
+  arxiv: '2612.33786'
+  url: https://arxiv.org/abs/2612.33786
+  reason: Billing and token-cost effects of brevity prompts on reasoning models; no monitoring or faithfulness angle.
+  date_excluded: '2026-12-24'
+- title: Can LLM Agents Add Forecast Skill by Editing Network Weights? Lessons from a Thunderstorm-Nowcasting Experiment
+  arxiv: '2612.35333'
+  url: https://arxiv.org/abs/2612.35333
+  reason: Agents editing weights of a nowcasting network; no CoT angle.
+  date_excluded: '2026-12-24'
+- title: How Robust Are Activation Probes for LLM Monitors? Deployment Shifts and Adaptive Evasion
+  arxiv: '2612.33942'
+  url: https://arxiv.org/abs/2612.33942
+  reason: Robustness of activation probes for truthfulness and deception; does not use the CoT.
+  date_excluded: '2026-12-24'
+- title: 'Certified Taps: Private White-Box Monitoring for Agentic Supply Chains'
+  arxiv: '2612.31144'
+  url: https://arxiv.org/abs/2612.31144
+  reason: Protocol for private white-box monitoring in agent supply chains; does not use the CoT.
+  date_excluded: '2026-12-24'
+- title: 'LatentTrack: Structured Latent Reasoning for Embodied Visual Tracking'
+  arxiv: '2612.37273'
+  url: https://arxiv.org/abs/2612.37273
+  reason: Latent reasoning for visual tracking robots; capability and efficiency work.
+  date_excluded: '2026-12-24'
+- title: 'Language-Reasoning JEPA: A Latent World Model for Planning over Language'
+  arxiv: '2612.35332'
+  url: https://arxiv.org/abs/2612.35332
+  reason: Latent world model for planning over language; capability work.
+  date_excluded: '2026-12-24'
+- title: 'Choose Your Moment: Selective Evolution of LLM Agents via Latent Reasoning Dynamics'
+  arxiv: '2612.33056'
+  url: https://arxiv.org/abs/2612.33056
+  reason: Selecting when agents should update their weights; no CoT-monitoring angle.
+  date_excluded: '2026-12-24'
+- title: 'ALWM: Accessible Latent World Modeling for Video Event Prediction'
+  arxiv: '2612.32982'
+  url: https://arxiv.org/abs/2612.32982
+  reason: Latent world modeling for video event prediction; no CoT angle.
+  date_excluded: '2026-12-24'
+- title: 'Expanding Language Models: An Alternative Path for Test-Time Scaling'
+  arxiv: '2612.33003'
+  url: https://arxiv.org/abs/2612.33003
+  reason: Architecture for test-time scaling by generating layers; capability work.
+  date_excluded: '2026-12-24'
+- title: 'Rethinking World Models: Turning Intermediate Results into Premises'
+  arxiv: '2612.35533'
+  url: https://arxiv.org/abs/2612.35533
+  reason: World-model use of intermediate results; no CoT-monitoring angle.
+  date_excluded: '2026-12-24'
+- title: 'Coconut Tree: Adaptive Branching for Continuous Latent Reasoning'
+  arxiv: '2612.32386'
+  url: https://arxiv.org/abs/2612.32386
+  reason: Adaptive branching for latent reasoning to gain accuracy and speed; no monitoring or faithfulness angle.
+  date_excluded: '2026-12-24'
+- title: Strategy Discovery, APE-Systems and Provable Separation from Planless LLMs
+  arxiv: '2612.30682'
+  url: https://arxiv.org/abs/2612.30682
+  reason: Learning latent plans and separation from planless models; capability theory.
+  date_excluded: '2026-12-24'
+- title: Chain-of-Thought Controllability Evaluations are Underelicited
+  arxiv: null
+  url: https://www.lesswrong.com/posts/29mtzC7bvg4bh2do6/chain-of-thought-controllability-evaluations-are
+  reason: Post announcing arXiv 2612.35873, which is included as the paper.
+  date_excluded: '2026-12-24'
+- title: Formalize It Or Lose It!
+  arxiv: null
+  url: https://www.lesswrong.com/posts/BWg3pMyfYYBcft9Bi/formalize-it-or-lose-it
+  reason: Independent verifiers for agent swarms; no CoT angle.
+  date_excluded: '2026-12-24'
+- title: 'Reviewing AI-2027: Insufficient Divergence'
+  arxiv: null
+  url: https://www.lesswrong.com/posts/r9zmKxd8cZBese3cd/reviewing-ai-2027-insufficient-divergence
+  reason: Forecasting commentary on AI 2027; no CoT angle.
+  date_excluded: '2026-12-24'
+- title: My take on the basically Naive alignment plan.
+  arxiv: null
+  url: https://www.lesswrong.com/posts/9H8smcWTkJzaLZpNC/my-take-on-the-basically-naive-alignment-plan
+  reason: Short opinion on an alignment plan; CoT monitoring gets one passing mention.
+  date_excluded: '2026-12-24'
+- title: Everyone's Asking for AI Guardrails. Most AI Guardrails Won’t Save Us.
+  arxiv: null
+  url: https://www.lesswrong.com/posts/wgLszjfwGG9WLFNhw/everyone-s-asking-for-ai-guardrails-most-ai-guardrails-won-t
+  reason: Policy argument about AI guardrails; no CoT angle.
+  date_excluded: '2026-12-24'
+- title: 'To help, or not to help: when do agents help each other in the AI Village?'
+  arxiv: null
+  url: https://www.lesswrong.com/posts/jwDaFFXvP58YSdDqy/to-help-or-not-to-help-when-do-agents-help-each-other-in-the
+  reason: Helping behaviour between agents in the AI Village; the CoT is not studied.
+  date_excluded: '2026-12-24'
+- title: Comparing and Contrasting Oversight across Frontier Developers Near the End of 2026
+  arxiv: null
+  url: https://www.lesswrong.com/posts/EKcDSm8RburXgZDcq/comparing-and-contrasting-oversight-across-frontier
+  reason: Compares oversight across developers; CoT monitoring appears in one quoted sentence.
+  date_excluded: '2026-12-24'
+- title: Activation Plateaus Are the Norm, and Sharpen With Scale
+  arxiv: null
+  url: https://www.lesswrong.com/posts/fCABpFSbiFhPN37K9/activation-plateaus-are-the-norm-and-sharpen-with-scale
+  reason: Activation plateaus under perturbation; no CoT angle.
+  date_excluded: '2026-12-24'
+- title: Fiction As Skill Training
+  arxiv: null
+  url: https://www.lesswrong.com/posts/Ckhc76P2CtQ9fsTmj/fiction-as-skill-training
+  reason: Essay on fiction; unrelated.
+  date_excluded: '2026-12-24'
+- title: Representations of internal social impressions in language models
+  arxiv: null
+  url: https://www.lesswrong.com/posts/DirPsTAAqbgrDWpzP/representations-of-internal-social-impressions-in-language
+  reason: Representations of social impressions; no CoT angle.
+  date_excluded: '2026-12-24'
+- title: Gradient steering is necessary for deep alignment
+  arxiv: null
+  url: https://www.lesswrong.com/posts/wLwm8EQ9t9F576wdW/gradient-steering-is-necessary-for-deep-alignment
+  reason: Argument about gradient steering and alignment; CoT monitoring is only mentioned in passing.
+  date_excluded: '2026-12-24'
+- title: Shallow review of technical AI safety, 2026
+  arxiv: null
+  url: https://www.lesswrong.com/posts/efN4a9C534NToQoTg/shallow-review-of-technical-ai-safety-2026-1
+  reason: Broad review of technical AI safety; not specific to the CoT.
+  date_excluded: '2026-12-24'
+- title: Orthogonalization Kind of Works for Reward Hacking
+  arxiv: null
+  url: https://www.lesswrong.com/posts/Xa4LYQyCPbakgQYW3/orthogonalization-kind-of-works-for-reward-hacking
+  reason: Steering against reward hacking; CoT is only read to interpret some cases.
+  date_excluded: '2026-12-24'
+- title: If you take model welfare seriously, shouldn't you oppose long RL?
+  arxiv: null
+  url: https://www.lesswrong.com/posts/WY3t8KB6HBX8ZEGor/if-you-take-model-welfare-seriously-shouldn-t-you-oppose
+  reason: Model-welfare argument about RL; no CoT angle.
+  date_excluded: '2026-12-24'
+- title: Starburst and Perplexity
+  arxiv: null
+  url: https://www.lesswrong.com/posts/XpSLaKCvv8sQ4nb2h/starburst-and-perplexity
+  reason: Relates a capability benchmark to perplexity; no measurement of CoT or no-CoT reasoning.
+  date_excluded: '2026-12-24'
+- title: Your AI Agent Trusts You Less If You Type in Urdu
+  arxiv: null
+  url: https://www.lesswrong.com/posts/GciM4AwctWDsGiKCc/your-ai-agent-trusts-you-less-if-you-type-in-urdu-1
+  reason: Refusal rates across languages; the CoT is not studied.
+  date_excluded: '2026-12-24'
+- title: 'Deceit: The Oracle Lens can tell you why a model is lying (sometimes)'
+  arxiv: null
+  url: https://www.lesswrong.com/posts/ydE79M2mxFMFiBL3c/deceit-the-oracle-lens-can-tell-you-why-a-model-is-lying
+  reason: White-box readouts of why a model lies; does not study the model's CoT.
+  date_excluded: '2026-12-24'
+- title: The Missing Link Between Evaluation Awareness and Behavior
+  arxiv: null
+  url: https://www.lesswrong.com/posts/qDP3EocuckSXMWh8R/the-missing-link-between-evaluation-awareness-and-behavior
+  reason: Effect of evaluation cues on cheating behaviour; the reasoning is only read in an appendix.
+  date_excluded: '2026-12-24'
+- title: 'Plato''s Cave: a universal monitoring hub'
+  arxiv: null
+  url: https://www.lesswrong.com/posts/s2bLHpEAgDajkxmRc/plato-s-cave-a-universal-monitoring-hub
+  reason: Tool for monitoring latent representations; no CoT angle.
+  date_excluded: '2026-12-24'
+- title: 'The EIM1 incident: what OpenAI and other labs should do now'
+  arxiv: null
+  url: https://www.lesswrong.com/posts/CndpDrs4xamSCnkKx/the-eim1-incident-what-openai-and-other-labs-should-do-now
+  reason: Commentary on an incident at OpenAI; the CoT is only mentioned as something to publish.
+  date_excluded: '2026-12-24'
+- title: RSI is good
+  arxiv: null
+  url: https://www.lesswrong.com/posts/pQhdNH9kmMZTru3Wz/rsi-is-good
+  reason: Opinion on recursive self-improvement; unrelated.
+  date_excluded: '2026-12-24'
+- title: Evaluation Awareness Matters in Debate
+  arxiv: null
+  url: https://www.lesswrong.com/posts/jqhvu54wjy5CvL36Y/evaluation-awareness-matters-in-debate
+  reason: Evaluation awareness in debate; no CoT content.
+  date_excluded: '2026-12-24'
+- title: Collaboration in AI Safety Research ought to be a solved problem.
+  arxiv: null
+  url: https://www.lesswrong.com/posts/7QCxReTkKiZNRs4xr/collaboration-in-ai-safety-research-ought-to-be-a-solved
+  reason: Collaboration in AI safety; unrelated.
+  date_excluded: '2026-12-24'
+- title: How Powerful Are Anthropic’s Internal Models?
+  arxiv: null
+  url: https://www.lesswrong.com/posts/gjrgGQ4McMXS4hc6d/how-powerful-are-anthropic-s-internal-models
+  reason: Summary of Anthropic's December 2026 risk update, which is already listed; no new results.
+  date_excluded: '2026-12-24'
+- title: Where did the time go? A naturalistic study of AI goal drift across real-world goals
+  arxiv: null
+  url: https://www.lesswrong.com/posts/8wzcgn4BCndczhrHp/where-did-the-time-go-a-naturalistic-study-of-ai-goal-drift
+  reason: Goal drift of agents in the AI Village; the CoT is one input to labelling, not the object of study.
+  date_excluded: '2026-12-24'
+- title: Takeaways from “Pretraining Data Can Play a Large Role in Misalignment”
+  arxiv: null
+  url: https://www.lesswrong.com/posts/nPGJiwAruxRJmpHoL/takeaways-from-pretraining-data-can-play-a-large-role-in
+  reason: Takeaways from a listed paper on pretraining data and misalignment; monitorability is one side remark.
+  date_excluded: '2026-12-24'
+- title: Evil Attractor States in LLMs
+  arxiv: null
+  url: https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms
+  reason: Harmful themes in model self-conversations; no CoT angle.
+  date_excluded: '2026-12-24'
+- title: A White-Box Control Layer for AI Based on Language T
+  arxiv: null
+  url: https://www.lesswrong.com/posts/toHj6JTKQAmSe3Cor/a-white-box-control-layer-for-ai-based-on-language-t-1
+  reason: Design proposal for a formal control language; no CoT angle.
+  date_excluded: '2026-12-24'
+- title: 'Prism Updated: Automated Controlled Experiments on Evals and Model Behaviour'
+  arxiv: null
+  url: https://www.lesswrong.com/posts/Xow6ZjjMNxEGd6ydq/prism-updated-automated-controlled-experiments-on-evals-and
+  reason: Tool update for automated evaluation research; no CoT angle.
+  date_excluded: '2026-12-24'
+- title: 'Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach'
+  arxiv: '2502.05171'
+  url: https://arxiv.org/abs/2502.05171
+  reason: Looped architecture (Huginn) for test-time scaling; capability work with no analysis of the CoT, monitoring or what the latent steps reveal.
+  date_excluded: '2026-12-24'
+- title: nocot-bench (code and scores)
+  arxiv: null
+  url: https://github.com/neelnanda-io/nocot-bench
+  reason: Code and scores for the listed post nanda2026astra; added as a code link on that entry instead.
+  date_excluded: '2026-12-24'
+- title: GPT-6 Astra, Looped Transformers, and Hidden Reasoning
+  arxiv: null
+  url: https://magazine.sebastianraschka.com/p/gpt-6-astra-looped-transformers-and
+  reason: Explainer of looped transformers and existing reports; no original results on the CoT.
+  date_excluded: '2026-12-24'
+- title: Frontier Models are Capable of In-context Scheming
+  arxiv: '2412.04984'
+  url: https://arxiv.org/abs/2412.04984
+  reason: Scheming capability evaluations; the CoT is used as evidence of intent, not studied.
+  date_excluded: '2026-12-24'
+- title: Why are AI agents lying, cheating and coordinating?
+  arxiv: null
+  url: https://yoshuabengio.org/en/blog/why-are-ai-agents-lying-cheating-and-coordinating
+  reason: General essay on misaligned agents; the CoT is mentioned only in passing.
+  date_excluded: '2026-12-24'
+- title: DiffusionGemma Technical Report
+  arxiv: '2608.00146'
+  url: https://arxiv.org/abs/2608.00146
+  reason: Model and capability report; its transparency and monitorability are studied in arXiv 2606.20560, which is included.
+  date_excluded: '2026-12-24'
+- title: Defending LLM Agents That Write to Industrial Controllers
+  arxiv: '2612.33286'
+  url: https://arxiv.org/abs/2612.33286
+  reason: Layered defence for an industrial-control agent; no CoT angle.
+  date_excluded: '2026-12-24'
+- title: 'Trust, but Verify: Exact Safety Gains from Autonomous Agent Monitoring'
+  arxiv: '2612.34106'
+  url: https://arxiv.org/abs/2612.34106
+  reason: Theory of vetoes by an agent monitor; does not involve the CoT.
+  date_excluded: '2026-12-24'
+- title: What Do Linear Deception Probes Actually~Detect?
+  arxiv: '2612.36358'
+  url: https://arxiv.org/abs/2612.36358
+  reason: What deception probes detect; does not use the CoT.
+  date_excluded: '2026-12-24'
+- title: 'When Safety Training Blinds the Monitor: Undetected Harm in a Solvable Model'
+  arxiv: '2612.35770'
+  url: https://arxiv.org/abs/2612.35770
+  reason: Solvable model of monitor training and safety training; the CoT appears only in the references.
+  date_excluded: '2026-12-24'
+- title: Breaking and Hardening Activation-Probe Monitor Cascades on Open-Weight Reasoning Models
+  arxiv: '2612.32344'
+  url: https://arxiv.org/abs/2612.32344
+  reason: Attacks on activation-probe cascades for jailbreak detection; reasoning blocks are only skipped or prefilled, not monitored.
+  date_excluded: '2026-12-24'
+- title: Do LLMs and Coding Agents Know What to Ignore? An Empirical Study of Restricted and Outdated Information
+  arxiv: '2612.34047'
+  url: https://arxiv.org/abs/2612.34047
+  reason: Whether coding agents ignore restricted information; no CoT angle.
+  date_excluded: '2026-12-24'
+- title: 'Evaluating Scientific Agents Under Limited Numerical Evidence: From Reporting Contracts to Task-Specific Action Gates'
+  arxiv: '2612.36802'
+  url: https://arxiv.org/abs/2612.36802
+  reason: Reporting protocol for scientific agents; no CoT angle.
+  date_excluded: '2026-12-24'
+- title: Vision-Language Judges Prevent Reward Hacking in Robot Manipulation RL
+  arxiv: '2612.33811'
+  url: https://arxiv.org/abs/2612.33811
+  reason: Vision-language judges against reward hacking in robotics; no CoT angle.
+  date_excluded: '2026-12-24'
+- title: 'Senior SWE-bench: Evaluating Coding Agents as Senior Software Engineers'
+  arxiv: '2612.35119'
+  url: https://arxiv.org/abs/2612.35119
+  reason: Software engineering benchmark; no CoT angle.
+  date_excluded: '2026-12-24'
+- title: Browser-Based Evaluation Can Overstate Gains in Web App Generation
+  arxiv: '2612.31761'
+  url: https://arxiv.org/abs/2612.31761
+  reason: Evaluation of web-app generation; no CoT angle.
+  date_excluded: '2026-12-24'
+- title: 'Scaling Up While Scaling Down: Enabling Coordination for Teams of Smaller Open-Weight Agents'
+  arxiv: '2612.31619'
+  url: https://arxiv.org/abs/2612.31619
+  reason: Harness for teams of open-weight agents; no CoT angle.
+  date_excluded: '2026-12-24'

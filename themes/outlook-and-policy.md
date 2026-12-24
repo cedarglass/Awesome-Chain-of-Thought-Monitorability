@@ -4,17 +4,27 @@
 
 Will CoT monitoring stay useful, and what should developers and policymakers do?
 
-**17 papers** on this page, plus 20 cross-listed from other pages (↗). Newest first within each group.
+**20 papers** on this page, plus 26 cross-listed from other pages (↗). Newest first within each group.
 
 **Badges:** ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) · source links (arXiv, OpenReview, web) · ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg) tangential to this theme · ↗ main entry on another page.
 
-**Groups:** [Positions and research agendas](#positions-and-research-agendas) (10) · [Trends in monitorability](#trends-in-monitorability) (2) · [Governance and disclosure](#governance-and-disclosure) (5)
+**Groups:** [Positions and research agendas](#positions-and-research-agendas) (12) · [Trends in monitorability](#trends-in-monitorability) (3) · [Governance and disclosure](#governance-and-disclosure) (5)
 
 [← All themes](../README.md)
 
 ---
 
 ## Positions and research agendas
+
+- **My personal takes on METR’s alignment assessment of Anthropic models**  
+  [![link](https://img.shields.io/badge/link-LessWrong-0f766e.svg)](https://www.lesswrong.com/posts/bn2tAgg5SH6ghbygM/my-personal-takes-on-metr-s-alignment-assessment-of) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![venue](https://img.shields.io/badge/venue-Alignment_Forum-334155.svg) ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg)  
+  Buck Shlegeris · 2026-12-23 · `shlegeris2026personal`  
+  Commentary on METR's alignment assessment of Anthropic models. Highlights an internal model's strong no-CoT reasoning, and argues that filtering or rewriting training transcripts based on their CoT may select for reasoning that merely looks good.
+
+- **The Monitorability Crisis**  
+  [![link](https://img.shields.io/badge/link-LessWrong-0f766e.svg)](https://www.lesswrong.com/posts/3prsnfStpACavCiXP/the-monitorability-crisis) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![venue](https://img.shields.io/badge/venue-LessWrong-334155.svg)  
+  John Robertson · 2026-12-21 · `robertson2026crisis`  
+  Argues that text-based monitoring is degrading as frontier models do more computation per forward pass and gain control over their CoT. Proposes meta-models, which learn to interpret another model's activations, as the most promising replacement.
 
 - **Chain-of-thought helps alignment, not just monitoring**  
   [![link](https://img.shields.io/badge/link-LessWrong-0f766e.svg)](https://www.lesswrong.com/posts/4HRoby9ucDdDqwN56/chain-of-thought-helps-alignment-not-just-monitoring) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![venue](https://img.shields.io/badge/venue-LessWrong-334155.svg) ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg)  
@@ -75,8 +85,13 @@ Will CoT monitoring stay useful, and what should developers and policymakers do?
 
 ## Trends in monitorability
 
+- **2026 Assessment of Frontier Model Chain-of-Thought Monitorability**  
+  [![link](https://img.shields.io/badge/link-airiskmonitor.net-0f766e.svg)](https://airiskmonitor.net/doc/en/blog/cot-monitorability/) [![code](https://img.shields.io/badge/code-GitHub-111827.svg)](https://github.com/concordia-ai/concordia_evals) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![venue](https://img.shields.io/badge/venue-Frontier_AI_Risk_Monitoring_Platform-334155.svg)  
+  Xing Wang, Weibing Wang, Jinge Wang · 2026-12-23 · `wang20262026`  
+  Scores frontier reasoning models on CoT transparency, controllability and necessity. Across models released in 2026, a composite monitorability score declines with release date, driven mainly by less legible CoT and better performance without CoT.
+
 - **Alignment Risk Update: December 2026**  
-  [![link](https://img.shields.io/badge/link-assets.claude.com-0f766e.svg)](https://assets.claude.com/3199356bf2d4d9dcf89f3d15d1eea9c3e40e2d40.pdf) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) ![venue](https://img.shields.io/badge/venue-Anthropic-334155.svg)  
+  [![link](https://img.shields.io/badge/link-assets.claude.com-0f766e.svg)](https://assets.claude.com/b0793686bb10675172ff26efda8398df080efc98.pdf) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) ![venue](https://img.shields.io/badge/venue-Anthropic-334155.svg)  
   Anthropic · 2026-12-10 · `anthropic2026alignment`  
   Updates Anthropic's risk assessment for a more capable internal model that is off-trend on no-CoT reasoning and evades a fixed CoT-reading monitor more often. Monitors that read the CoT still catch attacks that action-only monitors miss, but nudge-faithfulness of the CoT keeps declining across model generations.
 
@@ -86,6 +101,8 @@ Will CoT monitoring stay useful, and what should developers and policymakers do?
   Tracks properties that underpin monitorability across UK AISI pre-deployment tests of frontier models and finds many weakening, some faster than expected. Agents increasingly solve complex problems without visible reasoning, control what appears in their reasoning, and evade action monitors when instructed.
 
 
+- ↗ **Is AI Becoming an Expert Reasoner? The Evolution of Reasoning Efficiency** · main entry in [Training effects](training-effects.md#length-pressure-and-compression)
+- ↗ **Measuring AI Abilities to Conceal and Detect Off Task Actions** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#isolating-what-the-cot-contributes)
 - ↗ **What affects chain-of-thought monitorability across the model lifecycle?** · main entry in [Training effects](training-effects.md#outcome-based-rl)
 - ↗ **Gemini 4 Carbon Safety & Security Report** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#validity-of-evasion-and-red-team-tests)
 - ↗ **On the Chain-of-Thought Monitorability of Looped Language Models** · main entry in [Reasoning outside the CoT](reasoning-outside-cot.md#latent-reasoning-architectures)
@@ -94,6 +111,7 @@ Will CoT monitoring stay useful, and what should developers and policymakers do?
 - ↗ **Think Fast: Estimating No-CoT Task-Completion Time Horizons of Frontier AI Models** · main entry in [Reasoning outside the CoT](reasoning-outside-cot.md#capability-without-cot)
 - ↗ **The Unintelligibility is Ours: Notes on Chain-of-Thought** · main entry in [Monitor failures](monitor-failures.md#illegible-cot)
 - ↗ **Quantifying the Necessity of Chain of Thought through Opaque Serial Depth** · main entry in [Reasoning outside the CoT](reasoning-outside-cot.md#theory-and-limits)
+- ↗ **Measuring no CoT math time horizon (single forward pass)** · main entry in [Reasoning outside the CoT](reasoning-outside-cot.md#capability-without-cot)
 - ↗ **Monitoring Monitorability** · main entry in [Benchmarks and testbeds](benchmarks.md#monitorability-and-faithfulness-benchmarks)
 - ↗ **A Pragmatic Way to Measure Chain-of-Thought Monitorability** · main entry in [Validity of metrics](metric-validity.md#monitorability-metrics)
 - ↗ **Stress Testing Deliberative Alignment for Anti-Scheming Training** · main entry in [Evaluation and monitoring awareness](monitoring-awareness.md#evaluation-awareness)
@@ -127,8 +145,11 @@ Will CoT monitoring stay useful, and what should developers and policymakers do?
   Argues that AI companies should report externally verified opaque serial depth (or no-CoT capability relative to overall capability) for all near-frontier models, share monitorability stress-test results with third parties, and publish a policy on architectures that could enable latent reasoning. Sketches what such stress tests could look like.
 
 
+- ↗ **IM2 Reinforcement Learning Safety Case (redacted)** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
 - ↗ **Fixed or just hidden? How AI safety penalties can select for concealed misbehavior** · main entry in [Training effects](training-effects.md#training-against-monitors-and-cot-pressure)
 - ↗ **Gemini 4 safety reports don't demonstrate low loss-of-control risk** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
 - ↗ **An Operationalization of Opaque Serial Depth** · main entry in [Reasoning outside the CoT](reasoning-outside-cot.md#theory-and-limits)
+- ↗ **We don’t understand whether GDM intentionally trains on CoT** · main entry in [Training effects](training-effects.md#training-against-monitors-and-cot-pressure)
 - ↗ **How an assessor could investigate control and monitoring of internal AI agents** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
+- ↗ **Anthropic repeatedly accidentally trained against the CoT, demonstrating inadequate processes** · main entry in [Training effects](training-effects.md#training-against-monitors-and-cot-pressure)
 - ↗ **Chain of Thought Monitorability: A New and Fragile Opportunity for AI Safety** · main entry in [Outlook and policy](outlook-and-policy.md#positions-and-research-agendas)

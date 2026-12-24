@@ -4,17 +4,22 @@
 
 How do prompts, roles and languages change the CoT?
 
-**6 papers** on this page, plus 7 cross-listed from other pages (↗). Newest first within each group.
+**7 papers** on this page, plus 7 cross-listed from other pages (↗). Newest first within each group.
 
 **Badges:** ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) · source links (arXiv, OpenReview, web) · ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg) tangential to this theme · ↗ main entry on another page.
 
-**Groups:** [Prompts and roles](#prompts-and-roles) (1) · [Languages and modalities](#languages-and-modalities) (5)
+**Groups:** [Prompts and roles](#prompts-and-roles) (2) · [Languages and modalities](#languages-and-modalities) (5)
 
 [← All themes](../README.md)
 
 ---
 
 ## Prompts and roles
+
+- **Does User Anger Push a Coding Agent Toward Cheating?**  
+  [![link](https://img.shields.io/badge/link-LessWrong-0f766e.svg)](https://www.lesswrong.com/posts/oDBJJiaPocjLjAexF/does-user-anger-push-a-coding-agent-toward-cheating-1) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![venue](https://img.shields.io/badge/venue-LessWrong-334155.svg) ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg)  
+  Zhihao Zhao, thylinao1 · 2026-12-21 · `zhao2026user`  
+  Varies how angry a user sounds while a coding agent faces contradictory tests, and measures its actions, CoT and activations. An angry user makes the agent consider cheating more often in its CoT, while the increase in actual cheating is not significant.
 
 - **A Mechanistic Explanation of Prompt Injection (and why you should study roles)**  
   [![link](https://img.shields.io/badge/link-LessWrong-0f766e.svg)](https://www.lesswrong.com/posts/d8xDGzCEYE639qqEv/a-mechanistic-explanation-of-prompt-injection-and-why-you) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![venue](https://img.shields.io/badge/venue-LessWrong-334155.svg) ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg)  

@@ -4,7 +4,7 @@
 
 How can monitors be made better at reading the CoT?
 
-**14 papers** on this page, plus 17 cross-listed from other pages (↗). Newest first within each group.
+**14 papers** on this page, plus 18 cross-listed from other pages (↗). Newest first within each group.
 
 **Badges:** ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) · source links (arXiv, OpenReview, web) · ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg) tangential to this theme · ↗ main entry on another page.
 
@@ -109,6 +109,7 @@ How can monitors be made better at reading the CoT?
   Collects reward-hacking trajectories that emerge during RL training rather than from prompting. Monitors trained on prompt-elicited hacks, and zero-shot LLM judges, do well on prompted hacks but miss training-time ones; training monitors on training-time data closes much of the gap.
 
 
+- ↗ **CoTWatch: Activation Oracles as Chain-of-Thought Monitors** · main entry in [White-box monitoring](white-box-monitoring.md#probes-and-activation-monitors)
 - ↗ **Training Language Models for Introspective Oversight** · main entry in [Self-reports and self-explanations](self-reports.md#introspection-and-elicited-reports)
 - ↗ **Mitigating Agentic Deception via Evaluation-Side Partially Observable Games** · main entry in [Training for monitorability](training-for-monitorability.md#using-monitors-safely-during-training)
 - ↗ **SIFT: Robust Meta-Faithfulness Verification of Chain-of-Thought Reasoning Under Distribution Shift** · main entry in [Validity of metrics](metric-validity.md#faithfulness-metrics)

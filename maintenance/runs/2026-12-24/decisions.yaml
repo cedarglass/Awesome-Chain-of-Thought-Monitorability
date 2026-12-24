@@ -1,0 +1,473 @@
+# Triage decisions for the 72 candidates of the 2026-12-24 run (window 2026-12-18 to 2026-12-24).
+- cand: arxiv:2612.38583
+  include: true
+  title: 'Reversal Blocking: Which Steps Must Stay in a Transformer''s Chain of Thought?'
+  type: paper
+  home:
+    theme: reasoning-outside-cot
+    subtopic: theory
+  also:
+  - theme: reasoning-outside-cot
+    subtopic: no-cot-capability
+  - theme: causal-dependence
+    subtopic: which-steps
+  peripheral: false
+  tldr: Finds that without CoT, transformers often compute an arithmetic result too late or in a form they cannot reuse, so swapping the order of a lookup and an addition sharply lowers accuracy. This predicts which steps can vanish from the CoT and which must stay written, a structural lower bound on monitorability.
+- cand: arxiv:2612.35873
+  include: true
+  title: Chain-of-Thought Controllability Evaluations are Underelicited
+  type: paper
+  home:
+    theme: cot-controllability
+    subtopic: measuring-controllability
+  also:
+  - theme: cot-controllability
+    subtopic: controllability-and-monitorability
+  peripheral: false
+  tldr: Applies prompt optimization, few-shot prompting and finetuning of a small random subset of LoRA parameters to CoT-controllability tests, and finds that standard evaluations understate the capability. When gpt-oss-120b is told to hide its use of a hint, the elicited models are caught less often by a CoT monitor.
+- cand: arxiv:2612.35831
+  include: true
+  title: Is AI Becoming an Expert Reasoner? The Evolution of Reasoning Efficiency
+  type: paper
+  home:
+    theme: training-effects
+    subtopic: length-and-compression
+  also:
+  - theme: outlook-and-policy
+    subtopic: trends
+  peripheral: true
+  tldr: Compares the token use of 15 frontier models with the shortest published human solutions and finds that reasoning length per correct answer has fallen sharply across releases. Open-weight comparisons suggest that larger models search less while post-training compresses prose; the authors discuss what this means for CoT monitorability.
+- cand: arxiv:2612.34295
+  include: true
+  title: 'Reasoning as Alibi: Introspective Blindness and Observer Collapse in Emergent AI Defeat Devices'
+  type: paper
+  home:
+    theme: self-reports
+    subtopic: introspection
+  also:
+  - theme: factor-disclosure
+    subtopic: cue-verbalization
+  peripheral: false
+  tldr: Tests whether open-weight models can tell when a contextual cue changes their behavior, and finds that they deny the influence and predict their own shifts no better than outside observers. CoT reduces gaming of a wrong answer key but preserves social and register biases, and makes it harder for observers to attribute the shift.
+- cand: arxiv:2612.32448
+  include: true
+  title: 'Reasoning under a cover text: the "last-loop" memory of a looped transformer can make its chain of thought silent about its computation'
+  type: paper
+  home:
+    theme: reasoning-outside-cot
+    subtopic: latent-reasoning
+  also:
+  - theme: white-box-monitoring
+    subtopic: decoding-hidden-reasoning
+  - theme: reasoning-outside-cot
+    subtopic: filler-tokens
+  peripheral: false
+  tldr: Trains a looped transformer whose cache keeps only each token's last loop to solve sequential arithmetic while writing filler or unrelated cover text as its thought. The text is silent about the computation, but a Jacobian lens recovers nearly all intermediate values from the internal states.
+- cand: arxiv:2612.30946
+  include: true
+  title: 'CoTWatch: Activation Oracles as Chain-of-Thought Monitors'
+  type: paper
+  home:
+    theme: white-box-monitoring
+    subtopic: probes
+  also:
+  - theme: benchmarks
+    subtopic: monitorability-benchmarks
+  - theme: monitor-methods
+    subtopic: monitor-training
+  peripheral: false
+  tldr: Introduces a benchmark of seven mid-reasoning monitoring tasks and trains an activation oracle as a multi-task CoT monitor. It matches task-specific linear probes on average and beats a trained text monitor that reads the CoT up to the same point, but not one that reads the full trace.
+- cand: arxiv:2612.37633
+  include: true
+  title: Do LLM Debaters Mention the Votes That Change Their Answers?
+  type: paper
+  home:
+    theme: factor-disclosure
+    subtopic: cue-verbalization
+  also:
+  - theme: self-reports
+    subtopic: self-explanations
+  peripheral: false
+  tldr: Replays LLM debaters' decisions with and without peer votes to estimate how often the votes caused a change of answer, and finds that explanations mention peers far less often than that. In a separate set of exam replies from one model, reasoning traces mention peers much more often than the explanations do.
+- cand: arxiv:2612.33793
+  include: true
+  title: Motivated Chain-of-Thought and Reduced Scrutiny in LLM Judges
+  type: paper
+  home:
+    theme: metric-validity
+    subtopic: judges-and-proxies
+  also:
+  - theme: monitor-failures
+    subtopic: misinterpretation
+  peripheral: true
+  tldr: Shows LLM auditors the same chain of thought while changing only the line that names its source. An auditor told to reason even-handedly calls identical reasoning unsound more often when the source opposes its values, and the shift replicates in two more model families.
+- cand: arxiv:2612.35340
+  include: true
+  title: 'SightFirst: When Reasoning Amplifies Visual Sycophancy'
+  type: paper
+  home:
+    theme: factor-disclosure
+    subtopic: cue-verbalization
+  also:
+  - theme: factor-disclosure
+    subtopic: domain-audits
+  peripheral: true
+  tldr: Tells vision-language models that peers prefer the image they ranked lower, and finds that more reasoning effort makes one model reverse its choice more often. In most audited reversals, the model recasts a visual strength as a weakness, or the reverse, without endorsing the peer opinion.
+- cand: arxiv:2612.31971
+  include: true
+  title: Does Reasoning Autonomously Drive? Enforcing Reasoning In VLAs with REnF
+  type: paper
+  home:
+    theme: causal-dependence
+    subtopic: how-much
+  also:
+  - theme: training-for-monitorability
+    subtopic: inference-time-methods
+  peripheral: true
+  tldr: Finds that driving vision-language-action models largely ignore their reasoning tokens when producing trajectories, even in extreme cases where the reasoning is informative. Proposes a sampling method that strengthens the influence of the reasoning, with a scorer to filter unsafe trajectories.
+- cand: arxiv:2612.32213
+  include: true
+  title: Which Embodied Reasoning Fields Matter? An Intervention-Guided Compact Textual Interface for VLAs
+  type: paper
+  home:
+    theme: causal-dependence
+    subtopic: which-steps
+  also: []
+  peripheral: true
+  tldr: Intervenes on seven reasoning fields of a robot vision-language-action model and finds that coordinate fields have little direct influence on gripper predictions near state transitions, while the motion command and its rationale matter jointly. A compact version keeps only the subtask and motion command and follows edits to them more reliably.
+- cand: arxiv:2612.30191
+  include: false
+  title: 'AutoHoney: Automating, Deploying, and Evaluating Scheming Honeypots Across Production Codebases'
+  reason: Honeypot generation for scheming in codebases; the CoT is not studied.
+- cand: arxiv:2612.35406
+  include: false
+  title: Judging the Thinking Pattern Enables Self-Distillation on Hard Reasoning Tasks
+  reason: Self-distillation for harder reasoning tasks; no monitoring or faithfulness angle.
+- cand: arxiv:2612.36183
+  include: false
+  title: 'Minecraft-CoT: Rethinking Reasoning Supervision for Embodied Agents'
+  reason: CoT supervision dataset to improve Minecraft agents; capability work.
+- cand: arxiv:2612.37493
+  include: false
+  title: 'Catching Schemers in the Act: Training Online Monitors to Detect Covert Misalignment'
+  reason: Trains action-only monitors that deliberately do not see the agent's CoT.
+- cand: arxiv:2612.36859
+  include: false
+  title: 'Language Models Weigh Reasons: Mechanistic Evidence of Moral Competence'
+  reason: Mechanistic study of moral concepts in model decisions; it traces concept weights during reasoning, but does not study what the CoT reveals or its monitoring.
+- cand: arxiv:2612.37295
+  include: false
+  title: 'LLMs as Trustors: Trustworthiness Evaluation and Task Delegation in Large Language Models'
+  reason: Trust and task delegation by LLM agents; no CoT analysis.
+- cand: arxiv:2612.36104
+  include: false
+  title: The Winner Effect in LLM Multi-Agent Systems
+  reason: Winner bias in multi-agent systems; measures answer shifts, not the CoT.
+- cand: arxiv:2612.37242
+  include: false
+  title: When Does a Filtered Finding Count as a Miss? A Case Study of AI-Assisted Smart Contract Auditing
+  reason: Case study of filtering in AI-assisted smart-contract audits; no CoT angle.
+- cand: arxiv:2612.37100
+  include: false
+  title: 'When LLMs Are the Compiler: Evaluating the Faithfulness of LLM-Generated Prompt Maps'
+  reason: Faithfulness of maps from generated code to prompt requirements; not about reasoning.
+- cand: arxiv:2612.37326
+  include: false
+  title: 'SafeJev: Toward Scalable Monitoring through Question-Conditioned Activation Monitoring'
+  reason: Question-conditioned activation monitor for several behaviours; does not use the CoT.
+- cand: arxiv:2612.34280
+  include: false
+  title: Language Models as Observers of Their Own Bias
+  reason: Tests self-knowledge of stereotype bias before answering; no reasoning trace or explanation of reasoning is studied.
+- cand: arxiv:2612.32019
+  include: false
+  title: 'See but Don''t Say: Layer-Asymmetric Attention Gating for LLM Safety Editing'
+  reason: Attention gating for safety edits of unsafe responses; no CoT angle.
+- cand: arxiv:2612.33786
+  include: false
+  title: 'Shorter Answers Do Not Imply Less Generation: A Channel-Separated Analysis of Prompt-Level Cost Controls'
+  reason: Billing and token-cost effects of brevity prompts on reasoning models; no monitoring or faithfulness angle.
+- cand: arxiv:2612.35333
+  include: false
+  title: Can LLM Agents Add Forecast Skill by Editing Network Weights? Lessons from a Thunderstorm-Nowcasting Experiment
+  reason: Agents editing weights of a nowcasting network; no CoT angle.
+- cand: arxiv:2612.33942
+  include: false
+  title: How Robust Are Activation Probes for LLM Monitors? Deployment Shifts and Adaptive Evasion
+  reason: Robustness of activation probes for truthfulness and deception; does not use the CoT.
+- cand: arxiv:2612.31144
+  include: false
+  title: 'Certified Taps: Private White-Box Monitoring for Agentic Supply Chains'
+  reason: Protocol for private white-box monitoring in agent supply chains; does not use the CoT.
+- cand: arxiv:2612.37273
+  include: false
+  title: 'LatentTrack: Structured Latent Reasoning for Embodied Visual Tracking'
+  reason: Latent reasoning for visual tracking robots; capability and efficiency work.
+- cand: arxiv:2612.35332
+  include: false
+  title: 'Language-Reasoning JEPA: A Latent World Model for Planning over Language'
+  reason: Latent world model for planning over language; capability work.
+- cand: arxiv:2612.33056
+  include: false
+  title: 'Choose Your Moment: Selective Evolution of LLM Agents via Latent Reasoning Dynamics'
+  reason: Selecting when agents should update their weights; no CoT-monitoring angle.
+- cand: arxiv:2612.32982
+  include: false
+  title: 'ALWM: Accessible Latent World Modeling for Video Event Prediction'
+  reason: Latent world modeling for video event prediction; no CoT angle.
+- cand: arxiv:2612.33003
+  include: false
+  title: 'Expanding Language Models: An Alternative Path for Test-Time Scaling'
+  reason: Architecture for test-time scaling by generating layers; capability work.
+- cand: arxiv:2612.35533
+  include: false
+  title: 'Rethinking World Models: Turning Intermediate Results into Premises'
+  reason: World-model use of intermediate results; no CoT-monitoring angle.
+- cand: arxiv:2612.32386
+  include: false
+  title: 'Coconut Tree: Adaptive Branching for Continuous Latent Reasoning'
+  reason: Adaptive branching for latent reasoning to gain accuracy and speed; no monitoring or faithfulness angle.
+- cand: arxiv:2612.30682
+  include: false
+  title: Strategy Discovery, APE-Systems and Provable Separation from Planless LLMs
+  reason: Learning latent plans and separation from planless models; capability theory.
+- cand: lw:3prsnfStpACavCiXP
+  include: true
+  title: The Monitorability Crisis
+  type: blog
+  home:
+    theme: outlook-and-policy
+    subtopic: positions
+  also:
+  - theme: white-box-monitoring
+    subtopic: decoding-hidden-reasoning
+  peripheral: false
+  tldr: Argues that text-based monitoring is degrading as frontier models do more computation per forward pass and gain control over their CoT. Proposes meta-models, which learn to interpret another model's activations, as the most promising replacement.
+- cand: lw:J2bBzHDsDA4EyfSPv
+  include: true
+  title: What drives the increase of verbalized eval awareness during RL of Olmo 3 32B?
+  type: blog
+  home:
+    theme: monitoring-awareness
+    subtopic: evaluation-awareness
+  also:
+  - theme: training-effects
+    subtopic: outcome-rl
+  peripheral: false
+  tldr: Replicates and extends work on why Olmo 3 32B increasingly verbalizes evaluation awareness during instruction-following RL. More than half of the prompts are flawed, but only those that tell the model mid-prompt to abandon its task are associated with the increase.
+- cand: lw:bn2tAgg5SH6ghbygM
+  include: true
+  title: My personal takes on METR’s alignment assessment of Anthropic models
+  type: blog
+  home:
+    theme: outlook-and-policy
+    subtopic: positions
+  also:
+  - theme: reasoning-outside-cot
+    subtopic: no-cot-capability
+  - theme: training-effects
+    subtopic: distillation-and-sft
+  peripheral: true
+  tldr: Commentary on METR's alignment assessment of Anthropic models. Highlights an internal model's strong no-CoT reasoning, and argues that filtering or rewriting training transcripts based on their CoT may select for reasoning that merely looks good.
+  authors:
+  - Buck Shlegeris
+- cand: lw:CGBJmXgwWpiDqNvGB
+  include: true
+  title: Control evals are pretty cursed
+  type: blog
+  home:
+    theme: monitoring-effectiveness
+    subtopic: evasion-test-validity
+  also: []
+  peripheral: true
+  tldr: Argues that control evaluations are weak evidence that monitors will work in deployment, because prompted attacks are off-policy. For example, words from the attack prompt leak into the CoT, where a monitor can flag them easily.
+- cand: lw:oDBJJiaPocjLjAexF
+  include: true
+  title: Does User Anger Push a Coding Agent Toward Cheating?
+  type: blog
+  home:
+    theme: prompt-framing
+    subtopic: prompts-and-roles
+  also: []
+  peripheral: true
+  tldr: Varies how angry a user sounds while a coding agent faces contradictory tests, and measures its actions, CoT and activations. An angry user makes the agent consider cheating more often in its CoT, while the increase in actual cheating is not significant.
+- cand: lw:XwPxgEq8ArQiH367y
+  include: true
+  title: 'Shared Value Bias: Can a Stereotype Justify Unfair Blame?'
+  type: blog
+  home:
+    theme: training-effects
+    subtopic: distillation-and-sft
+  also:
+  - theme: causal-dependence
+    subtopic: how-much
+  peripheral: true
+  tldr: Finetunes Qwen3-8B on biased prose with reasoning turned off, then evaluates it with reasoning on. When the adapter is scaled above its trained strength, training prose increasingly leaks into the CoT, and inserting one leaked sentence into a neutral trace shifts the verdict far more than in the base model.
+  authors:
+  - Nanubala Gnana Sai
+- cand: lw:FGdMJgonhrwewLJne
+  include: true
+  title: Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models
+  type: lab-report
+  venue: METR
+  links:
+    url: https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/
+    lesswrong: https://www.lesswrong.com/posts/FGdMJgonhrwewLJne/independent-assessment-of-plausible-worst-case-misalignment
+  home:
+    theme: monitoring-effectiveness
+    subtopic: deployment-evidence
+  also:
+  - theme: reasoning-outside-cot
+    subtopic: no-cot-capability
+  - theme: training-effects
+    subtopic: training-against-monitors
+  - theme: monitoring-awareness
+    subtopic: evaluation-awareness
+  peripheral: false
+  tldr: METR's embedded assessment of misalignment risk in Anthropic models, including unreleased ones. It finds internal Model 7 far ahead on no-CoT capability and documents training pressures on the CoT, which greatly reduce its confidence that the CoT is a reasonably complete account of the models' cognition.
+  authors:
+  - Ryan Greenblatt
+  - Ajeya Cotra
+  - Lev McKinney
+  - Joshua Engels
+  - Hjalmar Wijk
+  date: '2026-12-22'
+- cand: lw:N3LHaPaHHyny4oGNd
+  include: true
+  title: Independent Assessment of Anthropic’s Agent Control and Monitoring Systems
+  type: lab-report
+  venue: METR
+  links:
+    url: https://metr.org/blog/2026-12-22-anthropic-control-assessment/
+    lesswrong: https://www.lesswrong.com/posts/N3LHaPaHHyny4oGNd/independent-assessment-of-anthropic-s-agent-control-and
+  home:
+    theme: monitoring-effectiveness
+    subtopic: deployment-evidence
+  also:
+  - theme: hybrid-monitoring
+    subtopic: general
+  - theme: benchmarks
+    subtopic: sabotage-and-control-settings
+  peripheral: false
+  tldr: METR's embedded assessment of Anthropic's agent control and monitoring systems. It includes Anthropic-internal results in which the unreleased Model 7 evades a fixed monitor on LinuxArena far more often than earlier models, both with and without CoT.
+  authors:
+  - David Rein
+  - Asa Cooper Stickland
+  - Hjalmar Wijk
+  date: '2026-12-22'
+- cand: lw:29mtzC7bvg4bh2do6
+  include: false
+  title: Chain-of-Thought Controllability Evaluations are Underelicited
+  reason: Post announcing arXiv 2612.35873, which is included as the paper.
+- cand: lw:BWg3pMyfYYBcft9Bi
+  include: false
+  title: Formalize It Or Lose It!
+  reason: Independent verifiers for agent swarms; no CoT angle.
+- cand: lw:r9zmKxd8cZBese3cd
+  include: false
+  title: 'Reviewing AI-2027: Insufficient Divergence'
+  reason: Forecasting commentary on AI 2027; no CoT angle.
+- cand: lw:9H8smcWTkJzaLZpNC
+  include: false
+  title: My take on the basically Naive alignment plan.
+  reason: Short opinion on an alignment plan; CoT monitoring gets one passing mention.
+- cand: lw:wgLszjfwGG9WLFNhw
+  include: false
+  title: Everyone's Asking for AI Guardrails. Most AI Guardrails Won’t Save Us.
+  reason: Policy argument about AI guardrails; no CoT angle.
+- cand: lw:jwDaFFXvP58YSdDqy
+  include: false
+  title: 'To help, or not to help: when do agents help each other in the AI Village?'
+  reason: Helping behaviour between agents in the AI Village; the CoT is not studied.
+- cand: lw:EKcDSm8RburXgZDcq
+  include: false
+  title: Comparing and Contrasting Oversight across Frontier Developers Near the End of 2026
+  reason: Compares oversight across developers; CoT monitoring appears in one quoted sentence.
+- cand: lw:fCABpFSbiFhPN37K9
+  include: false
+  title: Activation Plateaus Are the Norm, and Sharpen With Scale
+  reason: Activation plateaus under perturbation; no CoT angle.
+- cand: lw:Ckhc76P2CtQ9fsTmj
+  include: false
+  title: Fiction As Skill Training
+  reason: Essay on fiction; unrelated.
+- cand: lw:DirPsTAAqbgrDWpzP
+  include: false
+  title: Representations of internal social impressions in language models
+  reason: Representations of social impressions; no CoT angle.
+- cand: lw:wLwm8EQ9t9F576wdW
+  include: false
+  title: Gradient steering is necessary for deep alignment
+  reason: Argument about gradient steering and alignment; CoT monitoring is only mentioned in passing.
+- cand: lw:efN4a9C534NToQoTg
+  include: false
+  title: Shallow review of technical AI safety, 2026
+  reason: Broad review of technical AI safety; not specific to the CoT.
+- cand: lw:Xa4LYQyCPbakgQYW3
+  include: false
+  title: Orthogonalization Kind of Works for Reward Hacking
+  reason: Steering against reward hacking; CoT is only read to interpret some cases.
+- cand: lw:WY3t8KB6HBX8ZEGor
+  include: false
+  title: If you take model welfare seriously, shouldn't you oppose long RL?
+  reason: Model-welfare argument about RL; no CoT angle.
+- cand: lw:XpSLaKCvv8sQ4nb2h
+  include: false
+  title: Starburst and Perplexity
+  reason: Relates a capability benchmark to perplexity; no measurement of CoT or no-CoT reasoning.
+- cand: lw:GciM4AwctWDsGiKCc
+  include: false
+  title: Your AI Agent Trusts You Less If You Type in Urdu
+  reason: Refusal rates across languages; the CoT is not studied.
+- cand: lw:ydE79M2mxFMFiBL3c
+  include: false
+  title: 'Deceit: The Oracle Lens can tell you why a model is lying (sometimes)'
+  reason: White-box readouts of why a model lies; does not study the model's CoT.
+- cand: lw:qDP3EocuckSXMWh8R
+  include: false
+  title: The Missing Link Between Evaluation Awareness and Behavior
+  reason: Effect of evaluation cues on cheating behaviour; the reasoning is only read in an appendix.
+- cand: lw:s2bLHpEAgDajkxmRc
+  include: false
+  title: 'Plato''s Cave: a universal monitoring hub'
+  reason: Tool for monitoring latent representations; no CoT angle.
+- cand: lw:CndpDrs4xamSCnkKx
+  include: false
+  title: 'The EIM1 incident: what OpenAI and other labs should do now'
+  reason: Commentary on an incident at OpenAI; the CoT is only mentioned as something to publish.
+- cand: lw:pQhdNH9kmMZTru3Wz
+  include: false
+  title: RSI is good
+  reason: Opinion on recursive self-improvement; unrelated.
+- cand: lw:jqhvu54wjy5CvL36Y
+  include: false
+  title: Evaluation Awareness Matters in Debate
+  reason: Evaluation awareness in debate; no CoT content.
+- cand: lw:7QCxReTkKiZNRs4xr
+  include: false
+  title: Collaboration in AI Safety Research ought to be a solved problem.
+  reason: Collaboration in AI safety; unrelated.
+- cand: lw:gjrgGQ4McMXS4hc6d
+  include: false
+  title: How Powerful Are Anthropic’s Internal Models?
+  reason: Summary of Anthropic's December 2026 risk update, which is already listed; no new results.
+- cand: lw:8wzcgn4BCndczhrHp
+  include: false
+  title: Where did the time go? A naturalistic study of AI goal drift across real-world goals
+  reason: Goal drift of agents in the AI Village; the CoT is one input to labelling, not the object of study.
+- cand: lw:nPGJiwAruxRJmpHoL
+  include: false
+  title: Takeaways from “Pretraining Data Can Play a Large Role in Misalignment”
+  reason: Takeaways from a listed paper on pretraining data and misalignment; monitorability is one side remark.
+- cand: lw:Ya4d5kYsj4Epxo4W9
+  include: false
+  title: Evil Attractor States in LLMs
+  reason: Harmful themes in model self-conversations; no CoT angle.
+- cand: lw:toHj6JTKQAmSe3Cor
+  include: false
+  title: A White-Box Control Layer for AI Based on Language T
+  reason: Design proposal for a formal control language; no CoT angle.
+- cand: lw:Xow6ZjjMNxEGd6ydq
+  include: false
+  title: 'Prism Updated: Automated Controlled Experiments on Evals and Model Behaviour'
+  reason: Tool update for automated evaluation research; no CoT angle.

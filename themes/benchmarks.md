@@ -4,11 +4,11 @@
 
 Which datasets and environments test CoT monitoring?
 
-**11 papers** on this page, plus 9 cross-listed from other pages (↗). Newest first within each group.
+**12 papers** on this page, plus 14 cross-listed from other pages (↗). Newest first within each group.
 
 **Badges:** ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) · source links (arXiv, OpenReview, web) · ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg) tangential to this theme · ↗ main entry on another page.
 
-**Groups:** [Monitorability and faithfulness benchmarks](#monitorability-and-faithfulness-benchmarks) (7) · [Sabotage and control settings](#sabotage-and-control-settings) (4)
+**Groups:** [Monitorability and faithfulness benchmarks](#monitorability-and-faithfulness-benchmarks) (7) · [Sabotage and control settings](#sabotage-and-control-settings) (5)
 
 [← All themes](../README.md)
 
@@ -52,6 +52,8 @@ Which datasets and environments test CoT monitoring?
   Introduces a benchmark of over 1,000 expert-annotated CoTs from four LLMs across four domains for deciding whether a given CoT is unfaithful, and tests eleven counterfactual, logit-based and LLM-judge detectors. Detection is harder in knowledge-intensive domains and on stronger models.
 
 
+- ↗ **2026 Assessment of Frontier Model Chain-of-Thought Monitorability** · main entry in [Outlook and policy](outlook-and-policy.md#trends-in-monitorability)
+- ↗ **CoTWatch: Activation Oracles as Chain-of-Thought Monitors** · main entry in [White-box monitoring](white-box-monitoring.md#probes-and-activation-monitors)
 - ↗ **Implementation Matters in Monitorability Evaluations** · main entry in [Validity of metrics](metric-validity.md#monitorability-metrics)
 - ↗ **Faithfulness Metrics Don't Measure Faithfulness: A Meta-Evaluation with Ground Truth** · main entry in [Validity of metrics](metric-validity.md#faithfulness-metrics)
 - ↗ **A Causal Lens for Evaluating Faithfulness Metrics** · main entry in [Validity of metrics](metric-validity.md#faithfulness-metrics)
@@ -74,15 +76,23 @@ Which datasets and environments test CoT monitoring?
   Kunvar Thaman · 2026-05-03 · `pmlr-v306-thaman26a`  
   Introduces a benchmark of multi-step tool-use tasks with natural shortcuts and measures reward hacking across frontier models; RL post-training is associated with much more hacking. Most hacking episodes include an explicit CoT rationale that frames the exploit as legitimate problem-solving.
 
+- **Early Results on Monitorability in QA Settings**  
+  [![link](https://img.shields.io/badge/link-METR-0f766e.svg)](https://metr.org/notes/2025-10-06-early-results-on-monitorability-in-qa-settings/) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![venue](https://img.shields.io/badge/venue-METR-334155.svg)  
+  Vincent Cheng, Thomas Kwa, Neev Parikh · 2025-10-06 · `cheng2025early`  
+  Asks models to solve a hidden side question while answering a main question, reasoning in visible output that a monitor reads. Harder side questions are harder to hide, and in preliminary RL experiments an 8B agent learns to fool a much larger monitor, though by exploiting uninteresting weaknesses.
+
 - **SHADE-Arena: Evaluating Sabotage and Monitoring in LLM Agents**  
   [![arXiv](https://img.shields.io/badge/arXiv-2506.15740-b31b1b.svg)](https://arxiv.org/abs/2506.15740) [![alphaXiv](https://img.shields.io/badge/alphaXiv-overview-4b5563.svg)](https://www.alphaxiv.org/overview/2506.15740) ![type](https://img.shields.io/badge/type-paper-2563eb.svg)  
   Jonathan Kutasov et al. · 2025-06-17 · `kutasov2025shade`  
   Introduces a set of agent environments that pair a benign main task with a harmful side task, scored on finishing the side task without alerting an LLM monitor. Frontier agents rarely succeed, and their success depends heavily on a hidden scratchpad the monitor cannot see.
 
 
+- ↗ **Independent Assessment of Anthropic’s Agent Control and Monitoring Systems** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
+- ↗ **Measuring AI Abilities to Conceal and Detect Off Task Actions** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#isolating-what-the-cot-contributes)
 - ↗ **Monitoring Untrusted Cyber-Offense Agents: A Control Evaluation on Real-Vulnerability Reproduction Tasks** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#validity-of-evasion-and-red-team-tests)
 - ↗ **Attack Policy Selection can Mislead Monitor Evaluators** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#validity-of-evasion-and-red-team-tests)
 - ↗ **CATCH: A Controllable Analysis Testbed for Reward Hacking in Coding RL** · main entry in [Training effects](training-effects.md#training-against-monitors-and-cot-pressure)
 - ↗ **ResearchArena: Evaluating Sabotage and Monitoring in Automated AI R&D** · main entry in [Combining CoT with actions](hybrid-monitoring.md#cot)
+- ↗ **Early work on monitorability evaluations** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#isolating-what-the-cot-contributes)
 - ↗ **Reliable Weak-to-Strong Monitoring of LLM Agents** · main entry in [Improving monitors](monitor-methods.md#monitor-architecture)
 - ↗ **CoT Red-Handed: Stress Testing Chain-of-Thought Monitoring** · main entry in [Combining CoT with actions](hybrid-monitoring.md#cot)

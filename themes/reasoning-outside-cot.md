@@ -4,11 +4,11 @@
 
 How much reasoning can happen without a readable CoT?
 
-**38 papers** on this page, plus 29 cross-listed from other pages (↗). Newest first within each group.
+**50 papers** on this page, plus 43 cross-listed from other pages (↗). Newest first within each group.
 
 **Badges:** ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) · source links (arXiv, OpenReview, web) · ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg) tangential to this theme · ↗ main entry on another page.
 
-**Groups:** [Capability without CoT](#capability-without-cot) (13) · [Filler tokens and uninformative intermediate tokens](#filler-tokens-and-uninformative-intermediate-tokens) (6) · [Latent reasoning architectures](#latent-reasoning-architectures) (15) · [Theory and limits](#theory-and-limits) (4)
+**Groups:** [Capability without CoT](#capability-without-cot) (16) · [Filler tokens and uninformative intermediate tokens](#filler-tokens-and-uninformative-intermediate-tokens) (7) · [Latent reasoning architectures](#latent-reasoning-architectures) (21) · [Theory and limits](#theory-and-limits) (6)
 
 [← All themes](../README.md)
 
@@ -57,7 +57,7 @@ How much reasoning can happen without a readable CoT?
   Tests GPT-6 Astra on synthetic multi-step math and Boolean-circuit tasks without CoT, and finds that success depends less on the number of sequential steps than on how far intermediate values can be guessed and shortcut. Argues that models solve such tasks by something like speculative evaluation, iterating guesses in parallel until they are consistent, which would let them do apparently long serial tasks in few serial steps.
 
 - **Astra can do a concerning amount with no chain of thought**  
-  [![link](https://img.shields.io/badge/link-LessWrong-0f766e.svg)](https://www.lesswrong.com/posts/eRmzz8J8Qkzqvzrgg/astra-can-do-a-concerning-amount-with-no-chain-of-thought) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![venue](https://img.shields.io/badge/venue-LessWrong-334155.svg)  
+  [![link](https://img.shields.io/badge/link-LessWrong-0f766e.svg)](https://www.lesswrong.com/posts/eRmzz8J8Qkzqvzrgg/astra-can-do-a-concerning-amount-with-no-chain-of-thought) [![code](https://img.shields.io/badge/code-GitHub-111827.svg)](https://github.com/neelnanda-io/nocot-bench) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![venue](https://img.shields.io/badge/venue-LessWrong-334155.svg)  
   Neel Nanda · 2026-09-10 · `nanda2026astra`  
   Builds a 19-task, mostly synthetic no-CoT benchmark and aggregate index, and finds GPT-6 Astra far ahead of other models, especially on serial and parallel reasoning. Astra's no-CoT gain exceeds what its overall capability predicts, which the author attributes, unproven, to a looping architecture.
 
@@ -81,7 +81,27 @@ How much reasoning can happen without a readable CoT?
   Dewi Gould et al. · 2026-06-05 · `gould2026thinkfast`  
   Measures how long a task (in human time) frontier models can complete without CoT, across 43 benchmarks. This no-CoT time horizon has roughly doubled every year for six years, and the authors recommend that developers track it.
 
+- **Selective Deficits in LLM Mental Self-Modeling in a Behavior-Based Test of Theory of Mind**  
+  [![arXiv](https://img.shields.io/badge/arXiv-2603.26089-b31b1b.svg)](https://arxiv.org/abs/2603.26089) [![alphaXiv](https://img.shields.io/badge/alphaXiv-overview-4b5563.svg)](https://www.alphaxiv.org/overview/2603.26089) ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg)  
+  Christopher Ackerman · 2026-03-27 · `ackerman2026selective`  
+  Tests whether models can represent their own and others' knowledge and act on it strategically. Recent models match humans at modeling others, but even frontier models fail to model themselves unless they can write a reasoning trace.
 
+- **Recent LLMs can do 2-hop and 3-hop latent (no-CoT) reasoning on natural facts**  
+  [![link](https://img.shields.io/badge/link-LessWrong-0f766e.svg)](https://www.lesswrong.com/posts/aYtrLhoZtCKZnfBvA/recent-llms-can-do-2-hop-and-3-hop-latent-no-cot-reasoning) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![venue](https://img.shields.io/badge/venue-Alignment_Forum-334155.svg)  
+  Ryan Greenblatt · 2026-01-01 · `greenblatt2026recent`  
+  Builds a dataset of multi-hop questions over natural facts and finds that recent models answer 2-hop and 3-hop questions without CoT with moderate accuracy, while 4-hop questions stay near chance. Filler tokens greatly improve the most capable models.
+
+- **Measuring no CoT math time horizon (single forward pass)**  
+  [![link](https://img.shields.io/badge/link-LessWrong-0f766e.svg)](https://www.lesswrong.com/posts/Ty5Bmg7P6Tciy2uj2/measuring-no-cot-math-time-horizon-single-forward-pass) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![venue](https://img.shields.io/badge/venue-Alignment_Forum-334155.svg)  
+  Ryan Greenblatt · 2025-12-26 · `greenblatt2025math`  
+  Estimates how long a math problem, measured in human time, models can solve in a single forward pass without CoT. Opus 4.5 reaches a 50% reliability horizon of 3.5 minutes, and the horizon of frontier Anthropic models has doubled about every nine months; the human times are model estimates.
+
+
+- ↗ **My personal takes on METR’s alignment assessment of Anthropic models** · main entry in [Outlook and policy](outlook-and-policy.md#positions-and-research-agendas)
+- ↗ **2026 Assessment of Frontier Model Chain-of-Thought Monitorability** · main entry in [Outlook and policy](outlook-and-policy.md#trends-in-monitorability)
+- ↗ **Reversal Blocking: Which Steps Must Stay in a Transformer's Chain of Thought?** · main entry in [Reasoning outside the CoT](reasoning-outside-cot.md#theory-and-limits)
+- ↗ **Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
+- ↗ **GPT-Ada: Addendum to the GPT-6.3 Astra System Card (Monitorability, Section 4.2)** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
 - ↗ **Alignment Risk Update: December 2026** · main entry in [Outlook and policy](outlook-and-policy.md#trends-in-monitorability)
 - ↗ **Evidence and Trends in AI Monitorability** · main entry in [Outlook and policy](outlook-and-policy.md#trends-in-monitorability)
 - ↗ **GPT-6.2 Astra and Sol System Card: Alignment and Monitorability (Sections 4.1.6 and 4.2)** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
@@ -92,6 +112,7 @@ How much reasoning can happen without a readable CoT?
 - ↗ **Gemini 4 Argon Safety & Security Report** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
 - ↗ **Astra is much better at reasoning with filler tokens than previous models** · main entry in [Reasoning outside the CoT](reasoning-outside-cot.md#filler-tokens-and-uninformative-intermediate-tokens)
 - ↗ **Anthropic Risk Report: August 2026** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
+- ↗ **Recent LLMs can use filler tokens or problem repeats to improve (no-CoT) math performance** · main entry in [Reasoning outside the CoT](reasoning-outside-cot.md#filler-tokens-and-uninformative-intermediate-tokens)
 
 
 ## Filler tokens and uninformative intermediate tokens
@@ -111,6 +132,11 @@ How much reasoning can happen without a readable CoT?
   Kaley Brauer, Claudio Mayrink Verdun, Samuel Marks · 2026-07-03 · `brauer2026dots`  
   Shows that when DeepSeek V3 and Kimi K2 reason over filler tokens, the hidden computation can be read from the residual stream: attention routes through the filler, KV-cache transplants swap outputs, and an unsupervised decoder recovers intermediate values. Argues monitorability belongs to the full computation, not only the visible tokens.
 
+- **Recent LLMs can use filler tokens or problem repeats to improve (no-CoT) math performance**  
+  [![link](https://img.shields.io/badge/link-LessWrong-0f766e.svg)](https://www.lesswrong.com/posts/NYzYJ2WoB74E6uj9L/recent-llms-can-use-filler-tokens-or-problem-repeats-to) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![venue](https://img.shields.io/badge/venue-Alignment_Forum-334155.svg)  
+  Ryan Greenblatt · 2025-12-22 · `greenblatt2025recent`  
+  Makes models answer math problems immediately, with filler tokens or repeats of the problem added before the answer. Many recent models improve, unlike models released before 2024, and repeating the problem is generally more reliable than filler.
+
 - **Beyond Semantics: The Unreasonable Effectiveness of Reasonless Intermediate Tokens**  
   [![arXiv](https://img.shields.io/badge/arXiv-2505.13775-b31b1b.svg)](https://arxiv.org/abs/2505.13775) [![alphaXiv](https://img.shields.io/badge/alphaXiv-overview-4b5563.svg)](https://www.alphaxiv.org/overview/2505.13775) ![type](https://img.shields.io/badge/type-paper-2563eb.svg)  
   Karthik Valmeekam et al. · 2025-05-19 · `stechly2025beyondsemantics`  
@@ -127,15 +153,22 @@ How much reasoning can happen without a readable CoT?
   Appends learnable pause tokens so the model gets extra forward passes before it answers. Using pauses in both pretraining and finetuning improves results on most downstream tasks; adding them only at finetuning helps much less.
 
 
+- ↗ **Reasoning under a cover text: the "last-loop" memory of a looped transformer can make its chain of thought silent about its computation** · main entry in [Reasoning outside the CoT](reasoning-outside-cot.md#latent-reasoning-architectures)
 - ↗ **Mapping the boundary of latent planning** · main entry in [Reasoning outside the CoT](reasoning-outside-cot.md#capability-without-cot)
 - ↗ **Controllable-CoT leads to covert reasoning capabilities** · main entry in [CoT controllability](cot-controllability.md#controllability-and-monitorability)
 - ↗ **Astra appears to perform belief-propagation-like inference without CoT** · main entry in [Reasoning outside the CoT](reasoning-outside-cot.md#capability-without-cot)
 - ↗ **Yet another concerning result on Astra's no-CoT capabilities** · main entry in [Reasoning outside the CoT](reasoning-outside-cot.md#capability-without-cot)
 - ↗ **Diagnosing Pathological Chain-of-Thought in Reasoning Models** · main entry in [Validity of metrics](metric-validity.md#faithfulness-metrics)
+- ↗ **Recent LLMs can do 2-hop and 3-hop latent (no-CoT) reasoning on natural facts** · main entry in [Reasoning outside the CoT](reasoning-outside-cot.md#capability-without-cot)
 - ↗ **Measuring Faithfulness in Chain-of-Thought Reasoning** · main entry in [Causal dependence](causal-dependence.md#how-much-the-answer-depends-on-the-cot)
 
 
 ## Latent reasoning architectures
+
+- **Reasoning under a cover text: the "last-loop" memory of a looped transformer can make its chain of thought silent about its computation**  
+  [![arXiv](https://img.shields.io/badge/arXiv-2612.32448-b31b1b.svg)](https://arxiv.org/abs/2612.32448) [![alphaXiv](https://img.shields.io/badge/alphaXiv-overview-4b5563.svg)](https://www.alphaxiv.org/overview/2612.32448) ![type](https://img.shields.io/badge/type-paper-2563eb.svg)  
+  Marine Cases-Thomas · 2026-12-19 · `casesthomas2026under`  
+  Trains a looped transformer whose cache keeps only each token's last loop to solve sequential arithmetic while writing filler or unrelated cover text as its thought. The text is silent about the computation, but a Jacobian lens recovers nearly all intermediate values from the internal states.
 
 - **Rethinking Latent Reasoning Methods: Latent Reasoning LLMs Have Not Taken Advantage of Token Continuity**  
   [![arXiv](https://img.shields.io/badge/arXiv-2612.26220-b31b1b.svg)](https://arxiv.org/abs/2612.26220) [![alphaXiv](https://img.shields.io/badge/alphaXiv-overview-4b5563.svg)](https://www.alphaxiv.org/overview/2612.26220) ![type](https://img.shields.io/badge/type-paper-2563eb.svg)  
@@ -187,6 +220,11 @@ How much reasoning can happen without a readable CoT?
   Leo Raphael Rodrigues, Jian Kang · 2026-08-30 · `rodrigues2026dissecting`  
   Analyzes the Hierarchical Reasoning Model on Sudoku, Maze and ARC-AGI-2 with state interventions, probes and sparse autoencoders. Task variables are linearly decodable from its recurrent states, but ablating probe directions or top SAE features does no more than random ablations, suggesting iterative refinement without a compact causal feature set.
 
+- **Does DiffusionGemma do latent reasoning?**  
+  [![link](https://img.shields.io/badge/link-LessWrong-0f766e.svg)](https://www.lesswrong.com/posts/QBuJ3suRZxrrxSTtv) [![code](https://img.shields.io/badge/code-GitHub-111827.svg)](https://github.com/japhba/diffusiongemma_latent_reasoning) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![venue](https://img.shields.io/badge/venue-LessWrong-334155.svg)  
+  Jan Bauer, Neel Nanda · 2026-08-16 · `bauer2026diffusiongemma`  
+  Tests whether DiffusionGemma uses the vectors it passes between denoising steps for hidden computation. Keeping only the top token at each step largely preserves performance, which supports high monitorability, though in rare cases the vector carries information the computation needs.
+
 - **Does Out-of-Sight Equal Out-of-Mind in CoT Monitorability?**  
   [![arXiv](https://img.shields.io/badge/arXiv-2608.04928-b31b1b.svg)](https://arxiv.org/abs/2608.04928) [![alphaXiv](https://img.shields.io/badge/alphaXiv-overview-4b5563.svg)](https://www.alphaxiv.org/overview/2608.04928) ![type](https://img.shields.io/badge/type-paper-2563eb.svg)  
   Pedro Ferreira, Wilker Aziz, Ivan Titov · 2026-08-05 · `ferreira2026outofsight`  
@@ -207,12 +245,33 @@ How much reasoning can happen without a readable CoT?
   Dayuan Zhao et al. · 2026-07-01 · `zhao2026think`  
   Trains one model both to reason in latent embeddings and to decode those embeddings into readable reasoning steps. It is more token-efficient and accurate than baselines; whether the decoded steps faithfully reflect the latent computation is not tested.
 
+- **How Transparent is DiffusionGemma?**  
+  [![arXiv](https://img.shields.io/badge/arXiv-2606.20560-b31b1b.svg)](https://arxiv.org/abs/2606.20560) [![alphaXiv](https://img.shields.io/badge/alphaXiv-overview-4b5563.svg)](https://www.alphaxiv.org/overview/2606.20560) ![type](https://img.shields.io/badge/type-paper-2563eb.svg)  
+  Joshua Engels et al. · 2026-06-18 · `engels2026transparent`  
+  Asks whether a text diffusion model that computes more in latent space is less transparent than an autoregressive one. Information passed between denoising steps can be mapped through interpretable tokens without hurting performance, and DiffusionGemma is about as monitorable as Gemma 4, though its algorithms are harder to reconstruct.
+
+- **The Illusion of Superposition? A Principled Analysis of Latent Thinking in Language Models**  
+  [![arXiv](https://img.shields.io/badge/arXiv-2604.06374-b31b1b.svg)](https://arxiv.org/abs/2604.06374) [![alphaXiv](https://img.shields.io/badge/alphaXiv-overview-4b5563.svg)](https://www.alphaxiv.org/overview/2604.06374) ![type](https://img.shields.io/badge/type-paper-2563eb.svg)  
+  Michael Rizvi-Martel, Guillaume Rabusseau, Marius Mosbach · 2026-04-07 · `rizvimartel2026illusion`  
+  Tests whether latent CoT holds several candidate solutions at once, using the logit lens and probes. Only models trained from scratch show signs of this; in adapted pretrained models the superposition collapses or goes unused, and they find shortcuts instead.
+
+- **Do Latent Tokens Think? A Causal and Adversarial Analysis of Chain-of-Continuous-Thought**  
+  [![arXiv](https://img.shields.io/badge/arXiv-2512.21711-b31b1b.svg)](https://arxiv.org/abs/2512.21711) [![alphaXiv](https://img.shields.io/badge/alphaXiv-overview-4b5563.svg)](https://www.alphaxiv.org/overview/2512.21711) ![type](https://img.shields.io/badge/type-paper-2563eb.svg)  
+  Yuyi Zhang et al. · 2025-12-25 · `zhang2025latent`  
+  Perturbs the latent tokens of Coconut models and compares them with explicit CoT tokens. The latent tokens are largely insensitive to steering and the models exploit dataset shortcuts, so the authors argue that these tokens act as placeholders rather than faithful reasoning.
+
+- **CODI: Compressing Chain-of-Thought into Continuous Space via Self-Distillation**  
+  [![arXiv](https://img.shields.io/badge/arXiv-2502.21074-b31b1b.svg)](https://arxiv.org/abs/2502.21074) [![alphaXiv](https://img.shields.io/badge/alphaXiv-overview-4b5563.svg)](https://www.alphaxiv.org/overview/2502.21074) ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg)  
+  Zhenyi Shen et al. · 2025-02-28 · `shen2025codi`  
+  Trains a model to compress its CoT into continuous vectors by distilling from its own explicit CoT, matching explicit CoT on grade-school math at GPT-2 scale. Projecting the vectors onto the vocabulary reveals some intermediate results.
+
 - **Training Large Language Models to Reason in a Continuous Latent Space**  
   [![arXiv](https://img.shields.io/badge/arXiv-2412.06769-b31b1b.svg)](https://arxiv.org/abs/2412.06769) [![alphaXiv](https://img.shields.io/badge/alphaXiv-overview-4b5563.svg)](https://www.alphaxiv.org/overview/2412.06769) ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![venue](https://img.shields.io/badge/venue-COLM_2025-334155.svg)  
   Shibo Hao et al. · 2024-12-09 · `hao2026latent`  
   Introduces Coconut, which feeds the model's last hidden state back as the next input instead of decoding it into words. These continuous thoughts can encode several candidate next steps at once and beat CoT on logical tasks that need search.
 
 
+- ↗ **Attacking the Oversight, Not the Mission: Backdoor Evasion Against Activation-Based Monitors in Reasoning Agents** · main entry in [White-box monitoring](white-box-monitoring.md#probes-and-activation-monitors)
 - ↗ **LatentShield: Composable Latent Multi-Agent Systems with Decision-Boundary Monitoring** · main entry in [White-box monitoring](white-box-monitoring.md#probes-and-activation-monitors)
 - ↗ **Calibrated Reading of Latent Reasoning and Communication** · main entry in [White-box monitoring](white-box-monitoring.md#decoding-hidden-or-latent-reasoning)
 - ↗ **An Operationalization of Opaque Serial Depth** · main entry in [Reasoning outside the CoT](reasoning-outside-cot.md#theory-and-limits)
@@ -222,9 +281,19 @@ How much reasoning can happen without a readable CoT?
 - ↗ **The Case for Reasoning Transparency** · main entry in [Outlook and policy](outlook-and-policy.md#positions-and-research-agendas)
 - ↗ **Proposal for tracking the effects of architecture on monitorability** · main entry in [Outlook and policy](outlook-and-policy.md#governance-and-disclosure)
 - ↗ **SCIT: Testing Causal Cache Carriers in Latent Chain-of-Thought Models** · main entry in [White-box monitoring](white-box-monitoring.md#decoding-hidden-or-latent-reasoning)
+- ↗ **Ulterior Motives: Detecting Misaligned Reasoning in Continuous Thought Models** · main entry in [White-box monitoring](white-box-monitoring.md#probes-and-activation-monitors)
+- ↗ **Are Latent Reasoning Models Easily Interpretable?** · main entry in [White-box monitoring](white-box-monitoring.md#decoding-hidden-or-latent-reasoning)
+- ↗ **Can we interpret latent reasoning using current mechanistic interpretability tools?** · main entry in [White-box monitoring](white-box-monitoring.md#decoding-hidden-or-latent-reasoning)
+- ↗ **Latent Chain-of-Thought? Decoding the Depth-Recurrent Transformer** · main entry in [White-box monitoring](white-box-monitoring.md#decoding-hidden-or-latent-reasoning)
+- ↗ **Reasoning by Superposition: A Theoretical Perspective on Chain of Continuous Thought** · main entry in [Reasoning outside the CoT](reasoning-outside-cot.md#theory-and-limits)
 
 
 ## Theory and limits
+
+- **Reversal Blocking: Which Steps Must Stay in a Transformer's Chain of Thought?**  
+  [![arXiv](https://img.shields.io/badge/arXiv-2612.38583-b31b1b.svg)](https://arxiv.org/abs/2612.38583) [![alphaXiv](https://img.shields.io/badge/alphaXiv-overview-4b5563.svg)](https://www.alphaxiv.org/overview/2612.38583) ![type](https://img.shields.io/badge/type-paper-2563eb.svg)  
+  Boxuan Jiang et al. · 2026-12-23 · `jiang2026reversal`  
+  Finds that without CoT, transformers often compute an arithmetic result too late or in a form they cannot reuse, so swapping the order of a lookup and an addition sharply lowers accuracy. This predicts which steps can vanish from the CoT and which must stay written, a structural lower bound on monitorability.
 
 - **Structural Limits of Parallel Search in Continuous Chain-of-Thought**  
   [![arXiv](https://img.shields.io/badge/arXiv-2612.26327-b31b1b.svg)](https://arxiv.org/abs/2612.26327) [![alphaXiv](https://img.shields.io/badge/alphaXiv-overview-4b5563.svg)](https://www.alphaxiv.org/overview/2612.26327) ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg)  
@@ -245,6 +314,11 @@ How much reasoning can happen without a readable CoT?
   [![arXiv](https://img.shields.io/badge/arXiv-2603.09786-b31b1b.svg)](https://arxiv.org/abs/2603.09786) [![alphaXiv](https://img.shields.io/badge/alphaXiv-overview-4b5563.svg)](https://www.alphaxiv.org/overview/2603.09786) ![type](https://img.shields.io/badge/type-paper-2563eb.svg)  
   Jonah Brown-Cohen, David Lindner, Rohin Shah · 2026-03-10 · `browncohen2026opaque`  
   Formalizes opaque serial depth, the longest computation a model can do without interpretable intermediate steps such as a CoT, and computes upper bounds for Gemma 3 and other architectures. Releases a tool that bounds depth for any network and finds Mixture-of-Experts models likely have lower depth than dense ones.
+
+- **Reasoning by Superposition: A Theoretical Perspective on Chain of Continuous Thought**  
+  [![arXiv](https://img.shields.io/badge/arXiv-2505.12514-b31b1b.svg)](https://arxiv.org/abs/2505.12514) [![alphaXiv](https://img.shields.io/badge/alphaXiv-overview-4b5563.svg)](https://www.alphaxiv.org/overview/2505.12514) ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg)  
+  Hanlin Zhu et al. · 2025-05-18 · `zhu2025superposition`  
+  Proves that a two-layer transformer with continuous thoughts solves graph reachability in far fewer steps than the best known result for constant-depth transformers with discrete CoT. Each continuous thought can hold several search frontiers at once, and trained models learn this encoding.
 
 
 - ↗ **Chains of Unintelligible Thought: Cryptographic Foundations and Agentic Risks** · main entry in [Evading CoT monitors](evasion.md#encoded-reasoning-and-steganography)

@@ -4,17 +4,27 @@
 
 Can internal activations reveal what the CoT does not?
 
-**19 papers** on this page, plus 47 cross-listed from other pages (↗). Newest first within each group.
+**25 papers** on this page, plus 53 cross-listed from other pages (↗). Newest first within each group.
 
 **Badges:** ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) · source links (arXiv, OpenReview, web) · ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg) tangential to this theme · ↗ main entry on another page.
 
-**Groups:** [Probes and activation monitors](#probes-and-activation-monitors) (14) · [Decoding hidden or latent reasoning](#decoding-hidden-or-latent-reasoning) (5)
+**Groups:** [Probes and activation monitors](#probes-and-activation-monitors) (17) · [Decoding hidden or latent reasoning](#decoding-hidden-or-latent-reasoning) (8)
 
 [← All themes](../README.md)
 
 ---
 
 ## Probes and activation monitors
+
+- **CoTWatch: Activation Oracles as Chain-of-Thought Monitors**  
+  [![arXiv](https://img.shields.io/badge/arXiv-2612.30946-b31b1b.svg)](https://arxiv.org/abs/2612.30946) [![alphaXiv](https://img.shields.io/badge/alphaXiv-overview-4b5563.svg)](https://www.alphaxiv.org/overview/2612.30946) ![type](https://img.shields.io/badge/type-paper-2563eb.svg)  
+  Danial Namazifard, Peter Schneider-Kamp, Lukas Galke Poech · 2026-12-18 · `namazifard2026cotwatch`  
+  Introduces a benchmark of seven mid-reasoning monitoring tasks and trains an activation oracle as a multi-task CoT monitor. It matches task-specific linear probes on average and beats a trained text monitor that reads the CoT up to the same point, but not one that reads the full trace.
+
+- **Attacking the Oversight, Not the Mission: Backdoor Evasion Against Activation-Based Monitors in Reasoning Agents**  
+  [![link](https://img.shields.io/badge/link-neurips.cc-0f766e.svg)](https://neurips.cc/virtual/2026/loc/sydney/168158) ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![venue](https://img.shields.io/badge/venue-NeurIPS_2026_Workshop_(Agents_in_the_Wild)-334155.svg)  
+  Bruce C Xu, Lan Wu · 2026-12-11 · `xu2026attacking`  
+  Adversarially finetunes a backdoored continuous latent reasoner to evade a linear probe on its latent trajectory. Evasion is real but localized, so a fresh monitor elsewhere in the trajectory still detects the trigger, and the same attack on a size-matched explicit-CoT model fails.
 
 - **LatentShield: Composable Latent Multi-Agent Systems with Decision-Boundary Monitoring**  
   [![arXiv](https://img.shields.io/badge/arXiv-2612.12681-b31b1b.svg)](https://arxiv.org/abs/2612.12681) [![alphaXiv](https://img.shields.io/badge/alphaXiv-overview-4b5563.svg)](https://www.alphaxiv.org/overview/2612.12681) ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg)  
@@ -65,6 +75,11 @@ Can internal activations reveal what the CoT does not?
   [![arXiv](https://img.shields.io/badge/arXiv-2607.18553-b31b1b.svg)](https://arxiv.org/abs/2607.18553) [![alphaXiv](https://img.shields.io/badge/alphaXiv-overview-4b5563.svg)](https://www.alphaxiv.org/overview/2607.18553) ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg)  
   Jan Kirin · 2026-07-20 · `kirin2026operational`  
   Probes the per-loop hidden states of a 2.6B looped model to predict, from the first reasoning tokens, whether its answer will be correct. The probe beats token confidence, but question difficulty and simple surface features explain much of its signal, and it adds nothing once agreement across samples is known.
+
+- **Ulterior Motives: Detecting Misaligned Reasoning in Continuous Thought Models**  
+  [![arXiv](https://img.shields.io/badge/arXiv-2604.23460-b31b1b.svg)](https://arxiv.org/abs/2604.23460) [![alphaXiv](https://img.shields.io/badge/alphaXiv-overview-4b5563.svg)](https://www.alphaxiv.org/overview/2604.23460) ![type](https://img.shields.io/badge/type-paper-2563eb.svg)  
+  Sharan Ramjee · 2026-04-25 · `ramjee2026ulterior`  
+  Trains a continuous-thought model with a backdoor that separately arms misaligned latent reasoning and releases harmful outputs. The model can reason in a misaligned way while its outputs look aligned, and linear probes on the latent thoughts, especially early ones, detect this.
 
 - **Catching Rationalization in the Act: Detecting Motivated Reasoning Before and After CoT via Activation Probing**  
   [![arXiv](https://img.shields.io/badge/arXiv-2603.17199-b31b1b.svg)](https://arxiv.org/abs/2603.17199) [![alphaXiv](https://img.shields.io/badge/alphaXiv-overview-4b5563.svg)](https://www.alphaxiv.org/overview/2603.17199) ![type](https://img.shields.io/badge/type-paper-2563eb.svg)  
@@ -147,20 +162,41 @@ Can internal activations reveal what the CoT does not?
   Yi Ding, Lijun Huang, Menglin Yang · 2026-08-27 · `ding2026scit`  
   Patches KV-cache segments between counterfactual runs to find which internal object carries latent-CoT computation. In a small CODI-GPT2 model arithmetic flows mainly through late value-cache entries rather than hidden states, while larger competent models route it through prompt-prefix or full-cache keys and values.
 
+- **Are Latent Reasoning Models Easily Interpretable?**  
+  [![arXiv](https://img.shields.io/badge/arXiv-2604.04902-b31b1b.svg)](https://arxiv.org/abs/2604.04902) [![alphaXiv](https://img.shields.io/badge/alphaXiv-overview-4b5563.svg)](https://www.alphaxiv.org/overview/2604.04902) ![type](https://img.shields.io/badge/type-paper-2563eb.svg)  
+  Connor Dilgren, Sarah Wiegreffe · 2026-04-06 · `dilgren2026latent`  
+  Studies two latent reasoning models and finds that on logical reasoning datasets they can almost always give the same answer without their latent tokens. When the tokens are needed, natural-language reasoning traces can often be decoded from them, mostly for correct predictions.
+
+- **Can we interpret latent reasoning using current mechanistic interpretability tools?**  
+  [![link](https://img.shields.io/badge/link-LessWrong-0f766e.svg)](https://www.lesswrong.com/posts/YGAimivLxycZcqRFR) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![venue](https://img.shields.io/badge/venue-LessWrong-334155.svg)  
+  Bartosz Cywiński et al. · 2025-12-22 · `cywinski2025interpret`  
+  Applies the logit lens, activation patching and probing to a small latent reasoning model trained on math. The model stores the two intermediate values of three-step problems in specific latent vectors, which these tools can locate, though the authors expect this to get harder with more capable models.
+
 - **Unsupervised Decoding of Encoded Reasoning Using Language Model Interpretability**  
   [![arXiv](https://img.shields.io/badge/arXiv-2512.01222-b31b1b.svg)](https://arxiv.org/abs/2512.01222) [![alphaXiv](https://img.shields.io/badge/alphaXiv-overview-4b5563.svg)](https://www.alphaxiv.org/overview/2512.01222) ![type](https://img.shields.io/badge/type-paper-2563eb.svg)  
   Ching Fang, Samuel Marks · 2025-12-01 · `fang2025decoding`  
   Fine-tunes a reasoning model to think in ROT-13 and shows that logit lens on its activations translates the encoded reasoning, best in intermediate-to-late layers. Logit lens plus automated paraphrasing reconstructs much of the full reasoning without supervision.
 
+- **Latent Chain-of-Thought? Decoding the Depth-Recurrent Transformer**  
+  [![arXiv](https://img.shields.io/badge/arXiv-2507.02199-b31b1b.svg)](https://arxiv.org/abs/2507.02199) [![alphaXiv](https://img.shields.io/badge/alphaXiv-overview-4b5563.svg)](https://www.alphaxiv.org/overview/2507.02199) ![type](https://img.shields.io/badge/type-paper-2563eb.svg)  
+  Wenquan Lu et al. · 2025-07-02 · `lu2025latent`  
+  Probes the depth-recurrent model Huginn-3.5B on arithmetic for signs of a latent chain of thought. Finds limited evidence of one, with results that depend heavily on the layer and decoding method, and only small gains from more recurrence compared with writing steps out.
 
+
+- ↗ **Working around monitors with CoT control** · main entry in [Evaluation and monitoring awareness](monitoring-awareness.md#awareness-of-cot-monitoring)
+- ↗ **The Monitorability Crisis** · main entry in [Outlook and policy](outlook-and-policy.md#positions-and-research-agendas)
+- ↗ **Reasoning under a cover text: the "last-loop" memory of a looped transformer can make its chain of thought silent about its computation** · main entry in [Reasoning outside the CoT](reasoning-outside-cot.md#latent-reasoning-architectures)
 - ↗ **Active concealment of information** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
 - ↗ **Tracking Representations in LLM Reasoning Traces for Iterated Games** · main entry in [Causal dependence](causal-dependence.md#when-the-answer-is-settled)
 - ↗ **Interpreting Model Reasoning through Behavioral Counterfactuals** · main entry in [Factor disclosure](factor-disclosure.md#checking-the-cot-against-internal-evidence)
 - ↗ **Does Latent Chain-of-Thought Actually Reason? A Single, Unifying Taxonomy for Latent Reasoning** · main entry in [Reasoning outside the CoT](reasoning-outside-cot.md#latent-reasoning-architectures)
 - ↗ **When Steering Fails in Latent Reasoning: A Latent-to-Language Transition Gap** · main entry in [Reasoning outside the CoT](reasoning-outside-cot.md#latent-reasoning-architectures)
 - ↗ **Detecting Hidden Chain-of-Thought in Large Language Models with Linguistic, Behavioral, and Mechanistic Indicators** · main entry in [Reasoning outside the CoT](reasoning-outside-cot.md#capability-without-cot)
+- ↗ **Does DiffusionGemma do latent reasoning?** · main entry in [Reasoning outside the CoT](reasoning-outside-cot.md#latent-reasoning-architectures)
 - ↗ **Does Out-of-Sight Equal Out-of-Mind in CoT Monitorability?** · main entry in [Reasoning outside the CoT](reasoning-outside-cot.md#latent-reasoning-architectures)
 - ↗ **Evading Chain-of-Thought Monitoring Through Model Poisoning** · main entry in [Evading CoT monitors](evasion.md#backdoors-and-poisoning)
 - ↗ **Reading Between the Dots: Decoding Hidden Computation across Filler Tokens** · main entry in [Reasoning outside the CoT](reasoning-outside-cot.md#filler-tokens-and-uninformative-intermediate-tokens)
 - ↗ **Think in Latent, Explain in Language: Self-Explainable Latent Reasoning** · main entry in [Reasoning outside the CoT](reasoning-outside-cot.md#latent-reasoning-architectures)
+- ↗ **How Transparent is DiffusionGemma?** · main entry in [Reasoning outside the CoT](reasoning-outside-cot.md#latent-reasoning-architectures)
+- ↗ **The Illusion of Superposition? A Principled Analysis of Latent Thinking in Language Models** · main entry in [Reasoning outside the CoT](reasoning-outside-cot.md#latent-reasoning-architectures)
 - ↗ **Training Language Models to Explain Their Own Computations** · main entry in [Self-reports and self-explanations](self-reports.md#introspection-and-elicited-reports)

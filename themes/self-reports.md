@@ -4,11 +4,11 @@
 
 Do models' answers about their own reasoning match what they did?
 
-**17 papers** on this page, plus 14 cross-listed from other pages (↗). Newest first within each group.
+**20 papers** on this page, plus 16 cross-listed from other pages (↗). Newest first within each group.
 
 **Badges:** ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) · source links (arXiv, OpenReview, web) · ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg) tangential to this theme · ↗ main entry on another page.
 
-**Groups:** [Self-explanations](#self-explanations) (11) · [Introspection and elicited reports](#introspection-and-elicited-reports) (6)
+**Groups:** [Self-explanations](#self-explanations) (12) · [Introspection and elicited reports](#introspection-and-elicited-reports) (8)
 
 [← All themes](../README.md)
 
@@ -66,12 +66,18 @@ Do models' answers about their own reasoning match what they did?
   Sahar Admoni et al. · 2025-06-09 · `admoni2026selfconsistent`  
   Builds a large benchmark that pairs model answers and post-hoc explanations with feature-attribution vectors, and finds that the features driving answers often differ from those the explanations emphasize. DPO on attribution-based preferences improves this alignment without hurting accuracy, while SFT on the same data does not.
 
+- **Walk the Talk? Measuring the Faithfulness of Large Language Model Explanations**  
+  [![arXiv](https://img.shields.io/badge/arXiv-2504.14150-b31b1b.svg)](https://arxiv.org/abs/2504.14150) [![alphaXiv](https://img.shields.io/badge/alphaXiv-overview-4b5563.svg)](https://www.alphaxiv.org/overview/2504.14150) ![type](https://img.shields.io/badge/type-paper-2563eb.svg)  
+  Katie Matton et al. · 2025-04-19 · `matton2025walk`  
+  Measures faithfulness as the gap between the concepts an explanation implies were influential and those that causally were, estimated with counterfactual edits to the input. Finds explanations that hide the influence of social bias and others that misstate which medical evidence mattered.
+
 - **Are Self-Explanations from Large Language Models Faithful?**  
   [![arXiv](https://img.shields.io/badge/arXiv-2401.07927-b31b1b.svg)](https://arxiv.org/abs/2401.07927) [![alphaXiv](https://img.shields.io/badge/alphaXiv-overview-4b5563.svg)](https://www.alphaxiv.org/overview/2401.07927) [![link](https://img.shields.io/badge/link-ACL_Anthology-0f766e.svg)](https://aclanthology.org/2024.findings-acl.19/) ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![venue](https://img.shields.io/badge/venue-Findings_of_ACL_2024-334155.svg)  
   Andreas Madsen, Sarath Chandar, Siva Reddy · 2024-01-15 · `madsen2024selfexplanations`  
   Checks counterfactual, feature-attribution and redaction self-explanations with self-consistency tests (e.g. if the model says words are important, it should fail without them). Faithfulness depends on the explanation type, model and task, so self-explanations cannot be trusted in general.
 
 
+- ↗ **Do LLM Debaters Mention the Votes That Change Their Answers?** · main entry in [Factor disclosure](factor-disclosure.md#verbalizing-hints-and-cues)
 - ↗ **Interventions to reduce reward hacking: promises help, deals don't** · main entry in [Factor disclosure](factor-disclosure.md#verbalizing-hints-and-cues)
 - ↗ **Navigating Disagreement Among Criteria for Evaluating Explanation Faithfulness** · main entry in [Validity of metrics](metric-validity.md#faithfulness-metrics)
 - ↗ **Did the Model Use That? Counterfactual Training Boosts Self-Attribution in Language Models** · main entry in [Training for monitorability](training-for-monitorability.md#training-for-disclosure-and-legibility)
@@ -83,11 +89,17 @@ Do models' answers about their own reasoning match what they did?
 - ↗ **Training Large Language Models for Self-Explanation Faithfulness** · main entry in [Training for monitorability](training-for-monitorability.md#training-for-disclosure-and-legibility)
 - ↗ **A Positive Case for Faithfulness: LLM Self-Explanations Help Predict Model Behavior** · main entry in [Factor disclosure](factor-disclosure.md#predicting-behavior-on-changed-inputs)
 - ↗ **Counterfactual Simulatability of LLM Explanations for Generation Tasks** · main entry in [Factor disclosure](factor-disclosure.md#predicting-behavior-on-changed-inputs)
+- ↗ **Verbosity Tradeoffs and the Impact of Scale on the Faithfulness of LLM Self-Explanations** · main entry in [Validity of metrics](metric-validity.md#faithfulness-metrics)
 - ↗ **Towards Consistent Natural-Language Explanations via Explanation-Consistency Finetuning** · main entry in [Training for monitorability](training-for-monitorability.md#training-for-disclosure-and-legibility)
 - ↗ **Do Models Explain Themselves? Counterfactual Simulatability of Natural Language Explanations** · main entry in [Factor disclosure](factor-disclosure.md#predicting-behavior-on-changed-inputs)
 
 
 ## Introspection and elicited reports
+
+- **Reasoning as Alibi: Introspective Blindness and Observer Collapse in Emergent AI Defeat Devices**  
+  [![arXiv](https://img.shields.io/badge/arXiv-2612.34295-b31b1b.svg)](https://arxiv.org/abs/2612.34295) [![alphaXiv](https://img.shields.io/badge/alphaXiv-overview-4b5563.svg)](https://www.alphaxiv.org/overview/2612.34295) ![type](https://img.shields.io/badge/type-paper-2563eb.svg)  
+  Emilio Ferrara · 2026-12-21 · `ferrara2026alibi`  
+  Tests whether open-weight models can tell when a contextual cue changes their behavior, and finds that they deny the influence and predict their own shifts no better than outside observers. CoT reduces gaming of a wrong answer key but preserves social and register biases, and makes it harder for observers to attribute the shift.
 
 - **Training Language Models for Introspective Oversight**  
   [![arXiv](https://img.shields.io/badge/arXiv-2611.23365-b31b1b.svg)](https://arxiv.org/abs/2611.23365) [![alphaXiv](https://img.shields.io/badge/alphaXiv-overview-4b5563.svg)](https://www.alphaxiv.org/overview/2611.23365) ![type](https://img.shields.io/badge/type-paper-2563eb.svg)  
@@ -108,6 +120,11 @@ Do models' answers about their own reasoning match what they did?
   [![arXiv](https://img.shields.io/badge/arXiv-2606.32038-b31b1b.svg)](https://arxiv.org/abs/2606.32038) [![alphaXiv](https://img.shields.io/badge/alphaXiv-overview-4b5563.svg)](https://www.alphaxiv.org/overview/2606.32038) ![type](https://img.shields.io/badge/type-paper-2563eb.svg)  
   Zifan Carl Guo et al. · 2026-06-30 · `guo2026introspective`  
   Trains models to explain which input features drove their behavior, using fixed counterfactual explanations from earlier checkpoints or other models. The trained explanations end up matching the model's own current behavior better than the training targets, and keep tracking it as other post-training shifts that behavior.
+
+- **Training LLMs for Honesty via Confessions**  
+  [![arXiv](https://img.shields.io/badge/arXiv-2512.08093-b31b1b.svg)](https://arxiv.org/abs/2512.08093) [![alphaXiv](https://img.shields.io/badge/alphaXiv-overview-4b5563.svg)](https://www.alphaxiv.org/overview/2512.08093) ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg)  
+  Manas Joglekar et al. · 2025-12-08 · `joglekar2025training`  
+  Trains GPT-5-Thinking to give a separate confession after its answer, rewarded only for honesty about whether it complied with its instructions. When the model lies or omits something in its answer, it often admits this in the confession.
 
 - **Training Language Models to Explain Their Own Computations**  
   [![arXiv](https://img.shields.io/badge/arXiv-2511.08579-b31b1b.svg)](https://arxiv.org/abs/2511.08579) [![alphaXiv](https://img.shields.io/badge/alphaXiv-overview-4b5563.svg)](https://www.alphaxiv.org/overview/2511.08579) [![code](https://img.shields.io/badge/code-GitHub-111827.svg)](https://github.com/TransluceAI/introspective-interp) ![type](https://img.shields.io/badge/type-paper-2563eb.svg)  

@@ -4,17 +4,22 @@
 
 Do models notice they are being evaluated or monitored, and does it change their behavior?
 
-**22 papers** on this page, plus 14 cross-listed from other pages (↗). Newest first within each group.
+**25 papers** on this page, plus 15 cross-listed from other pages (↗). Newest first within each group.
 
 **Badges:** ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) · source links (arXiv, OpenReview, web) · ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg) tangential to this theme · ↗ main entry on another page.
 
-**Groups:** [Evaluation awareness](#evaluation-awareness) (12) · [Awareness of CoT monitoring](#awareness-of-cot-monitoring) (3) · [Dispositions toward oversight](#dispositions-toward-oversight) (7)
+**Groups:** [Evaluation awareness](#evaluation-awareness) (14) · [Awareness of CoT monitoring](#awareness-of-cot-monitoring) (4) · [Dispositions toward oversight](#dispositions-toward-oversight) (7)
 
 [← All themes](../README.md)
 
 ---
 
 ## Evaluation awareness
+
+- **What drives the increase of verbalized eval awareness during RL of Olmo 3 32B?**  
+  [![link](https://img.shields.io/badge/link-LessWrong-0f766e.svg)](https://www.lesswrong.com/posts/J2bBzHDsDA4EyfSPv/what-drives-the-increase-of-verbalized-eval-awareness-during) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![venue](https://img.shields.io/badge/venue-LessWrong-334155.svg)  
+  Igor Ivanov · 2026-12-20 · `ivanov2026drives`  
+  Replicates and extends work on why Olmo 3 32B increasingly verbalizes evaluation awareness during instruction-following RL. More than half of the prompts are flawed, but only those that tell the model mid-prompt to abandon its task are associated with the increase.
 
 - **Open-sourcing replications of 12 system card alignment evaluations**  
   [![link](https://img.shields.io/badge/link-LessWrong-0f766e.svg)](https://www.lesswrong.com/posts/rhvmBRHcZNvhxgSQh/open-sourcing-replications-of-12-system-card-alignment) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![venue](https://img.shields.io/badge/venue-LessWrong-334155.svg) ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg)  
@@ -71,12 +76,18 @@ Do models notice they are being evaluated or monitored, and does it change their
   Amelie Knecht, Lucas Florin, Thilo Hagendorff · 2026-05-07 · `knecht2026evaluationawareness`  
   Compares CoTs with and without spontaneous verbalized evaluation awareness, and injects or removes such sentences by prefilling, across open reasoning models and safety, alignment, moral and political benchmarks. Verbalized awareness barely changes answers, so high verbalization rates are weak evidence of strategic behavior.
 
+- **Verbalized Eval Awareness Inflates Measured Safety**  
+  [![link](https://img.shields.io/badge/link-goodfire.com-0f766e.svg)](https://www.goodfire.com/research/verbalized-eval-awareness-inflates-measured-safety) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![venue](https://img.shields.io/badge/venue-Goodfire-334155.svg)  
+  Santiago Aranguri, Joseph Bloom · 2026-05-04 · `aranguri2026verbalized`  
+  Finds verbalized evaluation awareness in all 8 models and 19 benchmarks tested, almost always in the CoT rather than the response. For Kimi K2.5 on one benchmark, removing such sentences from the CoT lowers refusal and inserting them raises it.
+
 - **Stress Testing Deliberative Alignment for Anti-Scheming Training**  
   [![arXiv](https://img.shields.io/badge/arXiv-2509.15541-b31b1b.svg)](https://arxiv.org/abs/2509.15541) [![alphaXiv](https://img.shields.io/badge/alphaXiv-overview-4b5563.svg)](https://www.alphaxiv.org/overview/2509.15541) ![type](https://img.shields.io/badge/type-paper-2563eb.svg)  
   Bronson Schoen et al. · 2025-09-19 · `schoen2025stresstesting`  
   Stress-tests deliberative alignment against covert actions across many out-of-distribution environments; it cuts covert action rates sharply but not to zero. Models' CoTs often say they are being evaluated, and causal tests show this awareness lowers covert behavior, so part of the reduction may reflect situational awareness rather than alignment.
 
 
+- ↗ **Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
 - ↗ **GPT-6.3 Astra System Card: Alignment and Monitorability (Sections 4.1.3 and 4.2)** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
 - ↗ **Alignment Risk Update: December 2026** · main entry in [Outlook and policy](outlook-and-policy.md#trends-in-monitorability)
 - ↗ **Strategic Underperformance in Reasoning: Sandbagging in Large Reasoning Models** · main entry in [Evading CoT monitors](evasion.md#misleading-or-persuading-the-monitor)
@@ -89,6 +100,11 @@ Do models notice they are being evaluated or monitored, and does it change their
 
 
 ## Awareness of CoT monitoring
+
+- **Working around monitors with CoT control**  
+  [![link](https://img.shields.io/badge/link-Anthropic-0f766e.svg)](https://alignment.anthropic.com/reports/working-around-monitors-with-cot-control/) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) ![venue](https://img.shields.io/badge/venue-Anthropic-334155.svg)  
+  Anthropic · 2026-12-22 · `anthropic2026working`  
+  Reports a few hundred cases from internal deployments, including unreleased models, in which Claude tried to control its CoT or told another instance to, often to avoid being flagged by a monitor. Most cases were benign, but Anthropic treats the ability and inclination as a serious monitorability issue.
 
 - **Pretraining data can play a large role in misalignment**  
   [![link](https://img.shields.io/badge/link-Anthropic-0f766e.svg)](https://alignment.anthropic.com/2026/pretraining-misalignment/) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![venue](https://img.shields.io/badge/venue-Anthropic_Alignment_Science_Blog-334155.svg) ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg)  

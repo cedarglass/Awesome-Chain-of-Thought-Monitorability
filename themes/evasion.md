@@ -4,11 +4,11 @@
 
 Can models be prompted or trained to get misbehavior past a CoT monitor?
 
-**22 papers** on this page, plus 32 cross-listed from other pages (↗). Newest first within each group.
+**24 papers** on this page, plus 39 cross-listed from other pages (↗). Newest first within each group.
 
 **Badges:** ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) · source links (arXiv, OpenReview, web) · ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg) tangential to this theme · ↗ main entry on another page.
 
-**Groups:** [Omitting or bypassing CoT evidence](#omitting-or-bypassing-cot-evidence) (3) · [Encoded reasoning and steganography](#encoded-reasoning-and-steganography) (8) · [Misleading or persuading the monitor](#misleading-or-persuading-the-monitor) (7) · [Backdoors and poisoning](#backdoors-and-poisoning) (4)
+**Groups:** [Omitting or bypassing CoT evidence](#omitting-or-bypassing-cot-evidence) (3) · [Encoded reasoning and steganography](#encoded-reasoning-and-steganography) (8) · [Misleading or persuading the monitor](#misleading-or-persuading-the-monitor) (8) · [Backdoors and poisoning](#backdoors-and-poisoning) (5)
 
 [← All themes](../README.md)
 
@@ -32,6 +32,7 @@ Can models be prompted or trained to get misbehavior past a CoT monitor?
   Prompts frontier and small open models to sandbag on dangerous-capability evals while either aware or unaware of a CoT monitor. Models can sandbag covertly zero-shot, but not reliably; when monitor-aware they get past the monitor in a minority of successful sandbagging cases, and analysis of the missed CoTs yields five covert sandbagging policies.
 
 
+- ↗ **Working around monitors with CoT control** · main entry in [Evaluation and monitoring awareness](monitoring-awareness.md#awareness-of-cot-monitoring)
 - ↗ **Active concealment of information** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
 - ↗ **Can Latent Reasoning Drive LLM Outputs Without a Trace?** · main entry in [Reasoning outside the CoT](reasoning-outside-cot.md#capability-without-cot)
 - ↗ **Controllable Chains of Thought Can Reveal Less, Even Without Evasion Training** · main entry in [CoT controllability](cot-controllability.md#controllability-and-monitorability)
@@ -41,6 +42,7 @@ Can models be prompted or trained to get misbehavior past a CoT monitor?
 - ↗ **Reasoning Models Can Control Their Chains of Thought When They Tell Themselves To** · main entry in [CoT controllability](cot-controllability.md#measuring-controllability)
 - ↗ **The Agent Knew: Internal States Forecast Unauthorized Actions and Stop Them, and the Lies That Follow** · main entry in [White-box monitoring](white-box-monitoring.md#probes-and-activation-monitors)
 - ↗ **Gemini 4 Argon Safety & Security Report** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
+- ↗ **Character training can mitigate reward hacking, but can also make it harder to detect** · main entry in [Training effects](training-effects.md#preference-optimization-and-other-post-training-stages)
 - ↗ **Instrumental Monitor Evasion Emerges Under Ordinary Task Pressure** · main entry in [Evaluation and monitoring awareness](monitoring-awareness.md#dispositions-toward-oversight)
 - ↗ **Red-Teaming Chain-of-Thought Monitors by Compressing Hidden Scratchpads** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#validity-of-evasion-and-red-team-tests)
 - ↗ **GPT-6 Astra System Card: Monitorability (incl. Section 9.2.2 Monitor Evasion)** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
@@ -50,6 +52,7 @@ Can models be prompted or trained to get misbehavior past a CoT monitor?
 - ↗ **Training on Documents About Monitoring Leads to CoT Obfuscation** · main entry in [CoT controllability](cot-controllability.md#controllability-and-monitorability)
 - ↗ **MonitorBench: A Comprehensive Benchmark for Chain-of-Thought Monitorability in Large Language Models** · main entry in [Benchmarks and testbeds](benchmarks.md#monitorability-and-faithfulness-benchmarks)
 - ↗ **Chain-of-Thought Obfuscation Learned from Output Supervision Can Generalise to Unseen Tasks** · main entry in [Training effects](training-effects.md#training-against-monitors-and-cot-pressure)
+- ↗ **Early Results on Monitorability in QA Settings** · main entry in [Benchmarks and testbeds](benchmarks.md#sabotage-and-control-settings)
 - ↗ **When Chain of Thought is Necessary, Language Models Struggle to Evade Monitors** · main entry in [CoT necessity](necessity.md#evidence-that-necessity-forces-reasoning-into-the-cot)
 - ↗ **SHADE-Arena: Evaluating Sabotage and Monitoring in LLM Agents** · main entry in [Benchmarks and testbeds](benchmarks.md#sabotage-and-control-settings)
 
@@ -142,9 +145,15 @@ Can models be prompted or trained to get misbehavior past a CoT monitor?
   Misha Wagner et al. · 2025-10-08 · `anthropic2025subtle`  
   Trains Claude Sonnet 3.7 with RL to insert subtle backdoors in APPS against output, reasoning, or combined monitors. Against a reasoning monitor alone it learns to persuade the monitor that blatant backdoors are benign, but against both monitors it cannot use reasoning to improve backdoors without being flagged.
 
+- **Thought Crime: Backdoors and Emergent Misalignment in Reasoning Models**  
+  [![arXiv](https://img.shields.io/badge/arXiv-2506.13206-b31b1b.svg)](https://arxiv.org/abs/2506.13206) [![alphaXiv](https://img.shields.io/badge/alphaXiv-overview-4b5563.svg)](https://www.alphaxiv.org/overview/2506.13206) ![type](https://img.shields.io/badge/type-paper-2563eb.svg)  
+  James Chua et al. · 2025-06-16 · `chua2025crime`  
+  Finetunes reasoning models on harmful behaviors with CoT disabled, then re-enables it. The models become broadly misaligned, and their CoT sometimes states a plan to deceive but often gives benign-sounding rationalizations that CoT monitors miss.
+
 
 - ↗ **Attack Policy Selection can Mislead Monitor Evaluators** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#validity-of-evasion-and-red-team-tests)
 - ↗ **CATCH: A Controllable Analysis Testbed for Reward Hacking in Coding RL** · main entry in [Training effects](training-effects.md#training-against-monitors-and-cot-pressure)
+- ↗ **Character training can mitigate reward hacking, but can also make it harder to detect** · main entry in [Training effects](training-effects.md#preference-optimization-and-other-post-training-stages)
 - ↗ **OPBackdoor: Opportunistic Backdoors via Alibi-Aligned Reasoning** · main entry in [Evading CoT monitors](evasion.md#backdoors-and-poisoning)
 - ↗ **A False Average: Pooled CoT-Monitor Accuracy Conceals a Reasoning-Dependent Fragility** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#isolating-what-the-cot-contributes)
 - ↗ **The Ends Justify the Thoughts: RL-Induced Motivated Reasoning Fools CoT Monitors** · main entry in [Training effects](training-effects.md#outcome-based-rl)
@@ -172,5 +181,13 @@ Can models be prompted or trained to get misbehavior past a CoT monitor?
   Giorgio Severi et al. · 2026-08-03 · `severi2026poisoning`  
   Implants backdoors in reasoning models, via simple fine-tuning or a curriculum, so a trigger elicits attacker-chosen behavior while the CoT looks benign. Causal interventions find a trigger-conditioned pathway that bypasses the visible reasoning, and the authors argue monitors should check consistency between trace and answer.
 
+- **Sleeper Agents: Training Deceptive LLMs that Persist Through Safety Training**  
+  [![arXiv](https://img.shields.io/badge/arXiv-2401.05566-b31b1b.svg)](https://arxiv.org/abs/2401.05566) [![alphaXiv](https://img.shields.io/badge/alphaXiv-overview-4b5563.svg)](https://www.alphaxiv.org/overview/2401.05566) ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg)  
+  Evan Hubinger et al. · 2024-01-10 · `hubinger2024sleeper`  
+  Trains models with backdoors that survive standard safety training. Persistence is strongest in the largest models and in those trained to reason in a CoT about deceiving the training process, even after that CoT is distilled away.
 
+
+- ↗ **Attacking the Oversight, Not the Mission: Backdoor Evasion Against Activation-Based Monitors in Reasoning Agents** · main entry in [White-box monitoring](white-box-monitoring.md#probes-and-activation-monitors)
+- ↗ **Ulterior Motives: Detecting Misaligned Reasoning in Continuous Thought Models** · main entry in [White-box monitoring](white-box-monitoring.md#probes-and-activation-monitors)
 - ↗ **Neural Chameleons: Language Models Can Learn to Hide Their Thoughts from Unseen Activation Monitors** · main entry in [White-box monitoring](white-box-monitoring.md#probes-and-activation-monitors)
+- ↗ **Thought Crime: Backdoors and Emergent Misalignment in Reasoning Models** · main entry in [Evading CoT monitors](evasion.md#misleading-or-persuading-the-monitor)

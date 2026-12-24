@@ -4,7 +4,7 @@
 
 Why do monitors miss misbehavior that the CoT contains?
 
-**7 papers** on this page, plus 19 cross-listed from other pages (↗). Newest first within each group.
+**7 papers** on this page, plus 21 cross-listed from other pages (↗). Newest first within each group.
 
 **Badges:** ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) · source links (arXiv, OpenReview, web) · ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg) tangential to this theme · ↗ main entry on another page.
 
@@ -39,6 +39,7 @@ Why do monitors miss misbehavior that the CoT contains?
 
 - ↗ **On Language Drift during RLVR Post-Training** · main entry in [Training effects](training-effects.md#outcome-based-rl)
 - ↗ **The Implications of Linguistic Illegibility for LLM Security** · main entry in [Outlook and policy](outlook-and-policy.md#positions-and-research-agendas)
+- ↗ **System Card: Claude Fable 5 & Claude Mythos 5** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
 - ↗ **A Pragmatic Way to Measure Chain-of-Thought Monitorability** · main entry in [Validity of metrics](metric-validity.md#monitorability-metrics)
 
 
@@ -60,6 +61,7 @@ Why do monitors miss misbehavior that the CoT contains?
   Measures structural and intent faithfulness of LLM pricing agents in simulated duopoly and triopoly markets. Collusion and CoT faithfulness come apart: the most collusive model reports its cooperative intent accurately, and the most structurally faithful model still keeps prices above competitive levels.
 
 
+- ↗ **Motivated Chain-of-Thought and Reduced Scrutiny in LLM Judges** · main entry in [Validity of metrics](metric-validity.md#llm-judges-and-proxies)
 - ↗ **Reasoning About the Wrong Request: Chain-of-Thought and Harm Recognition in Low-Resource African Languages** · main entry in [Prompt and input framing](prompt-framing.md#languages-and-modalities)
 - ↗ **RLVR Makes Agents Win More, but Not Necessarily Reason More Reliably** · main entry in [Training effects](training-effects.md#outcome-based-rl)
 - ↗ **Back to Basics: Formal Analysis Hints Improve Weak-to-Strong Monitoring** · main entry in [Improving monitors](monitor-methods.md#inference-procedures-context-rewriting-compute-querying)

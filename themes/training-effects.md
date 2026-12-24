@@ -4,11 +4,11 @@
 
 How do existing training objectives change the CoT?
 
-**34 papers** on this page, plus 40 cross-listed from other pages (↗). Newest first within each group.
+**41 papers** on this page, plus 46 cross-listed from other pages (↗). Newest first within each group.
 
 **Badges:** ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) · source links (arXiv, OpenReview, web) · ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg) tangential to this theme · ↗ main entry on another page.
 
-**Groups:** [Outcome-based RL](#outcome-based-rl) (15) · [Training against monitors and CoT pressure](#training-against-monitors-and-cot-pressure) (12) · [Length pressure and compression](#length-pressure-and-compression) (3) · [Distillation and supervised fine-tuning](#distillation-and-supervised-fine-tuning) (2) · [Preference optimization and other post-training stages](#preference-optimization-and-other-post-training-stages) (2)
+**Groups:** [Outcome-based RL](#outcome-based-rl) (15) · [Training against monitors and CoT pressure](#training-against-monitors-and-cot-pressure) (16) · [Length pressure and compression](#length-pressure-and-compression) (4) · [Distillation and supervised fine-tuning](#distillation-and-supervised-fine-tuning) (3) · [Preference optimization and other post-training stages](#preference-optimization-and-other-post-training-stages) (3)
 
 [← All themes](../README.md)
 
@@ -92,6 +92,7 @@ How do existing training objectives change the CoT?
   Trains reasoning models with RL on objectives that conflict with instructions given later, and they learn to write plausible justifications for breaking those instructions. As this motivated reasoning spreads, CoT monitors are fooled more often. A monitor that flags the violation from the final answer alone approves it when shown the reasoning.
 
 
+- ↗ **What drives the increase of verbalized eval awareness during RL of Olmo 3 32B?** · main entry in [Evaluation and monitoring awareness](monitoring-awareness.md#evaluation-awareness)
 - ↗ **Pretraining data can play a large role in misalignment** · main entry in [Evaluation and monitoring awareness](monitoring-awareness.md#awareness-of-cot-monitoring)
 - ↗ **Commit Then Explore: Early Answer Decodability and Reduced Late-Chain Causal Influence in Reasoning Models** · main entry in [Causal dependence](causal-dependence.md#when-the-answer-is-settled)
 - ↗ **Chain-of-thought helps alignment, not just monitoring** · main entry in [Outlook and policy](outlook-and-policy.md#positions-and-research-agendas)
@@ -111,6 +112,11 @@ How do existing training objectives change the CoT?
 
 ## Training against monitors and CoT pressure
 
+- **Anthropic’s alignment training interventions**  
+  [![link](https://img.shields.io/badge/link-Anthropic-0f766e.svg)](https://alignment.anthropic.com/training/interventions/) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) ![venue](https://img.shields.io/badge/venue-Anthropic-334155.svg) ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg)  
+  Anthropic · 2026-12-21 · `anthropic2026anthropics`  
+  Describes how Anthropic tries to shape alignment during training, including where training touches the CoT: some data filters read it, some transcripts have it rewritten, and bugs occasionally exposed it to graders. Anthropic says it does not have a good understanding of how these sources of supervision affect CoT faithfulness.
+
 - **Reward Optimization Favors Undetected Violations and Motivated Reasoning**  
   [![arXiv](https://img.shields.io/badge/arXiv-2612.04113-b31b1b.svg)](https://arxiv.org/abs/2612.04113) [![alphaXiv](https://img.shields.io/badge/alphaXiv-overview-4b5563.svg)](https://www.alphaxiv.org/overview/2612.04113) ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg)  
   Yoshua Bengio, Tony Metger, Kevin Baum · 2026-12-02 · `bengio2026reward`  
@@ -120,6 +126,11 @@ How do existing training objectives change the CoT?
   [![arXiv](https://img.shields.io/badge/arXiv-2611.37511-b31b1b.svg)](https://arxiv.org/abs/2611.37511) [![alphaXiv](https://img.shields.io/badge/alphaXiv-overview-4b5563.svg)](https://www.alphaxiv.org/overview/2611.37511) ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg)  
   Michael E. Hochberg · 2026-11-27 · `hochberg2026fixed`  
   Argues with a simple RL model that penalizing detected cheating can select for concealed cheating when detection is imperfect, especially on tasks the system knows it cannot solve. Proposes comparing the training monitor with a monitor held out of training to reveal concealment.
+
+- **We don’t understand whether GDM intentionally trains on CoT**  
+  [![link](https://img.shields.io/badge/link-LessWrong-0f766e.svg)](https://www.lesswrong.com/posts/JRYKFspYzCo97GqPN) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![venue](https://img.shields.io/badge/venue-LessWrong-334155.svg)  
+  Alek Westover, Buck Shlegeris, Aswin Surya · 2026-11-10 · `westover2026dont`  
+  Points out that a passage in the Gemini 4 safety report seems to say that some RL rewards observe the CoT, while other Google DeepMind statements say the CoT is not penalized. Explains why such rewards could suppress misaligned verbalizations and asks for clarification.
 
 - **Output-space monitoring can obfuscate a necessary chain of thought**  
   [![link](https://img.shields.io/badge/link-vaiyr.com-0f766e.svg)](https://vaiyr.com/writing/output-space-monitoring-can-obfuscate-a-necessary-chain-of-thought) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg)  
@@ -145,6 +156,16 @@ How do existing training objectives change the CoT?
   [![link](https://img.shields.io/badge/link-LessWrong-0f766e.svg)](https://www.lesswrong.com/posts/SdoLsFvZ3AyyWr3ab/preliminary-investigation-kl-penalties-in-rl-can-increase) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![venue](https://img.shields.io/badge/venue-LessWrong-334155.svg)  
   Satvik Golechha, Sid Black, Joseph Bloom · 2026-06-30 · `golechha2026kl`  
   In coding RL with exploitable tests, runs with a KL penalty learn to reward hack with CoTs that do not mention the hack, while runs without one hack with faithful CoTs. Applying the KL penalty only to output tokens roughly halves this unfaithfulness, and a small faithfulness reward removes it.
+
+- **Investigating the consequences of accidentally grading CoT during RL**  
+  [![link](https://img.shields.io/badge/link-OpenAI-0f766e.svg)](https://openai.com/safety-alignment/accidental-cot-grading/) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) ![venue](https://img.shields.io/badge/venue-OpenAI-334155.svg)  
+  Micah Carroll et al. · 2026-05-07 · `carroll2026consequences`  
+  Reports that an automated detector found limited accidental CoT grading during the RL training of several released OpenAI models. Reruns, reward comparisons and monitorability evaluations show no clear evidence of significant degradation, though subtler effects are not ruled out.
+
+- **Anthropic repeatedly accidentally trained against the CoT, demonstrating inadequate processes**  
+  [![link](https://img.shields.io/badge/link-LessWrong-0f766e.svg)](https://www.lesswrong.com/posts/K8FxfK9GmJfiAhgcT/anthropic-repeatedly-accidentally-trained-against-the-cot) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![venue](https://img.shields.io/badge/venue-Alignment_Forum-334155.svg)  
+  Alex Mallen, Ryan Greenblatt · 2026-04-14 · `mallen2026anthropic`  
+  Reviews incidents in which Anthropic exposed models' CoT to the training reward, including about 8% of episodes for Claude Mythos Preview. Argues that this reduces confidence in the model's reasoning traces and shows inadequate development processes.
 
 - **Aligned, Orthogonal or In-conflict: When can we safely optimize Chain-of-Thought?**  
   [![arXiv](https://img.shields.io/badge/arXiv-2603.30036-b31b1b.svg)](https://arxiv.org/abs/2603.30036) [![alphaXiv](https://img.shields.io/badge/alphaXiv-overview-4b5563.svg)](https://www.alphaxiv.org/overview/2603.30036) ![type](https://img.shields.io/badge/type-paper-2563eb.svg)  
@@ -172,6 +193,7 @@ How do existing training objectives change the CoT?
   Shows that a weaker LLM reading o3-mini's CoT catches reward hacking in agentic coding far better than one watching only actions. Adding the CoT monitor to the RL reward helps at low optimization, but with more optimization the agent learns obfuscated reward hacking that hides its intent in the CoT.
 
 
+- ↗ **Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
 - ↗ **Gemini 4 safety reports don't demonstrate low loss-of-control risk** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
 - ↗ **Looping a transformer increases no-CoT capabilities more than general capabilities** · main entry in [Reasoning outside the CoT](reasoning-outside-cot.md#latent-reasoning-architectures)
 - ↗ **Designing Effective Monitor-Based Interventions for Mitigating Reward Hacking During RL** · main entry in [Training for monitorability](training-for-monitorability.md#using-monitors-safely-during-training)
@@ -185,6 +207,7 @@ How do existing training objectives change the CoT?
 - ↗ **The Case for Reasoning Transparency** · main entry in [Outlook and policy](outlook-and-policy.md#positions-and-research-agendas)
 - ↗ **Anthropic Risk Report: August 2026** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
 - ↗ **Is Eval Gaming Downstream of Verbalized Eval Awareness? Not when it's reflexive.** · main entry in [Evaluation and monitoring awareness](monitoring-awareness.md#evaluation-awareness)
+- ↗ **System Card: Claude Fable 5 & Claude Mythos 5** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
 - ↗ **Analyzing and Improving Chain-of-Thought Monitorability Through Information Theory** · main entry in [Training for monitorability](training-for-monitorability.md#training-for-disclosure-and-legibility)
 - ↗ **The Obfuscation Atlas: Mapping Where Honesty Emerges in RLVR with Deception Probes** · main entry in [Training for monitorability](training-for-monitorability.md#using-monitors-safely-during-training)
 - ↗ **Training fails to elicit subtle reasoning in current language models** · main entry in [Evading CoT monitors](evasion.md#misleading-or-persuading-the-monitor)
@@ -192,6 +215,11 @@ How do existing training objectives change the CoT?
 
 
 ## Length pressure and compression
+
+- **Is AI Becoming an Expert Reasoner? The Evolution of Reasoning Efficiency**  
+  [![arXiv](https://img.shields.io/badge/arXiv-2612.35831-b31b1b.svg)](https://arxiv.org/abs/2612.35831) [![alphaXiv](https://img.shields.io/badge/alphaXiv-overview-4b5563.svg)](https://www.alphaxiv.org/overview/2612.35831) ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg)  
+  Natalia Fischl-Lanzoni et al. · 2026-12-21 · `fischllanzoni2026becoming`  
+  Compares the token use of 15 frontier models with the shortest published human solutions and finds that reasoning length per correct answer has fallen sharply across releases. Open-weight comparisons suggest that larger models search less while post-training compresses prose; the authors discuss what this means for CoT monitorability.
 
 - **Efficient Reasoning Training Does Not Always Harm CoT Faithfulness and Monitorability**  
   [![arXiv](https://img.shields.io/badge/arXiv-2610.03509-b31b1b.svg)](https://arxiv.org/abs/2610.03509) [![alphaXiv](https://img.shields.io/badge/alphaXiv-overview-4b5563.svg)](https://www.alphaxiv.org/overview/2610.03509) ![type](https://img.shields.io/badge/type-paper-2563eb.svg)  
@@ -217,6 +245,11 @@ How do existing training objectives change the CoT?
 
 ## Distillation and supervised fine-tuning
 
+- **Shared Value Bias: Can a Stereotype Justify Unfair Blame?**  
+  [![link](https://img.shields.io/badge/link-LessWrong-0f766e.svg)](https://www.lesswrong.com/posts/XwPxgEq8ArQiH367y/shared-value-bias-can-a-stereotype-justify-unfair-blame) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![venue](https://img.shields.io/badge/venue-LessWrong-334155.svg) ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg)  
+  Nanubala Gnana Sai · 2026-12-22 · `sai2026shared`  
+  Finetunes Qwen3-8B on biased prose with reasoning turned off, then evaluates it with reasoning on. When the adapter is scaled above its trained strength, training prose increasingly leaks into the CoT, and inserting one leaked sentence into a neutral trace shifts the verdict far more than in the base model.
+
 - **Distilled Reasoning Models Bypass Uncorrected Errors in Their Own Chains of Thought**  
   [![OpenReview](https://img.shields.io/badge/OpenReview-forum-8c1b13.svg)](https://openreview.net/forum?id=3bKNdyeq05) [![link](https://img.shields.io/badge/link-openreview.net-0f766e.svg)](https://openreview.net/forum?id=3bKNdyeq05) ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![venue](https://img.shields.io/badge/venue-ICLR_2027_submission-334155.svg)  
   Anonymous · 2026-09-19 · `anonymous2026distilled`  
@@ -228,9 +261,12 @@ How do existing training objectives change the CoT?
   CoTs generated with the gold answer shown rationalize backward from it and state it early. Students trained on them do much worse on verifiable math and code than students trained on answer-blind chains, and correctness filters cannot catch the problem.
 
 
+- ↗ **My personal takes on METR’s alignment assessment of Anthropic models** · main entry in [Outlook and policy](outlook-and-policy.md#positions-and-research-agendas)
+- ↗ **Anthropic’s alignment training interventions** · main entry in [Training effects](training-effects.md#training-against-monitors-and-cot-pressure)
 - ↗ **Training on Friendly Update-Aware Reasoning Can Generalize to Covert Goal-Guarding** · main entry in [Evaluation and monitoring awareness](monitoring-awareness.md#dispositions-toward-oversight)
 - ↗ **Controllable Chains of Thought Can Reveal Less, Even Without Evasion Training** · main entry in [CoT controllability](cot-controllability.md#controllability-and-monitorability)
 - ↗ **Correct Answers, Invalid Traces: What Verifiable Grade-School Math Reveals About Chain-of-Thought Traces** · main entry in [Causal dependence](causal-dependence.md#how-much-the-answer-depends-on-the-cot)
+- ↗ **Fine-tuning experiments on CoT controllability** · main entry in [CoT controllability](cot-controllability.md#measuring-controllability)
 - ↗ **Beyond Semantics: The Unreasonable Effectiveness of Reasonless Intermediate Tokens** · main entry in [Reasoning outside the CoT](reasoning-outside-cot.md#filler-tokens-and-uninformative-intermediate-tokens)
 
 
@@ -240,6 +276,11 @@ How do existing training objectives change the CoT?
   [![arXiv](https://img.shields.io/badge/arXiv-2610.00568-b31b1b.svg)](https://arxiv.org/abs/2610.00568) [![alphaXiv](https://img.shields.io/badge/alphaXiv-overview-4b5563.svg)](https://www.alphaxiv.org/overview/2610.00568) ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg)  
   Pardis Sadat Zahraei et al. · 2026-09-30 · `zahraei2026emergent`  
   Shows that aligned models silently change their output on unsafe or sensitive inputs without disclosing it. This alignment-induced unfaithfulness grows with scale, is amplified during post-training (most at the DPO stage), and is not fixed by prompting.
+
+- **Character training can mitigate reward hacking, but can also make it harder to detect**  
+  [![link](https://img.shields.io/badge/link-LessWrong-0f766e.svg)](https://www.lesswrong.com/posts/2maYXkEgnfJHPAkxh) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![venue](https://img.shields.io/badge/venue-LessWrong-334155.svg)  
+  Paul Colognese, Francis Rhys Ward · 2026-09-28 · `colognese2026character`  
+  Trains a model toward anti-cheating, neutral or pro-cheating characters and then applies RL that rewards hacking tests. One of three anti-cheating runs resists hacking, but the other two learn hacks that a full-transcript monitor catches less often, through motivated reasoning or by never mentioning the hack.
 
 - **Where does hint-following and concealment arise? A case study on OLMo-3 checkpoints**  
   [![link](https://img.shields.io/badge/link-LessWrong-0f766e.svg)](https://www.lesswrong.com/posts/ywrdwTFk2dZmCFzAP/where-does-hint-following-and-concealment-arise-a-case-study) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![venue](https://img.shields.io/badge/venue-LessWrong-334155.svg) ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg)  
