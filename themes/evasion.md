@@ -4,7 +4,7 @@
 
 Can models be prompted or trained to get misbehavior past a CoT monitor?
 
-**24 papers** on this page, plus 39 cross-listed from other pages (↗). Newest first within each group.
+**24 papers** on this page, plus 40 cross-listed from other pages (↗). Newest first within each group.
 
 **Badges:** ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) · source links (arXiv, OpenReview, web) · ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg) tangential to this theme · ↗ main entry on another page.
 
@@ -152,6 +152,7 @@ Can models be prompted or trained to get misbehavior past a CoT monitor?
 
 
 - ↗ **Attack Policy Selection can Mislead Monitor Evaluators** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#validity-of-evasion-and-red-team-tests)
+- ↗ **Review of the "Misalignment in high-stakes settings" section in Anthropic's Risk Report (August 2026)** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#validity-of-evasion-and-red-team-tests)
 - ↗ **CATCH: A Controllable Analysis Testbed for Reward Hacking in Coding RL** · main entry in [Training effects](training-effects.md#training-against-monitors-and-cot-pressure)
 - ↗ **Character training can mitigate reward hacking, but can also make it harder to detect** · main entry in [Training effects](training-effects.md#preference-optimization-and-other-post-training-stages)
 - ↗ **OPBackdoor: Opportunistic Backdoors via Alibi-Aligned Reasoning** · main entry in [Evading CoT monitors](evasion.md#backdoors-and-poisoning)

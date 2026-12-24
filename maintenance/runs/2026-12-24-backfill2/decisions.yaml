@@ -1,0 +1,45 @@
+# Backfill of three reports that predate the 2026-12-24 window (listed as gaps in maintenance/runs/2026-12-24/manual_sweep.md).
+- cand: new:gemini-4-hydrogen-safety-report
+  include: true
+  title: "Gemini 4 Hydrogen Safety & Security Report"
+  type: lab-report
+  venue: "Google DeepMind"
+  links: {url: "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_hydrogen_safety_report.pdf"}
+  authors: ["Google DeepMind"]
+  date: "2026-11-12"
+  home: {theme: monitoring-effectiveness, subtopic: deployment-evidence}
+  also:
+    - {theme: reasoning-outside-cot, subtopic: no-cot-capability}
+    - {theme: cot-controllability, subtopic: measuring-controllability}
+    - {theme: monitoring-awareness, subtopic: monitoring-awareness}
+  peripheral: false
+  tldr: "Refreshes the CoT transparency assessment for Gemini 4 Hydrogen and carries forward Argon's monitor-evasion and encoded-reasoning conclusions. An earlier Hydrogen checkpoint scores below Argon on no-CoT reasoning and CoT controllability, an audit finds no RL grader or monitor reading the CoT, and a review of flagged thoughts finds no CoT monitor evasion."
+- cand: new:gemini-4-neon-safety-report
+  include: true
+  title: "Gemini 4 Neon Safety & Security Report"
+  type: lab-report
+  venue: "Google DeepMind"
+  links: {url: "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_neon_safety_report.pdf"}
+  authors: ["Google DeepMind"]
+  date: "2026-11-24"
+  home: {theme: monitoring-effectiveness, subtopic: deployment-evidence}
+  also:
+    - {theme: reasoning-outside-cot, subtopic: no-cot-capability}
+    - {theme: cot-controllability, subtopic: measuring-controllability}
+    - {theme: monitoring-awareness, subtopic: monitoring-awareness}
+  peripheral: false
+  tldr: "Refreshes the CoT transparency assessment for Gemini 4 Neon and reports no degradation in monitorability, again carrying forward Argon's monitor-evasion and encoded-reasoning conclusions. Neon's no-CoT reasoning score is above Hydrogen's but below Carbon's and Argon's, its CoT controllability is close to Carbon's, and some RL stages now add content-blind KL regularization on reasoning tokens."
+- cand: new:metr-review-anthropic-risk-report-aug-2026
+  include: true
+  title: "Review of the \"Misalignment in high-stakes settings\" section in Anthropic's Risk Report (August 2026)"
+  type: lab-report
+  venue: "METR"
+  links: {url: "https://metr.org/blog/2026-10-20-misalignment-risk-report-august-2026-review/"}
+  authors: ["Nikola Jurkovic", "Tim Hua", "Beth Barnes"]
+  date: "2026-10-20"
+  home: {theme: monitoring-effectiveness, subtopic: evasion-test-validity}
+  also:
+    - {theme: evasion, subtopic: misleading-the-monitor}
+    - {theme: hybrid-monitoring, subtopic: general}
+  peripheral: false
+  tldr: "METR agrees that misalignment risk from the covered models is low, mainly because of limited capabilities, but argues that Anthropic's covert-capability evaluations are a poor proxy for evading its production monitors. The hidden-CoT SHADE-Arena variant cannot test whether reasoning that rationalizes an action fools a monitor that reads the CoT, which METR notes happened in a later Mythos 5 incident."

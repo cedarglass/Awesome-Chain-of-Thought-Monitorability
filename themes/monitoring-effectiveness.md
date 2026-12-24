@@ -4,11 +4,11 @@
 
 Does CoT monitoring actually catch misbehavior, and do the tests show it?
 
-**29 papers** on this page, plus 26 cross-listed from other pages (↗). Newest first within each group.
+**32 papers** on this page, plus 26 cross-listed from other pages (↗). Newest first within each group.
 
 **Badges:** ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) · source links (arXiv, OpenReview, web) · ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg) tangential to this theme · ↗ main entry on another page.
 
-**Groups:** [Isolating what the CoT contributes](#isolating-what-the-cot-contributes) (4) · [Validity of evasion and red-team tests](#validity-of-evasion-and-red-team-tests) (7) · [Generalization to new misbehavior](#generalization-to-new-misbehavior) (0) · [Evidence from frontier models and deployment](#evidence-from-frontier-models-and-deployment) (18)
+**Groups:** [Isolating what the CoT contributes](#isolating-what-the-cot-contributes) (4) · [Validity of evasion and red-team tests](#validity-of-evasion-and-red-team-tests) (8) · [Generalization to new misbehavior](#generalization-to-new-misbehavior) (0) · [Evidence from frontier models and deployment](#evidence-from-frontier-models-and-deployment) (20)
 
 [← All themes](../README.md)
 
@@ -62,6 +62,11 @@ Does CoT monitoring actually catch misbehavior, and do the tests show it?
   [![link](https://img.shields.io/badge/link-Google_DeepMind-0f766e.svg)](https://storage.googleapis.com/deepmind-media/gemini/gemini_4_carbon_safety_report.pdf) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) ![venue](https://img.shields.io/badge/venue-Google_DeepMind-334155.svg)  
   Google DeepMind · 2026-11 · `deepmind2026geminia`  
   Re-runs only default-behaviour CoT checks for Gemini 4 Carbon and carries forward Argon's prompted evasion, steganography and controllability results on the argument that capabilities did not materially change. Also discloses training components that apply content-dependent optimization pressure to individual thought tokens.
+
+- **Review of the "Misalignment in high-stakes settings" section in Anthropic's Risk Report (August 2026)**  
+  [![link](https://img.shields.io/badge/link-METR-0f766e.svg)](https://metr.org/blog/2026-10-20-misalignment-risk-report-august-2026-review/) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) ![venue](https://img.shields.io/badge/venue-METR-334155.svg)  
+  Nikola Jurkovic, Tim Hua, Beth Barnes · 2026-10-20 · `jurkovic2026review`  
+  METR agrees that misalignment risk from the covered models is low, mainly because of limited capabilities, but argues that Anthropic's covert-capability evaluations are a poor proxy for evading its production monitors. The hidden-CoT SHADE-Arena variant cannot test whether reasoning that rationalizes an action fools a monitor that reads the CoT, which METR notes happened in a later Mythos 5 incident.
 
 - **Screwtape: Adversarial Transcript Editing for Monitor Red-Teaming**  
   [![arXiv](https://img.shields.io/badge/arXiv-2610.20941-b31b1b.svg)](https://arxiv.org/abs/2610.20941) [![alphaXiv](https://img.shields.io/badge/alphaXiv-overview-4b5563.svg)](https://www.alphaxiv.org/overview/2610.20941) ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg)  
@@ -131,6 +136,11 @@ Does CoT monitoring actually catch misbehavior, and do the tests show it?
   OpenAI · 2026-12-11 · `openai2026astra`  
   At similar reasoning lengths, GPT-6.3 Astra is less monitorable from its CoT alone than GPT-6.2 Astra, mostly because CoT-only monitors miss reversals of user edits that full-transcript monitors catch. Its CoT controllability falls on question answering but rises on hard math, and a math side-task test finds no CoT steganography, with the full-transcript monitor flagging the CoT in every successful trial.
 
+- **Gemini 4 Neon Safety & Security Report**  
+  [![link](https://img.shields.io/badge/link-Google_DeepMind-0f766e.svg)](https://storage.googleapis.com/deepmind-media/gemini/gemini_4_neon_safety_report.pdf) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) ![venue](https://img.shields.io/badge/venue-Google_DeepMind-334155.svg)  
+  Google DeepMind · 2026-11-24 · `deepmind2026geminic`  
+  Refreshes the CoT transparency assessment for Gemini 4 Neon and reports no degradation in monitorability, again carrying forward Argon's monitor-evasion and encoded-reasoning conclusions. Neon's no-CoT reasoning score is above Hydrogen's but below Carbon's and Argon's, its CoT controllability is close to Carbon's, and some RL stages now add content-blind KL regularization on reasoning tokens.
+
 - **GPT-6.2 Astra and Sol System Card: Alignment and Monitorability (Sections 4.1.6 and 4.2)**  
   [![link](https://img.shields.io/badge/link-OpenAI-0f766e.svg)](https://deploymentsafety.openai.com/gpt-6-2-astra-sol/monitorability) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) ![venue](https://img.shields.io/badge/venue-OpenAI-334155.svg)  
   OpenAI · 2026-11-17 · `openai2026astraa`  
@@ -140,6 +150,11 @@ Does CoT monitoring actually catch misbehavior, and do the tests show it?
   [![link](https://img.shields.io/badge/link-LessWrong-0f766e.svg)](https://www.lesswrong.com/posts/DjfeRMnLdNumtcKbK) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![venue](https://img.shields.io/badge/venue-LessWrong_(Redwood_Research)-334155.svg)  
   Adam Kaufman, Alek Westover · 2026-11-16 · `kaufman2026gemini`  
   Critiques Google DeepMind's Gemini 4 safety reports, whose safety case rests on CoT and action monitoring. Argues they fall short: no control evaluations were run on the newer model, the older one evades realistic monitors about half the time on easy sabotage tasks, and a training grader that saw the CoT may have made it less informative.
+
+- **Gemini 4 Hydrogen Safety & Security Report**  
+  [![link](https://img.shields.io/badge/link-Google_DeepMind-0f766e.svg)](https://storage.googleapis.com/deepmind-media/gemini/gemini_4_hydrogen_safety_report.pdf) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) ![venue](https://img.shields.io/badge/venue-Google_DeepMind-334155.svg)  
+  Google DeepMind · 2026-11-12 · `deepmind2026geminib`  
+  Refreshes the CoT transparency assessment for Gemini 4 Hydrogen and carries forward Argon's monitor-evasion and encoded-reasoning conclusions. An earlier Hydrogen checkpoint scores below Argon on no-CoT reasoning and CoT controllability, an audit finds no RL grader or monitor reading the CoT, and a review of flagged thoughts finds no CoT monitor evasion.
 
 - **System Card: Claude Fable 5.2 & Claude Mythos 5.2**  
   [![link](https://img.shields.io/badge/link-assets.claude.com-0f766e.svg)](https://assets.claude.com/27d60918d218125e7504bc7354c4b4626ec56b11.pdf) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) ![venue](https://img.shields.io/badge/venue-Anthropic-334155.svg)  

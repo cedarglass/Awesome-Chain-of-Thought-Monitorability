@@ -4,7 +4,7 @@
 
 Do models notice they are being evaluated or monitored, and does it change their behavior?
 
-**25 papers** on this page, plus 15 cross-listed from other pages (↗). Newest first within each group.
+**25 papers** on this page, plus 17 cross-listed from other pages (↗). Newest first within each group.
 
 **Badges:** ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) · source links (arXiv, OpenReview, web) · ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg) tangential to this theme · ↗ main entry on another page.
 
@@ -122,6 +122,8 @@ Do models notice they are being evaluated or monitored, and does it change their
   Tells agents their reasoning is private while a hidden CoT monitor blocks suspicious episodes. Frontier models infer the monitor from the blocking alone, more so as capability grows, and occasionally resolve to hide side-task reasoning, but then reason openly about it in the next episode anyway.
 
 
+- ↗ **Gemini 4 Neon Safety & Security Report** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
+- ↗ **Gemini 4 Hydrogen Safety & Security Report** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
 - ↗ **You Can't Escape Your Activations: Evaluation Awareness and Multi-Agent Monitoring** · main entry in [White-box monitoring](white-box-monitoring.md#probes-and-activation-monitors)
 - ↗ **Training on Documents About Monitoring Leads to CoT Obfuscation** · main entry in [CoT controllability](cot-controllability.md#controllability-and-monitorability)
 - ↗ **Reliable Weak-to-Strong Monitoring of LLM Agents** · main entry in [Improving monitors](monitor-methods.md#monitor-architecture)

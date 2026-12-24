@@ -4,7 +4,7 @@
 
 What does reading the CoT add over watching actions and outputs?
 
-**4 papers** on this page, plus 25 cross-listed from other pages (↗). Newest first within each group.
+**4 papers** on this page, plus 26 cross-listed from other pages (↗). Newest first within each group.
 
 **Badges:** ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) · source links (arXiv, OpenReview, web) · ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg) tangential to this theme · ↗ main entry on another page.
 
@@ -49,6 +49,7 @@ What does reading the CoT add over watching actions and outputs?
 - ↗ **GPT-6.2 Astra and Sol System Card: Alignment and Monitorability (Sections 4.1.6 and 4.2)** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
 - ↗ **How we detect frontier model misalignment** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
 - ↗ **RSI Control: Can AI Models Perform Covert Sabotage in the Self-Improvement Process?** · main entry in [Benchmarks and testbeds](benchmarks.md#sabotage-and-control-settings)
+- ↗ **Review of the "Misalignment in high-stakes settings" section in Anthropic's Risk Report (August 2026)** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#validity-of-evasion-and-red-team-tests)
 - ↗ **Deception by Omission: Language Models Knowingly Hide Their Mistakes** · main entry in [Self-reports and self-explanations](self-reports.md#introspection-and-elicited-reports)
 - ↗ **Control-Token Injection Suppresses Chain-of-Thought and Defeats Reasoning-Based Oversight in Tool-Using Agents** · main entry in [Evading CoT monitors](evasion.md#omitting-or-bypassing-cot-evidence)
 - ↗ **SchemeArena: Factorized Stress Testing of Scheming in LLM Agents** · main entry in [Benchmarks and testbeds](benchmarks.md#sabotage-and-control-settings)
