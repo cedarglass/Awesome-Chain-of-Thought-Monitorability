@@ -4,11 +4,11 @@
 
 Can internal activations reveal what the CoT does not?
 
-**25 papers** on this page, plus 53 cross-listed from other pages (↗). Newest first within each group.
+**26 papers** on this page, plus 53 cross-listed from other pages (↗). Newest first within each group.
 
 **Badges:** ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) · source links (arXiv, OpenReview, web) · ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg) tangential to this theme · ↗ main entry on another page.
 
-**Groups:** [Probes and activation monitors](#probes-and-activation-monitors) (17) · [Decoding hidden or latent reasoning](#decoding-hidden-or-latent-reasoning) (8)
+**Groups:** [Probes and activation monitors](#probes-and-activation-monitors) (17) · [Decoding hidden or latent reasoning](#decoding-hidden-or-latent-reasoning) (9)
 
 [← All themes](../README.md)
 
@@ -141,6 +141,11 @@ Can internal activations reveal what the CoT does not?
 
 
 ## Decoding hidden or latent reasoning
+
+- **Latent reasoning knows where it is, not how it got there: arithmetic on thought branches**  
+  [![link](https://img.shields.io/badge/link-LessWrong-0f766e.svg)](https://www.lesswrong.com/posts/eDQesHEZZaWts2Fe6/latent-reasoning-knows-where-it-is-not-how-it-got-there) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![venue](https://img.shields.io/badge/venue-LessWrong-334155.svg)  
+  star2vec · 2026-12-24 · `star2vec2026latent`  
+  Edits the continuous thoughts of a small latent-reasoning model trained on graph reachability. The thought is readable and necessary for the answer; adding a search branch switches the answer while subtracting one does not, and the thought encodes only the nodes just reached.
 
 - **Calibrated Reading of Latent Reasoning and Communication**  
   [![arXiv](https://img.shields.io/badge/arXiv-2611.32143-b31b1b.svg)](https://arxiv.org/abs/2611.32143) [![alphaXiv](https://img.shields.io/badge/alphaXiv-overview-4b5563.svg)](https://www.alphaxiv.org/overview/2611.32143) ![type](https://img.shields.io/badge/type-paper-2563eb.svg)  

@@ -665,3 +665,23 @@
   url: https://arxiv.org/abs/2612.31619
   reason: Harness for teams of open-weight agents; no CoT angle.
   date_excluded: '2026-12-24'
+- title: 'Thinking with Metacognition: Rebalanced Exploration-Exploitation in LLMs'
+  arxiv: '2612.40806'
+  url: https://arxiv.org/abs/2612.40806
+  reason: Exploration-exploitation behavior of LLMs in bandit tasks; reasoning traces are read to explain choices, with no faithfulness or monitoring angle.
+  date_excluded: '2026-12-25'
+- title: What is going to happen by Christmas?
+  arxiv: null
+  url: https://www.lesswrong.com/posts/SxnudX4uMXgGF4G7t/what-is-going-to-happen-by-christmas
+  reason: Deliberately exaggerated predictions about near-term AI; no CoT content.
+  date_excluded: '2026-12-25'
+- title: Please be careful with the band-aids
+  arxiv: null
+  url: https://www.lesswrong.com/posts/yZrM9se4CNAwtrnRC/please-be-careful-with-the-band-aids
+  reason: Commentary on METR's assessment of Anthropic's cheating cover-ups and training against detected misbehavior; does not discuss the CoT.
+  date_excluded: '2026-12-25'
+- title: EIM-1 could be a superpersuader, and I'm not sure how to feel about it
+  arxiv: null
+  url: https://www.lesswrong.com/posts/NLEvCa6mLWzwqngKd/eim-1-could-be-a-superpersuader-and-i-m-not-sure-how-to-feel
+  reason: Opinion piece on persuasion risk from OpenAI's EIM-1 agents; no CoT content.
+  date_excluded: '2026-12-25'

@@ -4,7 +4,7 @@
 
 How much reasoning can happen without a readable CoT?
 
-**50 papers** on this page, plus 45 cross-listed from other pages (↗). Newest first within each group.
+**50 papers** on this page, plus 48 cross-listed from other pages (↗). Newest first within each group.
 
 **Badges:** ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) · source links (arXiv, OpenReview, web) · ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg) tangential to this theme · ↗ main entry on another page.
 
@@ -101,7 +101,9 @@ How much reasoning can happen without a readable CoT?
 - ↗ **2026 Assessment of Frontier Model Chain-of-Thought Monitorability** · main entry in [Outlook and policy](outlook-and-policy.md#trends-in-monitorability)
 - ↗ **Reversal Blocking: Which Steps Must Stay in a Transformer's Chain of Thought?** · main entry in [Reasoning outside the CoT](reasoning-outside-cot.md#theory-and-limits)
 - ↗ **Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
+- ↗ **System Card: Claude Opus 5.6 & Claude Sonnet 5.6** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
 - ↗ **GPT-Ada: Addendum to the GPT-6.3 Astra System Card (Monitorability, Section 4.2)** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
+- ↗ **Gemini Helium Safety & Security Report** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
 - ↗ **Alignment Risk Update: December 2026** · main entry in [Outlook and policy](outlook-and-policy.md#trends-in-monitorability)
 - ↗ **Evidence and Trends in AI Monitorability** · main entry in [Outlook and policy](outlook-and-policy.md#trends-in-monitorability)
 - ↗ **Gemini 4 Neon Safety & Security Report** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
@@ -273,6 +275,7 @@ How much reasoning can happen without a readable CoT?
   Introduces Coconut, which feeds the model's last hidden state back as the next input instead of decoding it into words. These continuous thoughts can encode several candidate next steps at once and beat CoT on logical tasks that need search.
 
 
+- ↗ **Latent reasoning knows where it is, not how it got there: arithmetic on thought branches** · main entry in [White-box monitoring](white-box-monitoring.md#decoding-hidden-or-latent-reasoning)
 - ↗ **Attacking the Oversight, Not the Mission: Backdoor Evasion Against Activation-Based Monitors in Reasoning Agents** · main entry in [White-box monitoring](white-box-monitoring.md#probes-and-activation-monitors)
 - ↗ **LatentShield: Composable Latent Multi-Agent Systems with Decision-Boundary Monitoring** · main entry in [White-box monitoring](white-box-monitoring.md#probes-and-activation-monitors)
 - ↗ **Calibrated Reading of Latent Reasoning and Communication** · main entry in [White-box monitoring](white-box-monitoring.md#decoding-hidden-or-latent-reasoning)

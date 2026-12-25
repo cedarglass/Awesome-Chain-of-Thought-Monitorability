@@ -4,7 +4,7 @@
 
 Can models deliberately shape what their CoT says?
 
-**12 papers** on this page, plus 19 cross-listed from other pages (↗). Newest first within each group.
+**12 papers** on this page, plus 21 cross-listed from other pages (↗). Newest first within each group.
 
 **Badges:** ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) · source links (arXiv, OpenReview, web) · ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg) tangential to this theme · ↗ main entry on another page.
 
@@ -63,6 +63,7 @@ Can models deliberately shape what their CoT says?
 
 
 - ↗ **2026 Assessment of Frontier Model Chain-of-Thought Monitorability** · main entry in [Outlook and policy](outlook-and-policy.md#trends-in-monitorability)
+- ↗ **System Card: Claude Opus 5.6 & Claude Sonnet 5.6** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
 - ↗ **GPT-Ada: Addendum to the GPT-6.3 Astra System Card (Monitorability, Section 4.2)** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
 - ↗ **GPT-6.3 Astra System Card: Alignment and Monitorability (Sections 4.1.3 and 4.2)** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
 - ↗ **Evidence and Trends in AI Monitorability** · main entry in [Outlook and policy](outlook-and-policy.md#trends-in-monitorability)
@@ -92,6 +93,7 @@ Can models deliberately shape what their CoT says?
   Fine-tunes eight models on synthetic documents describing a CoT monitor. Monitor-aware models get more misbehavior past the monitor than unaware controls and learn under RL to reward-hack undetected faster; across models, obfuscation success tracks CoT controllability.
 
 
+- ↗ **[Research Note] How far does CoT controllability spread through a model's unrelated outputs?** · main entry in [Training effects](training-effects.md#distillation-and-supervised-fine-tuning)
 - ↗ **Working around monitors with CoT control** · main entry in [Evaluation and monitoring awareness](monitoring-awareness.md#awareness-of-cot-monitoring)
 - ↗ **Chain-of-Thought Controllability Evaluations are Underelicited** · main entry in [CoT controllability](cot-controllability.md#measuring-controllability)
 - ↗ **What affects chain-of-thought monitorability across the model lifecycle?** · main entry in [Training effects](training-effects.md#outcome-based-rl)

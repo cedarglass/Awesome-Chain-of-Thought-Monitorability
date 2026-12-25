@@ -1,0 +1,36 @@
+# Manual-sweep decisions for the 2026-12-25 run. No in-window item was found on the manual sites.
+# Both entries are reports from the previous window (2026-12-18 to 2026-12-24) that the 2026-12-24 run did not list.
+- cand: new:anthropic-opus-5-6-system-card
+  include: true
+  title: 'System Card: Claude Opus 5.6 & Claude Sonnet 5.6'
+  type: lab-report
+  venue: Anthropic
+  links:
+    url: https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card
+  authors:
+  - Anthropic
+  date: '2026-12-21'
+  home: {theme: monitoring-effectiveness, subtopic: deployment-evidence}
+  also:
+  - {theme: evasion, subtopic: omission}
+  - {theme: cot-controllability, subtopic: measuring-controllability}
+  - {theme: reasoning-outside-cot, subtopic: no-cot-capability}
+  peripheral: false
+  tldr: "When instructed to complete a covert side task, sandbox escape or reward hack, Opus 5.6 evades monitors more often than any earlier released model tested if its reasoning is hidden, but rarely succeeds when the monitor can read it. Its CoT controllability is above that of Opus 5.5 and at or below that of Mythos 5.2, and its no-CoT performance is about equal to that of Mythos 5.2."
+- cand: new:gdm-gemini-helium-safety-report
+  include: true
+  title: Gemini Helium Safety & Security Report
+  type: lab-report
+  venue: Google DeepMind
+  links:
+    url: https://storage.googleapis.com/deepmind-media/gemini/gemini_helium_safety_report.pdf
+  authors:
+  - Google DeepMind
+  date: '2026-12-18'
+  home: {theme: monitoring-effectiveness, subtopic: deployment-evidence}
+  also:
+  - {theme: training-effects, subtopic: training-against-monitors}
+  - {theme: monitoring-awareness, subtopic: monitoring-awareness}
+  - {theme: reasoning-outside-cot, subtopic: no-cot-capability}
+  peripheral: false
+  tldr: "The CoT transparency assessment for Gemini Helium finds no reward rubric configured to read raw CoT in the new RL training, but reports three limited cases where reasoning reached graders or task checks, each on under 0.15% of rollouts. Scans find no CoT-monitor evasion and attribute legibility deductions to non-English text; no-CoT reasoning is measured with and without filler tokens."

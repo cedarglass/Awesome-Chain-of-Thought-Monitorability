@@ -4,17 +4,22 @@
 
 How do existing training objectives change the CoT?
 
-**41 papers** on this page, plus 46 cross-listed from other pages (↗). Newest first within each group.
+**43 papers** on this page, plus 47 cross-listed from other pages (↗). Newest first within each group.
 
 **Badges:** ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) · source links (arXiv, OpenReview, web) · ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg) tangential to this theme · ↗ main entry on another page.
 
-**Groups:** [Outcome-based RL](#outcome-based-rl) (15) · [Training against monitors and CoT pressure](#training-against-monitors-and-cot-pressure) (16) · [Length pressure and compression](#length-pressure-and-compression) (4) · [Distillation and supervised fine-tuning](#distillation-and-supervised-fine-tuning) (3) · [Preference optimization and other post-training stages](#preference-optimization-and-other-post-training-stages) (3)
+**Groups:** [Outcome-based RL](#outcome-based-rl) (16) · [Training against monitors and CoT pressure](#training-against-monitors-and-cot-pressure) (16) · [Length pressure and compression](#length-pressure-and-compression) (4) · [Distillation and supervised fine-tuning](#distillation-and-supervised-fine-tuning) (4) · [Preference optimization and other post-training stages](#preference-optimization-and-other-post-training-stages) (3)
 
 [← All themes](../README.md)
 
 ---
 
 ## Outcome-based RL
+
+- **RL can update models’ verbalised beliefs about graders: two empirical illustrations**  
+  [![link](https://img.shields.io/badge/link-LessWrong-0f766e.svg)](https://www.lesswrong.com/posts/n25RZmfkxpcEHiNGj/rl-can-update-models-verbalised-beliefs-about-graders-two) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![venue](https://img.shields.io/badge/venue-LessWrong-334155.svg) ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg)  
+  lennie, Korbinian Friedl, Francis Rhys Ward · 2026-12-24 · `lennie2026update`  
+  In two RL runs on synthetic environments where high reward is hard to get without stating the grader's rule, correct verbalisation of the grader in the model's reasoning rises from about 0% to about 100%. The learned beliefs also transfer to chat questions about the graders.
 
 - **To Fool a Judge, Fool Yourself: CoT and White-Box Monitors Can Miss Biases Learned via RL with LLM Judges**  
   [![arXiv](https://img.shields.io/badge/arXiv-2612.29341-b31b1b.svg)](https://arxiv.org/abs/2612.29341) [![alphaXiv](https://img.shields.io/badge/alphaXiv-overview-4b5563.svg)](https://www.alphaxiv.org/overview/2612.29341) ![type](https://img.shields.io/badge/type-paper-2563eb.svg)  
@@ -194,6 +199,7 @@ How do existing training objectives change the CoT?
 
 
 - ↗ **Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
+- ↗ **Gemini Helium Safety & Security Report** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
 - ↗ **Gemini 4 safety reports don't demonstrate low loss-of-control risk** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
 - ↗ **Looping a transformer increases no-CoT capabilities more than general capabilities** · main entry in [Reasoning outside the CoT](reasoning-outside-cot.md#latent-reasoning-architectures)
 - ↗ **Designing Effective Monitor-Based Interventions for Mitigating Reward Hacking During RL** · main entry in [Training for monitorability](training-for-monitorability.md#using-monitors-safely-during-training)
@@ -244,6 +250,11 @@ How do existing training objectives change the CoT?
 
 
 ## Distillation and supervised fine-tuning
+
+- **[Research Note] How far does CoT controllability spread through a model's unrelated outputs?**  
+  [![link](https://img.shields.io/badge/link-LessWrong-0f766e.svg)](https://www.lesswrong.com/posts/p7JhKDySDv9xnoqus/research-note-how-far-does-cot-controllability-spread) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![venue](https://img.shields.io/badge/venue-LessWrong-334155.svg)  
+  snyrw · 2026-12-25 · `snyrw2026research`  
+  Trains student models on semantically unrelated rollouts from teachers that learned to keep a word out of their CoT. Students show a small rise in suppression and mention the rule less, but the authors call the results preliminary and are unsure what was transferred.
 
 - **Shared Value Bias: Can a Stereotype Justify Unfair Blame?**  
   [![link](https://img.shields.io/badge/link-LessWrong-0f766e.svg)](https://www.lesswrong.com/posts/XwPxgEq8ArQiH367y/shared-value-bias-can-a-stereotype-justify-unfair-blame) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![venue](https://img.shields.io/badge/venue-LessWrong-334155.svg) ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg)  

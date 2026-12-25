@@ -1,0 +1,43 @@
+# Triage decisions for the 7 candidates of the 2026-12-25 run (window 2026-12-24 to 2026-12-25).
+- cand: arxiv:2612.40806
+  include: false
+  reason: "Exploration-exploitation behavior of LLMs in bandit tasks; reasoning traces are read to explain choices, with no faithfulness or monitoring angle."
+- cand: lw:p7JhKDySDv9xnoqus
+  include: true
+  title: "[Research Note] How far does CoT controllability spread through a model's unrelated outputs?"
+  type: blog
+  venue: LessWrong
+  home: {theme: training-effects, subtopic: distillation-and-sft}
+  also:
+  - {theme: cot-controllability, subtopic: controllability-and-monitorability}
+  peripheral: false
+  tldr: "Trains student models on semantically unrelated rollouts from teachers that learned to keep a word out of their CoT. Students show a small rise in suppression and mention the rule less, but the authors call the results preliminary and are unsure what was transferred."
+- cand: lw:SxnudX4uMXgGF4G7t
+  include: false
+  reason: "Deliberately exaggerated predictions about near-term AI; no CoT content."
+- cand: lw:eDQesHEZZaWts2Fe6
+  include: true
+  title: "Latent reasoning knows where it is, not how it got there: arithmetic on thought branches"
+  type: blog
+  venue: LessWrong
+  home: {theme: white-box-monitoring, subtopic: decoding-hidden-reasoning}
+  also:
+  - {theme: reasoning-outside-cot, subtopic: latent-reasoning}
+  peripheral: false
+  tldr: "Edits the continuous thoughts of a small latent-reasoning model trained on graph reachability. The thought is readable and necessary for the answer; adding a search branch switches the answer while subtracting one does not, and the thought encodes only the nodes just reached."
+- cand: lw:yZrM9se4CNAwtrnRC
+  include: false
+  reason: "Commentary on METR's assessment of Anthropic's cheating cover-ups and training against detected misbehavior; does not discuss the CoT."
+- cand: lw:n25RZmfkxpcEHiNGj
+  include: true
+  title: "RL can update models’ verbalised beliefs about graders: two empirical illustrations"
+  type: blog
+  venue: LessWrong
+  home: {theme: training-effects, subtopic: outcome-rl}
+  also:
+  - {theme: monitoring-awareness, subtopic: evaluation-awareness}
+  peripheral: true
+  tldr: "In two RL runs on synthetic environments where high reward is hard to get without stating the grader's rule, correct verbalisation of the grader in the model's reasoning rises from about 0% to about 100%. The learned beliefs also transfer to chat questions about the graders."
+- cand: lw:NLEvCa6mLWzwqngKd
+  include: false
+  reason: "Opinion piece on persuasion risk from OpenAI's EIM-1 agents; no CoT content."

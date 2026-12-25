@@ -6325,6 +6325,35 @@
       howpublished = {\url{https://assets.claude.com/d00db56fa754a1b115b6dd7cb2e3c342ee809620.pdf}},
       note = {Anthropic}
     }
+- key: anthropic2026systemd
+  title: 'System Card: Claude Opus 5.6 & Claude Sonnet 5.6'
+  authors:
+  - Anthropic
+  date: '2026-12-21'
+  type: lab-report
+  venue: Anthropic
+  links:
+    url: https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card
+  home:
+    theme: monitoring-effectiveness
+    subtopic: deployment-evidence
+  also:
+  - theme: evasion
+    subtopic: omission
+  - theme: cot-controllability
+    subtopic: measuring-controllability
+  - theme: reasoning-outside-cot
+    subtopic: no-cot-capability
+  peripheral: false
+  tldr: When instructed to complete a covert side task, sandbox escape or reward hack, Opus 5.6 evades monitors more often than any earlier released model tested if its reasoning is hidden, but rarely succeeds when the monitor can read it. Its CoT controllability is above that of Opus 5.5 and at or below that of Mythos 5.2, and its no-CoT performance is about equal to that of Mythos 5.2.
+  bibtex: |-
+    @misc{anthropic2026systemd,
+      title = {{System Card: Claude Opus 5.6 \& Claude Sonnet 5.6}},
+      author = {Anthropic},
+      year = {2026},
+      howpublished = {\url{https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card}},
+      note = {Anthropic}
+    }
 - key: deepmind2026gemini
   title: Gemini 4 Argon Safety & Security Report
   authors:
@@ -6410,6 +6439,35 @@
       author = {Google DeepMind},
       year = {2026},
       howpublished = {\url{https://storage.googleapis.com/deepmind-media/gemini/gemini_4_neon_safety_report.pdf}},
+      note = {Google DeepMind}
+    }
+- key: deepmind2026geminid
+  title: Gemini Helium Safety & Security Report
+  authors:
+  - Google DeepMind
+  date: '2026-12-18'
+  type: lab-report
+  venue: Google DeepMind
+  links:
+    url: https://storage.googleapis.com/deepmind-media/gemini/gemini_helium_safety_report.pdf
+  home:
+    theme: monitoring-effectiveness
+    subtopic: deployment-evidence
+  also:
+  - theme: training-effects
+    subtopic: training-against-monitors
+  - theme: monitoring-awareness
+    subtopic: monitoring-awareness
+  - theme: reasoning-outside-cot
+    subtopic: no-cot-capability
+  peripheral: false
+  tldr: The CoT transparency assessment for Gemini Helium finds no reward rubric configured to read raw CoT in the new RL training, but reports three limited cases where reasoning reached graders or task checks, each on under 0.15% of rollouts. Scans find no CoT-monitor evasion and attribute legibility deductions to non-English text; no-CoT reasoning is measured with and without filler tokens.
+  bibtex: |-
+    @misc{deepmind2026geminid,
+      title = {{Gemini Helium Safety \& Security Report}},
+      author = {Google DeepMind},
+      year = {2026},
+      howpublished = {\url{https://storage.googleapis.com/deepmind-media/gemini/gemini_helium_safety_report.pdf}},
       note = {Google DeepMind}
     }
 - key: greenblatt2026brief
@@ -9990,6 +10048,31 @@
       howpublished = {\url{https://www.lesswrong.com/posts/XwPxgEq8ArQiH367y/shared-value-bias-can-a-stereotype-justify-unfair-blame}},
       note = {LessWrong}
     }
+- key: snyrw2026research
+  title: '[Research Note] How far does CoT controllability spread through a model''s unrelated outputs?'
+  authors:
+  - snyrw
+  date: '2026-12-25'
+  type: blog
+  venue: LessWrong
+  links:
+    url: https://www.lesswrong.com/posts/p7JhKDySDv9xnoqus/research-note-how-far-does-cot-controllability-spread
+  home:
+    theme: training-effects
+    subtopic: distillation-and-sft
+  also:
+  - theme: cot-controllability
+    subtopic: controllability-and-monitorability
+  peripheral: false
+  tldr: Trains student models on semantically unrelated rollouts from teachers that learned to keep a word out of their CoT. Students show a small rise in suppression and mention the rule less, but the authors call the results preliminary and are unsure what was transferred.
+  bibtex: |-
+    @misc{snyrw2026research,
+      title = {{[Research Note] How far does CoT controllability spread through a model's unrelated outputs?}},
+      author = {snyrw},
+      year = {2026},
+      howpublished = {\url{https://www.lesswrong.com/posts/p7JhKDySDv9xnoqus/research-note-how-far-does-cot-controllability-spread}},
+      note = {LessWrong}
+    }
 - key: ai2026accuracy
   title: Does Accuracy Equal Evidence? Reasoning Faithfulness under KV Cache Compression
   authors:
@@ -10265,6 +10348,33 @@
       eprint = {2611.16069},
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2611.16069}
+    }
+- key: lennie2026update
+  title: 'RL can update models’ verbalised beliefs about graders: two empirical illustrations'
+  authors:
+  - lennie
+  - Korbinian Friedl
+  - Francis Rhys Ward
+  date: '2026-12-24'
+  type: blog
+  venue: LessWrong
+  links:
+    url: https://www.lesswrong.com/posts/n25RZmfkxpcEHiNGj/rl-can-update-models-verbalised-beliefs-about-graders-two
+  home:
+    theme: training-effects
+    subtopic: outcome-rl
+  also:
+  - theme: monitoring-awareness
+    subtopic: evaluation-awareness
+  peripheral: true
+  tldr: In two RL runs on synthetic environments where high reward is hard to get without stating the grader's rule, correct verbalisation of the grader in the model's reasoning rises from about 0% to about 100%. The learned beliefs also transfer to chat questions about the graders.
+  bibtex: |-
+    @misc{lennie2026update,
+      title = {{RL can update models’ verbalised beliefs about graders: two empirical illustrations}},
+      author = {lennie and Korbinian Friedl and Francis Rhys Ward},
+      year = {2026},
+      howpublished = {\url{https://www.lesswrong.com/posts/n25RZmfkxpcEHiNGj/rl-can-update-models-verbalised-beliefs-about-graders-two}},
+      note = {LessWrong}
     }
 - key: lu2026rlvr
   title: RLVR Makes Agents Win More, but Not Necessarily Reason More Reliably
@@ -12148,6 +12258,31 @@
       eprint = {2610.28498},
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2610.28498}
+    }
+- key: star2vec2026latent
+  title: 'Latent reasoning knows where it is, not how it got there: arithmetic on thought branches'
+  authors:
+  - star2vec
+  date: '2026-12-24'
+  type: blog
+  venue: LessWrong
+  links:
+    url: https://www.lesswrong.com/posts/eDQesHEZZaWts2Fe6/latent-reasoning-knows-where-it-is-not-how-it-got-there
+  home:
+    theme: white-box-monitoring
+    subtopic: decoding-hidden-reasoning
+  also:
+  - theme: reasoning-outside-cot
+    subtopic: latent-reasoning
+  peripheral: false
+  tldr: Edits the continuous thoughts of a small latent-reasoning model trained on graph reachability. The thought is readable and necessary for the answer; adding a search branch switches the answer while subtracting one does not, and the thought encodes only the nodes just reached.
+  bibtex: |-
+    @misc{star2vec2026latent,
+      title = {{Latent reasoning knows where it is, not how it got there: arithmetic on thought branches}},
+      author = {star2vec},
+      year = {2026},
+      howpublished = {\url{https://www.lesswrong.com/posts/eDQesHEZZaWts2Fe6/latent-reasoning-knows-where-it-is-not-how-it-got-there}},
+      note = {LessWrong}
     }
 - key: wang2026calibrated
   title: Calibrated Reading of Latent Reasoning and Communication
