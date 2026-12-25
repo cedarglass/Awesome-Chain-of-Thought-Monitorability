@@ -1,0 +1,16 @@
+{
+ "added": 5,
+ "excluded": 4,
+ "by_theme": {
+  "monitoring-effectiveness": 2,
+  "training-effects": 2,
+  "white-box-monitoring": 1
+ },
+ "added_titles": [
+  "[Research Note] How far does CoT controllability spread through a model's unrelated outputs? (training-effects)",
+  "Latent reasoning knows where it is, not how it got there: arithmetic on thought branches (white-box-monitoring)",
+  "RL can update models’ verbalised beliefs about graders: two empirical illustrations (training-effects)",
+  "System Card: Claude Opus 5.6 & Claude Sonnet 5.6 (monitoring-effectiveness)",
+  "Gemini Helium Safety & Security Report (monitoring-effectiveness)"
+ ]
+}

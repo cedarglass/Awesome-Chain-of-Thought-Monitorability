@@ -4,7 +4,7 @@
 
 Can models be prompted or trained to get misbehavior past a CoT monitor?
 
-**24 papers** on this page, plus 40 cross-listed from other pages (↗). Newest first within each group.
+**24 papers** on this page, plus 41 cross-listed from other pages (↗). Newest first within each group.
 
 **Badges:** ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) · source links (arXiv, OpenReview, web) · ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg) tangential to this theme · ↗ main entry on another page.
 
@@ -33,6 +33,7 @@ Can models be prompted or trained to get misbehavior past a CoT monitor?
 
 
 - ↗ **Working around monitors with CoT control** · main entry in [Evaluation and monitoring awareness](monitoring-awareness.md#awareness-of-cot-monitoring)
+- ↗ **System Card: Claude Opus 5.6 & Claude Sonnet 5.6** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
 - ↗ **Active concealment of information** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
 - ↗ **Can Latent Reasoning Drive LLM Outputs Without a Trace?** · main entry in [Reasoning outside the CoT](reasoning-outside-cot.md#capability-without-cot)
 - ↗ **Controllable Chains of Thought Can Reveal Less, Even Without Evasion Training** · main entry in [CoT controllability](cot-controllability.md#controllability-and-monitorability)

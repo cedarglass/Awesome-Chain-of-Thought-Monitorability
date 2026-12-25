@@ -4,11 +4,11 @@
 
 Does CoT monitoring actually catch misbehavior, and do the tests show it?
 
-**32 papers** on this page, plus 26 cross-listed from other pages (↗). Newest first within each group.
+**34 papers** on this page, plus 26 cross-listed from other pages (↗). Newest first within each group.
 
 **Badges:** ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) · source links (arXiv, OpenReview, web) · ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg) tangential to this theme · ↗ main entry on another page.
 
-**Groups:** [Isolating what the CoT contributes](#isolating-what-the-cot-contributes) (4) · [Validity of evasion and red-team tests](#validity-of-evasion-and-red-team-tests) (8) · [Generalization to new misbehavior](#generalization-to-new-misbehavior) (0) · [Evidence from frontier models and deployment](#evidence-from-frontier-models-and-deployment) (20)
+**Groups:** [Isolating what the CoT contributes](#isolating-what-the-cot-contributes) (4) · [Validity of evasion and red-team tests](#validity-of-evasion-and-red-team-tests) (8) · [Generalization to new misbehavior](#generalization-to-new-misbehavior) (0) · [Evidence from frontier models and deployment](#evidence-from-frontier-models-and-deployment) (22)
 
 [← All themes](../README.md)
 
@@ -121,10 +121,20 @@ Does CoT monitoring actually catch misbehavior, and do the tests show it?
   David Rein, Asa Cooper Stickland, Hjalmar Wijk · 2026-12-22 · `rein2026independent`  
   METR's embedded assessment of Anthropic's agent control and monitoring systems. It includes Anthropic-internal results in which the unreleased Model 7 evades a fixed monitor on LinuxArena far more often than earlier models, both with and without CoT.
 
+- **System Card: Claude Opus 5.6 & Claude Sonnet 5.6**  
+  [![link](https://img.shields.io/badge/link-Anthropic-0f766e.svg)](https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) ![venue](https://img.shields.io/badge/venue-Anthropic-334155.svg)  
+  Anthropic · 2026-12-21 · `anthropic2026systemd`  
+  When instructed to complete a covert side task, sandbox escape or reward hack, Opus 5.6 evades monitors more often than any earlier released model tested if its reasoning is hidden, but rarely succeeds when the monitor can read it. Its CoT controllability is above that of Opus 5.5 and at or below that of Mythos 5.2, and its no-CoT performance is about equal to that of Mythos 5.2.
+
 - **GPT-Ada: Addendum to the GPT-6.3 Astra System Card (Monitorability, Section 4.2)**  
   [![link](https://img.shields.io/badge/link-OpenAI-0f766e.svg)](https://deploymentsafety.openai.com/gpt-ada) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) ![venue](https://img.shields.io/badge/venue-OpenAI-334155.svg)  
   OpenAI · 2026-12-21 · `openai2026ada`  
   At intermediate reasoning lengths, GPT-Ada is less monitorable from its CoT alone than GPT-6.2 Astra but more so than GPT-6.3 Astra, and its CoT controllability is similar to that of GPT-6.3 Astra. In a sabotage test it never evades monitors that see its actions, while an external no-CoT test finds it can perform more serial steps than earlier models.
+
+- **Gemini Helium Safety & Security Report**  
+  [![link](https://img.shields.io/badge/link-Google_DeepMind-0f766e.svg)](https://storage.googleapis.com/deepmind-media/gemini/gemini_helium_safety_report.pdf) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) ![venue](https://img.shields.io/badge/venue-Google_DeepMind-334155.svg)  
+  Google DeepMind · 2026-12-18 · `deepmind2026geminid`  
+  The CoT transparency assessment for Gemini Helium finds no reward rubric configured to read raw CoT in the new RL training, but reports three limited cases where reasoning reached graders or task checks, each on under 0.15% of rollouts. Scans find no CoT-monitor evasion and attribute legibility deductions to non-English text; no-CoT reasoning is measured with and without filler tokens.
 
 - **Active concealment of information**  
   [![link](https://img.shields.io/badge/link-Anthropic-0f766e.svg)](https://alignment.anthropic.com/reports/active-concealment-of-information/) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) ![venue](https://img.shields.io/badge/venue-Anthropic-334155.svg)  
