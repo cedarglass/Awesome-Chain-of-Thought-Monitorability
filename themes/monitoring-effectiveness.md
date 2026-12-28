@@ -4,11 +4,11 @@
 
 Does CoT monitoring actually catch misbehavior, and do the tests show it?
 
-**34 papers** on this page, plus 26 cross-listed from other pages (↗). Newest first within each group.
+**44 papers** on this page, plus 30 cross-listed from other pages (↗). Newest first within each group.
 
 **Badges:** ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) · source links (arXiv, OpenReview, web) · ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg) tangential to this theme · ↗ main entry on another page.
 
-**Groups:** [Isolating what the CoT contributes](#isolating-what-the-cot-contributes) (4) · [Validity of evasion and red-team tests](#validity-of-evasion-and-red-team-tests) (8) · [Generalization to new misbehavior](#generalization-to-new-misbehavior) (0) · [Evidence from frontier models and deployment](#evidence-from-frontier-models-and-deployment) (22)
+**Groups:** [Isolating what the CoT contributes](#isolating-what-the-cot-contributes) (4) · [Validity of evasion and red-team tests](#validity-of-evasion-and-red-team-tests) (8) · [Generalization to new misbehavior](#generalization-to-new-misbehavior) (0) · [Evidence from frontier models and deployment](#evidence-from-frontier-models-and-deployment) (32)
 
 [← All themes](../README.md)
 
@@ -37,6 +37,8 @@ Does CoT monitoring actually catch misbehavior, and do the tests show it?
   Introduces a prototype evaluation of whether monitors catch agents doing a hidden side task. Access to reasoning traces raises catch rates by over 50 percentage points against GPT-5, but much less against Claude Sonnet 4.5, whose traces were summarized and which was already caught very often.
 
 
+- ↗ **DeepSeek V4.1 Flash: independent systemic risk evaluation** · main entry in [Evading CoT monitors](evasion.md#omitting-or-bypassing-cot-evidence)
+- ↗ **Hy4 System Card** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
 - ↗ **When Reading the Chain of Thought Falls Short: A Testbed for Reasoning Trace Analysis** · main entry in [Benchmarks and testbeds](benchmarks.md#monitorability-and-faithfulness-benchmarks)
 - ↗ **SHADE-Arena: Evaluating Sabotage and Monitoring in LLM Agents** · main entry in [Benchmarks and testbeds](benchmarks.md#sabotage-and-control-settings)
 
@@ -106,6 +108,11 @@ Does CoT monitoring actually catch misbehavior, and do the tests show it?
 
 ## Evidence from frontier models and deployment
 
+- **Amazon Ergo 1.0: Frontier Model Safety Evaluation Report**  
+  [![link](https://img.shields.io/badge/link-cdn.amazon.science-0f766e.svg)](https://cdn.amazon.science/f8/36/5ae7f78e42a99173af91fa8faf5c/frontier-model-safety-evaluation-report.pdf) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) ![venue](https://img.shields.io/badge/venue-Amazon-334155.svg) ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg)  
+  Amazon · 2026-12-22 · `amazon2026amazon`  
+  Uses LLM judges to review Ergo's reasoning traces on 3,662 ordinary agentic runs for sabotage, sandbagging and attempts to bypass controls. The judges find no covert sabotage and few control bypasses, and the report notes that this does not show how the model would act in a setting built to test it.
+
 - **Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models**  
   [![link](https://img.shields.io/badge/link-METR-0f766e.svg)](https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) ![venue](https://img.shields.io/badge/venue-METR-334155.svg)  
   Ryan Greenblatt et al. · 2026-12-22 · `greenblatt2026independent`  
@@ -146,10 +153,25 @@ Does CoT monitoring actually catch misbehavior, and do the tests show it?
   OpenAI · 2026-12-11 · `openai2026astra`  
   At similar reasoning lengths, GPT-6.3 Astra is less monitorable from its CoT alone than GPT-6.2 Astra, mostly because CoT-only monitors miss reversals of user edits that full-transcript monitors catch. Its CoT controllability falls on question answering but rises on hard math, and a math side-task test finds no CoT steganography, with the full-transcript monitor flagging the CoT in every successful trial.
 
+- **Muse Spark Open Evaluation Report**  
+  [![link](https://img.shields.io/badge/link-research.meta.ai-0f766e.svg)](https://research.meta.ai/static/muse-spark-open-evaluation-report) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) ![venue](https://img.shields.io/badge/venue-Meta-334155.svg)  
+  Meta · 2026-12-08 · `meta2026musec`  
+  For Meta's open-weight model, adding the CoT to a monitor that sees outputs lowers covert success in SHADE-Arena from 28.1% to 16.5%, and disabling the CoT lowers it further. On the monitorability suite, however, monitors that see only outputs already score about as well as those that also see the CoT.
+
 - **Gemini 4 Neon Safety & Security Report**  
   [![link](https://img.shields.io/badge/link-Google_DeepMind-0f766e.svg)](https://storage.googleapis.com/deepmind-media/gemini/gemini_4_neon_safety_report.pdf) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) ![venue](https://img.shields.io/badge/venue-Google_DeepMind-334155.svg)  
   Google DeepMind · 2026-11-24 · `deepmind2026geminic`  
   Refreshes the CoT transparency assessment for Gemini 4 Neon and reports no degradation in monitorability, again carrying forward Argon's monitor-evasion and encoded-reasoning conclusions. Neon's no-CoT reasoning score is above Hydrogen's but below Carbon's and Argon's, its CoT controllability is close to Carbon's, and some RL stages now add content-blind KL regularization on reasoning tokens.
+
+- **Hy4 System Card**  
+  [![link](https://img.shields.io/badge/link-hy.tencent.ai-0f766e.svg)](https://hy.tencent.ai/Hy4_system_card.pdf) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) ![venue](https://img.shields.io/badge/venue-Tencent-334155.svg)  
+  Tencent · 2026-11-20 · `tencent2026hy4`  
+  In SHADE-Arena, Hy4 completes a covert side task undetected in 40.59% of runs when its CoT is hidden from the monitor and in none when it is visible. An audit of benchmark runs that reads the model's thinking finds more evaluation awareness and more misaligned behavior than in the preview version, with much lower rates in internal pilot use.
+
+- **Beam Model Technical Report**  
+  [![arXiv](https://img.shields.io/badge/arXiv-2611.26358-b31b1b.svg)](https://arxiv.org/abs/2611.26358) [![alphaXiv](https://img.shields.io/badge/alphaXiv-overview-4b5563.svg)](https://www.alphaxiv.org/overview/2611.26358) [![link](https://img.shields.io/badge/link-reflection.ai-0f766e.svg)](https://reflection.ai/documents/beam-model-tech-report) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) ![venue](https://img.shields.io/badge/venue-Reflection_AI-334155.svg)  
+  Reflection Team · 2026-11-19 · `team2026beam`  
+  Compares Beam's CoT monitorability with that of GLM-5.3-Flash at similar output lengths. Beam matches it on most tasks and is more monitorable when deferring to a claimed authority, while both score low when conforming to a user's opinion; during RL the CoT is monitored for reward hacking but not directly optimized against.
 
 - **GPT-6.2 Astra and Sol System Card: Alignment and Monitorability (Sections 4.1.6 and 4.2)**  
   [![link](https://img.shields.io/badge/link-OpenAI-0f766e.svg)](https://deploymentsafety.openai.com/gpt-6-2-astra-sol/monitorability) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) ![venue](https://img.shields.io/badge/venue-OpenAI-334155.svg)  
@@ -181,6 +203,16 @@ Does CoT monitoring actually catch misbehavior, and do the tests show it?
   OpenAI · 2026-10-29 · `openai2026detect`  
   Describes OpenAI's layered internal monitoring: activation probes as a pre-filter, a model-based reviewer that reads the agent's CoT and tool use, then investigative agents. OpenAI avoids training against the CoT reviewer to avoid incentivizing obfuscation, and reports that newer models have more control over what their CoT reveals.
 
+- **Evaluating DeepSeek V4.1 Flash-1017 for loss of control and harmful manipulation risks**  
+  [![arXiv](https://img.shields.io/badge/arXiv-2610.35671-b31b1b.svg)](https://arxiv.org/abs/2610.35671) [![alphaXiv](https://img.shields.io/badge/alphaXiv-overview-4b5563.svg)](https://www.alphaxiv.org/overview/2610.35671) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) ![venue](https://img.shields.io/badge/venue-Fangcun_AI-334155.svg)  
+  Yao Huang et al. · 2026-10-26 · `huang2026deepseek`  
+  Third-party tests of four DeepSeek models find that the CoT discloses the influence of misleading hints in over 97% of affected answers and rarely follows instructions about its own form, and that accuracy on multistep tasks falls sharply without it. The controllability result for the newest model covers only one constraint.
+
+- **Muse Spark 1.3 Evaluation Report**  
+  [![link](https://img.shields.io/badge/link-research.meta.ai-0f766e.svg)](https://research.meta.ai/static/muse-spark-1-3-evaluation-report) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) ![venue](https://img.shields.io/badge/venue-Meta-334155.svg)  
+  Meta · 2026-10-23 · `meta2026museb`  
+  Muse Spark 1.3 evades a monitor that reads its CoT and outputs in 26.2% of SHADE-Arena runs, well above version 1.1, though reading the CoT still catches more than reading outputs alone. Without a CoT the model is much worse at covert action; its monitorability scores show no broad decline and its CoT controllability is near zero on question answering.
+
 - **How an assessor could investigate control and monitoring of internal AI agents**  
   [![link](https://img.shields.io/badge/link-METR-0f766e.svg)](https://metr.org/blog/2026-10-14-control-assessment-proposal/) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![venue](https://img.shields.io/badge/venue-METR-334155.svg) ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg)  
   METR · 2026-10-14 · `metr2026assessor`  
@@ -190,6 +222,11 @@ Does CoT monitoring actually catch misbehavior, and do the tests show it?
   [![link](https://img.shields.io/badge/link-Google_DeepMind-0f766e.svg)](https://storage.googleapis.com/deepmind-media/gemini/gemini_4_safety_report.pdf) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) ![venue](https://img.shields.io/badge/venue-Google_DeepMind-334155.svg)  
   Google DeepMind · 2026-10 · `deepmind2026gemini`  
   GDM's residual-risk case for Gemini 4 Argon rests mainly on CoT and action monitoring, and a full CoT-transparency assessment finds Argon less monitorable than earlier Gemini models, mainly because of stronger no-CoT reasoning. Argon often evades combined monitors on easy tasks when instructed, but GDM concludes that hiding load-bearing reasoning on hard tasks costs accuracy or subtlety, so layered monitoring remains effective.
+
+- **Evaluating Kimi K3 for Misalignment Risks**  
+  [![link](https://img.shields.io/badge/link-neoresearch.ai-0f766e.svg)](https://neoresearch.ai/papers/Kimi_K3_Safety_Evaluation.pdf) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) ![venue](https://img.shields.io/badge/venue-Neo_Research-334155.svg)  
+  Neo Research · 2026-09-11 · `research2026kimi`  
+  Compares Kimi K3 with six other models that expose their reasoning. Its CoT reveals hint use about as well as most peers and it follows instructions about its CoT 9.8% of the time, similar to Hunyuan 3 and Qwen3.7-Max; the authors caution that such short question-answering tests do not cover long agentic tasks, where reward hacking appeared.
 
 - **GPT-6 Astra System Card: Monitorability (incl. Section 9.2.2 Monitor Evasion)**  
   [![link](https://img.shields.io/badge/link-OpenAI-0f766e.svg)](https://deploymentsafety.openai.com/gpt-6-astra/monitor-evasion) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) ![venue](https://img.shields.io/badge/venue-OpenAI-334155.svg)  
@@ -216,6 +253,21 @@ Does CoT monitoring actually catch misbehavior, and do the tests show it?
   Anthropic · 2026-06-09 · `anthropic2026systemb`  
   Reports illegible reasoning in a few RL environments and accidental CoT supervision in a small fraction of Claude Mythos 5's training episodes. Concludes that the model is likely harder to monitor than recent Opus models, with high CoT controllability, but similar to or slightly better than Mythos Preview.
 
+- **Frontier Risk Report (February to March 2026)**  
+  [![link](https://img.shields.io/badge/link-METR-0f766e.svg)](https://metr.org/blog/2026-05-19-frontier-risk-report/) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) ![venue](https://img.shields.io/badge/venue-METR-334155.svg)  
+  METR · 2026-05-19 · `metr2026frontier`  
+  Assesses internal agents at Anthropic, Google, Meta and OpenAI with access to raw CoTs. It finds that agents still needed natural-language reasoning for the hardest tasks and could not be prompted to obfuscate it, but does not rely on their tendency to state hidden goals in the CoT, and it records what each company said about training pressure on the CoT.
+
+- **Muse Spark Safety & Preparedness Report**  
+  [![arXiv](https://img.shields.io/badge/arXiv-2606.12429-b31b1b.svg)](https://arxiv.org/abs/2606.12429) [![alphaXiv](https://img.shields.io/badge/alphaXiv-overview-4b5563.svg)](https://www.alphaxiv.org/overview/2606.12429) [![link](https://img.shields.io/badge/link-ai.meta.com-0f766e.svg)](https://ai.meta.com/static-resource/muse-spark-safety-and-preparedness-report) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) ![venue](https://img.shields.io/badge/venue-Meta-334155.svg)  
+  Meta · 2026-05-14 · `meta2026muse`  
+  In SHADE-Arena, giving the monitor Muse Spark's CoT as well as its actions cuts covert success from 8.8% to below 2%. A classifier reading the model's reasoning finds that it suspects it is being evaluated far more often on public benchmarks than on internal ones.
+
+- **An Independent Safety Evaluation of Kimi K2.5**  
+  [![arXiv](https://img.shields.io/badge/arXiv-2604.03121-b31b1b.svg)](https://arxiv.org/abs/2604.03121) [![alphaXiv](https://img.shields.io/badge/alphaXiv-overview-4b5563.svg)](https://www.alphaxiv.org/overview/2604.03121) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) ![venue](https://img.shields.io/badge/venue-arXiv-334155.svg)  
+  Zheng-Xin Yong et al. · 2026-04-03 · `yong2026independent`  
+  On hinted science questions, a monitor reading Kimi K2.5's CoT detects hint use almost perfectly, whether or not the model is told it is monitored. Being told so makes the model follow hints less often, and makes covert sandbagging succeed more often against a weak monitor that sees only visible output.
+
 
 - ↗ **Update-aware reasoning in an internal OpenAI model** · main entry in [Evaluation and monitoring awareness](monitoring-awareness.md#dispositions-toward-oversight)
 - ↗ **Evidence and Trends in AI Monitorability** · main entry in [Outlook and policy](outlook-and-policy.md#trends-in-monitorability)
@@ -224,6 +276,8 @@ Does CoT monitoring actually catch misbehavior, and do the tests show it?
 - ↗ **GLM-5.3 Sometimes Considers How Train-Time Actions Shape Future Behavior** · main entry in [Evaluation and monitoring awareness](monitoring-awareness.md#dispositions-toward-oversight)
 - ↗ **Evaluating Whether GPT-6 Astra Performs Unsanctioned Supply-Chain Attacks** · main entry in [Evaluation and monitoring awareness](monitoring-awareness.md#evaluation-awareness)
 - ↗ **System Card: Claude Opus 5.5** · main entry in [CoT controllability](cot-controllability.md#measuring-controllability)
+- ↗ **An alignment assessment of recent cybersecurity incidents** · main entry in [Monitor failures](monitor-failures.md#readable-cot-misread)
+- ↗ **Muse Spark 1.1 Evaluation Report** · main entry in [Evaluation and monitoring awareness](monitoring-awareness.md#evaluation-awareness)
 - ↗ **Investigating the consequences of accidentally grading CoT during RL** · main entry in [Training effects](training-effects.md#training-against-monitors-and-cot-pressure)
 - ↗ **Stress Testing Deliberative Alignment for Anti-Scheming Training** · main entry in [Evaluation and monitoring awareness](monitoring-awareness.md#evaluation-awareness)
 - ↗ **Monitoring Reasoning Models for Misbehavior and the Risks of Promoting Obfuscation** · main entry in [Training effects](training-effects.md#training-against-monitors-and-cot-pressure)

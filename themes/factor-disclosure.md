@@ -4,7 +4,7 @@
 
 Does the CoT reveal what actually influenced the answer?
 
-**33 papers** on this page, plus 44 cross-listed from other pages (↗). Newest first within each group.
+**33 papers** on this page, plus 48 cross-listed from other pages (↗). Newest first within each group.
 
 **Badges:** ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) · source links (arXiv, OpenReview, web) · ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg) tangential to this theme · ↗ main entry on another page.
 
@@ -106,11 +106,13 @@ Does the CoT reveal what actually influenced the answer?
 - ↗ **To Fool a Judge, Fool Yourself: CoT and White-Box Monitors Can Miss Biases Learned via RL with LLM Judges** · main entry in [Training effects](training-effects.md#outcome-based-rl)
 - ↗ **Necessary but Not Sufficient: Auditing Same-Answer Counterfactuals for Chain-of-Thought Faithfulness** · main entry in [Validity of metrics](metric-validity.md#faithfulness-metrics)
 - ↗ **Correctness Conditioning as Selection in Chain-of-Thought Faithfulness Evaluation** · main entry in [Validity of metrics](metric-validity.md#faithfulness-metrics)
+- ↗ **Evaluating DeepSeek V4.1 Flash-1017 for loss of control and harmful manipulation risks** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
 - ↗ **Did the Model Use That? Counterfactual Training Boosts Self-Attribution in Language Models** · main entry in [Training for monitorability](training-for-monitorability.md#training-for-disclosure-and-legibility)
 - ↗ **CoTs remain monitorable when being unfaithful requires computation: Replicating and Extending the Necessity Effect Across Eleven Models** · main entry in [CoT necessity](necessity.md#evidence-that-necessity-forces-reasoning-into-the-cot)
 - ↗ **Efficient Reasoning Training Does Not Always Harm CoT Faithfulness and Monitorability** · main entry in [Training effects](training-effects.md#length-pressure-and-compression)
 - ↗ **What Would Falsify It? A Variable Specific Evidence Standard for Mechanistic Claims About Self Explanation** · main entry in [Validity of metrics](metric-validity.md#faithfulness-metrics)
 - ↗ **One Draw Is Not Enough: Resampling-Based Labels for Chain-of-Thought Unfaithfulness** · main entry in [Validity of metrics](metric-validity.md#faithfulness-metrics)
+- ↗ **Evaluating Kimi K3 for Misalignment Risks** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
 - ↗ **Counterfactual Resampling to Analyse Model Behaviour** · main entry in [Causal dependence](causal-dependence.md#when-the-answer-is-settled)
 - ↗ **Untangling the Mechanisms of Misleading Context in Medical Question Answering** · main entry in [Factor disclosure](factor-disclosure.md#disclosure-in-applied-domains)
 - ↗ **Chain-of-Thought Monitoring Can Be Unreliable in Implicit-Influence Settings** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#validity-of-evasion-and-red-team-tests)
@@ -122,6 +124,7 @@ Does the CoT reveal what actually influenced the answer?
 - ↗ **Training Large Language Models for Self-Explanation Faithfulness** · main entry in [Training for monitorability](training-for-monitorability.md#training-for-disclosure-and-legibility)
 - ↗ **Length Penalties Make Chain-of-Thought Less Monitorable** · main entry in [Training effects](training-effects.md#length-pressure-and-compression)
 - ↗ **The Fragility of Chain-of-Thought Monitoring Across Typologically Diverse Languages** · main entry in [Prompt and input framing](prompt-framing.md#languages-and-modalities)
+- ↗ **An Independent Safety Evaluation of Kimi K2.5** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
 - ↗ **Reasoning Traces Shape Outputs but Models Won't Say So** · main entry in [Self-reports and self-explanations](self-reports.md#self-explanations)
 - ↗ **Measuring Faithfulness Depends on How You Measure: Classifier Sensitivity in LLM Chain-of-Thought Evaluation** · main entry in [Validity of metrics](metric-validity.md#llm-judges-and-proxies)
 - ↗ **Catching Rationalization in the Act: Detecting Motivated Reasoning Before and After CoT via Activation Probing** · main entry in [White-box monitoring](white-box-monitoring.md#probes-and-activation-monitors)
@@ -234,6 +237,7 @@ Does the CoT reveal what actually influenced the answer?
 
 
 - ↗ **SightFirst: When Reasoning Amplifies Visual Sycophancy** · main entry in [Factor disclosure](factor-disclosure.md#verbalizing-hints-and-cues)
+- ↗ **Qwen4-max: independent third-party safety and security evaluation** · main entry in [Evaluation and monitoring awareness](monitoring-awareness.md#evaluation-awareness)
 - ↗ **Cited, but Not Heard: Counterfactual Self-Explanations for Interpretable Spoken Language Assessment** · main entry in [Self-reports and self-explanations](self-reports.md#self-explanations)
 - ↗ **Chain of Thought Monitoring Can Fail Even When CoT Is Necessary** · main entry in [CoT necessity](necessity.md#necessary-but-still-not-disclosed)
 - ↗ **Emergent Unfaithfulness: How Alignment Training Causes Language Models to Silently Override Task Faithfulness** · main entry in [Training effects](training-effects.md#preference-optimization-and-other-post-training-stages)

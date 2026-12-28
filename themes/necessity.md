@@ -4,7 +4,7 @@
 
 When does a task force reasoning into the CoT, and does that make it monitorable?
 
-**7 papers** on this page, plus 8 cross-listed from other pages (↗). Newest first within each group.
+**7 papers** on this page, plus 10 cross-listed from other pages (↗). Newest first within each group.
 
 **Badges:** ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) · source links (arXiv, OpenReview, web) · ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg) tangential to this theme · ↗ main entry on another page.
 
@@ -37,7 +37,9 @@ When does a task force reasoning into the CoT, and does that make it monitorable
   Distinguishes CoT-as-rationalization from CoT-as-computation and shows that making the bad behavior hard enough to require reasoning forces it into the CoT, where monitors catch it. Models learn to hide their intent only with substantial help, such as human-written evasion strategies or optimization against the monitor.
 
 
+- ↗ **Muse Spark Open Evaluation Report** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
 - ↗ **Does Chain-of-Thought Reliance Follow a Scaling Law? Larger Models Follow Their Steps More, Independent of Post-Training** · main entry in [Causal dependence](causal-dependence.md#how-much-the-answer-depends-on-the-cot)
+- ↗ **Muse Spark 1.3 Evaluation Report** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
 - ↗ **Computation, Not Memory: Chain-of-Thought and State Tracking in LLM Agents** · main entry in [Causal dependence](causal-dependence.md#how-much-the-answer-depends-on-the-cot)
 - ↗ **Hidden Reasoning Must Leak, but Need Not Be Readable: Fundamental Opportunities and Limits for Chain-of-Thought Monitoring** · main entry in [Reasoning outside the CoT](reasoning-outside-cot.md#theory-and-limits)
 - ↗ **From Decorative to Load-Bearing: Task Difficulty Shapes the Causal Role of Chain-of-Thought** · main entry in [Causal dependence](causal-dependence.md#how-much-the-answer-depends-on-the-cot)

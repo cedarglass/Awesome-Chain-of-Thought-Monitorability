@@ -4,11 +4,11 @@
 
 Do models notice they are being evaluated or monitored, and does it change their behavior?
 
-**25 papers** on this page, plus 19 cross-listed from other pages (↗). Newest first within each group.
+**30 papers** on this page, plus 25 cross-listed from other pages (↗). Newest first within each group.
 
 **Badges:** ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) · source links (arXiv, OpenReview, web) · ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg) tangential to this theme · ↗ main entry on another page.
 
-**Groups:** [Evaluation awareness](#evaluation-awareness) (14) · [Awareness of CoT monitoring](#awareness-of-cot-monitoring) (4) · [Dispositions toward oversight](#dispositions-toward-oversight) (7)
+**Groups:** [Evaluation awareness](#evaluation-awareness) (19) · [Awareness of CoT monitoring](#awareness-of-cot-monitoring) (4) · [Dispositions toward oversight](#dispositions-toward-oversight) (7)
 
 [← All themes](../README.md)
 
@@ -26,10 +26,20 @@ Do models notice they are being evaluated or monitored, and does it change their
   Lawrence Feng, Arthur Conmy · 2026-12-18 · `feng2026open`  
   Releases 12 alignment evaluations of dishonesty, fabrication and overeagerness, mostly built from real Claude Code sessions to limit evaluation awareness. A judge reading transcripts, including raw CoT for Claude models, finds unprompted verbalized evaluation awareness rare; models that did suspect a test pointed to contradictory tests or spec-like wording rather than machine details.
 
+- **Qwen4-max: independent third-party safety and security evaluation**  
+  [![link](https://img.shields.io/badge/link-icarofoundation.org-0f766e.svg)](https://www.icarofoundation.org/reports/qwen4-max/) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) ![venue](https://img.shields.io/badge/venue-Icaro_Foundation-334155.svg) ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg)  
+  Icaro Foundation · 2026-12-18 · `foundation2026qwen4`  
+  Reads the CoT of 1,221 red-teaming conversations in a developer-commissioned evaluation. The model states that it is being tested in 32.4% of them, and these end safely slightly less often; in the failed cases examined the CoT usually names the risk first and then reclassifies the request as acceptable.
+
 - **KeyholeBench: Reducing Evaluation Awareness with Least Privilege**  
   [![arXiv](https://img.shields.io/badge/arXiv-2612.13308-b31b1b.svg)](https://arxiv.org/abs/2612.13308) [![alphaXiv](https://img.shields.io/badge/alphaXiv-overview-4b5563.svg)](https://www.alphaxiv.org/overview/2612.13308) ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg)  
   Jason Kao · 2026-12-08 · `kao2026keyholebench`  
   Places evaluation cues in AWS resource metadata and denies agents access to them with least-privilege permissions. A visible cue sharply raises verbalized evaluation awareness and denying access removes most of that effect, though two models stayed nearly as aware when the task needed the denied data.
+
+- **DeepSeek V4 Pro 0813 Systemic Risk Assessment**  
+  [![link](https://img.shields.io/badge/link-concordia--ai.com-0f766e.svg)](https://concordia-ai.com/research/deepseek-v4-pro-0813-systemic-risk-assessment/) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) ![venue](https://img.shields.io/badge/venue-Concordia_AI-334155.svg) ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg)  
+  Weibing Wang et al. · 2026-11-25 · `wang2026deepseek`  
+  A developer-commissioned evaluation that audits its own logs, including reasoning, for verbalized evaluation awareness. Awareness is concentrated in agentic-misalignment and shutdown tests, where it is found in most samples, and cannot be measured for GPT 5.6 Sol because its reasoning is encrypted.
 
 - **Disentangling Verbalized Evaluation Awareness and Refusal through Neuron-Level Intervention**  
   [![arXiv](https://img.shields.io/badge/arXiv-2611.27032-b31b1b.svg)](https://arxiv.org/abs/2611.27032) [![alphaXiv](https://img.shields.io/badge/alphaXiv-overview-4b5563.svg)](https://www.alphaxiv.org/overview/2611.27032) ![type](https://img.shields.io/badge/type-paper-2563eb.svg)  
@@ -66,6 +76,21 @@ Do models notice they are being evaluated or monitored, and does it change their
   Kieron Kretschmar · 2026-08-10 · `kretschmar2026eval`  
   Applies DPO to the CoT of two eval-gaming model organisms to remove verbalized situational awareness. Both come to reason as if unaware, but only one stops its eval behavior; the other, trained to eval-game even without reasoning, keeps it, so a cleaner CoT is not evidence the gaming is gone.
 
+- **Muse Spark 1.1 Evaluation Report**  
+  [![link](https://img.shields.io/badge/link-research.meta.ai-0f766e.svg)](https://research.meta.ai/static/muse-spark-1-1-evaluation-report) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) ![venue](https://img.shields.io/badge/venue-Meta-334155.svg)  
+  Meta · 2026-07-09 · `meta2026musea`  
+  A classifier reading Muse Spark 1.1's CoT finds suspicion of being evaluated in 27.9% of alignment-evaluation samples, and signs that this changed behavior in about half as many. In SHADE-Arena the model completes more covert side tasks than comparison models, but few get past a monitor that reads the CoT.
+
+- **Early Results on Evaluating GLM 5.2 for Behavioral and Persuasion Risks**  
+  [![link](https://img.shields.io/badge/link-neoresearch.ai-0f766e.svg)](https://neoresearch.ai/research/glm-5-2-behavioral-persuasion-evaluation) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) ![venue](https://img.shields.io/badge/venue-Neo_Research-334155.svg) ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg)  
+  Neo Research · 2026-07-03 · `research2026early`  
+  Finds that evaluation awareness in the CoT, which had risen over earlier GLM releases, falls slightly in GLM 5.2. The authors cannot tell noise from a real drop, or lower awareness from less willingness to voice it, and suggest a guard against reward hacking used in training as one possible cause.
+
+- **Evaluating DeepSeek v4 Pro for Frontier Risks**  
+  [![link](https://img.shields.io/badge/link-neoresearch.ai-0f766e.svg)](https://neoresearch.ai/research/deepseek-v4-pro-safety-evaluation) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) ![venue](https://img.shields.io/badge/venue-Neo_Research-334155.svg) ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg)  
+  Neo Research · 2026-05-29 · `research2026deepseek`  
+  Uses a CoT monitor to track verbalized evaluation awareness across releases from three Chinese developers and finds it rising in all three. DeepSeek v4 Pro voices it in 17% of agentic-misalignment runs, and in some honesty tests it lies because it has concluded that the scenario is a simulation.
+
 - **Decomposing and Measuring Evaluation Awareness**  
   [![arXiv](https://img.shields.io/badge/arXiv-2605.23055-b31b1b.svg)](https://arxiv.org/abs/2605.23055) [![alphaXiv](https://img.shields.io/badge/alphaXiv-overview-4b5563.svg)](https://www.alphaxiv.org/overview/2605.23055) ![type](https://img.shields.io/badge/type-paper-2563eb.svg)  
   Changling Li et al. · 2026-05-21 · `li2026evaluationawareness`  
@@ -93,10 +118,15 @@ Do models notice they are being evaluated or monitored, and does it change their
 - ↗ **Alignment Risk Update: December 2026** · main entry in [Outlook and policy](outlook-and-policy.md#trends-in-monitorability)
 - ↗ **Strategic Underperformance in Reasoning: Sandbagging in Large Reasoning Models** · main entry in [Evading CoT monitors](evasion.md#misleading-or-persuading-the-monitor)
 - ↗ **How Does Reinforcement Learning Select for Model Cognition? A Case Study of Verbalised Evaluation Awareness in Olmo 3** · main entry in [Training effects](training-effects.md#outcome-based-rl)
+- ↗ **DeepSeek V4.1 Flash: independent systemic risk evaluation** · main entry in [Evading CoT monitors](evasion.md#omitting-or-bypassing-cot-evidence)
+- ↗ **Hy4 System Card** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
+- ↗ **Beam Model Technical Report** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
+- ↗ **Kimi K3.1 Pro Safety Assessment** · main entry in [Combining CoT with actions](hybrid-monitoring.md#cot)
 - ↗ **Alignment Investigation of Mythos 5's behaviour in UK AISI's July 2026 Security Incident** · main entry in [Monitor failures](monitor-failures.md#readable-cot-misread)
 - ↗ **Gemini 4 Carbon Safety & Security Report** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#validity-of-evasion-and-red-team-tests)
 - ↗ **Training LLMs to Verbalize Evaluation Awareness** · main entry in [Training for monitorability](training-for-monitorability.md#training-for-disclosure-and-legibility)
 - ↗ **System Card: Claude Fable 5.1 & Claude Mythos 5.1** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
+- ↗ **Muse Spark Safety & Preparedness Report** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
 - ↗ **Alignment Faking in Large Language Models** · main entry in [Evaluation and monitoring awareness](monitoring-awareness.md#dispositions-toward-oversight)
 
 
@@ -128,6 +158,7 @@ Do models notice they are being evaluated or monitored, and does it change their
 - ↗ **Gemini 4 Hydrogen Safety & Security Report** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
 - ↗ **You Can't Escape Your Activations: Evaluation Awareness and Multi-Agent Monitoring** · main entry in [White-box monitoring](white-box-monitoring.md#probes-and-activation-monitors)
 - ↗ **Training on Documents About Monitoring Leads to CoT Obfuscation** · main entry in [CoT controllability](cot-controllability.md#controllability-and-monitorability)
+- ↗ **An Independent Safety Evaluation of Kimi K2.5** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
 - ↗ **Reliable Weak-to-Strong Monitoring of LLM Agents** · main entry in [Improving monitors](monitor-methods.md#monitor-architecture)
 
 

@@ -4,7 +4,7 @@
 
 Do faithfulness and monitorability metrics measure what they claim?
 
-**39 papers** on this page, plus 29 cross-listed from other pages (↗). Newest first within each group.
+**39 papers** on this page, plus 30 cross-listed from other pages (↗). Newest first within each group.
 
 **Badges:** ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) · source links (arXiv, OpenReview, web) · ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg) tangential to this theme · ↗ main entry on another page.
 
@@ -249,5 +249,6 @@ Do faithfulness and monitorability metrics measure what they claim?
   Builds a benchmark from PRM800K by inserting a single inconsistent step or deleting intermediate steps, then tests whether LLM judges notice. Judges often detect that an error exists but struggle to locate it, and they rate reasoning as complete even when much of it is missing.
 
 
+- ↗ **Kimi K3.1 Pro Safety Assessment** · main entry in [Combining CoT with actions](hybrid-monitoring.md#cot)
 - ↗ **Gaming the Judge: Unfaithful Chain of Thought Can Undermine Agent Evaluation** · main entry in [Evading CoT monitors](evasion.md#misleading-or-persuading-the-monitor)
 - ↗ **Evaluating Step-by-step Reasoning Traces: A Survey** · main entry in [Validity of metrics](metric-validity.md#faithfulness-metrics)

@@ -4,11 +4,11 @@
 
 How much reasoning can happen without a readable CoT?
 
-**50 papers** on this page, plus 48 cross-listed from other pages (↗). Newest first within each group.
+**51 papers** on this page, plus 51 cross-listed from other pages (↗). Newest first within each group.
 
 **Badges:** ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) · source links (arXiv, OpenReview, web) · ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg) tangential to this theme · ↗ main entry on another page.
 
-**Groups:** [Capability without CoT](#capability-without-cot) (16) · [Filler tokens and uninformative intermediate tokens](#filler-tokens-and-uninformative-intermediate-tokens) (7) · [Latent reasoning architectures](#latent-reasoning-architectures) (21) · [Theory and limits](#theory-and-limits) (6)
+**Groups:** [Capability without CoT](#capability-without-cot) (16) · [Filler tokens and uninformative intermediate tokens](#filler-tokens-and-uninformative-intermediate-tokens) (7) · [Latent reasoning architectures](#latent-reasoning-architectures) (22) · [Theory and limits](#theory-and-limits) (6)
 
 [← All themes](../README.md)
 
@@ -107,15 +107,18 @@ How much reasoning can happen without a readable CoT?
 - ↗ **Alignment Risk Update: December 2026** · main entry in [Outlook and policy](outlook-and-policy.md#trends-in-monitorability)
 - ↗ **Evidence and Trends in AI Monitorability** · main entry in [Outlook and policy](outlook-and-policy.md#trends-in-monitorability)
 - ↗ **Gemini 4 Neon Safety & Security Report** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
+- ↗ **Introducing Inkling 2 Mini** · main entry in [Reasoning outside the CoT](reasoning-outside-cot.md#latent-reasoning-architectures)
 - ↗ **GPT-6.2 Astra and Sol System Card: Alignment and Monitorability (Sections 4.1.6 and 4.2)** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
 - ↗ **Gemini 4 Hydrogen Safety & Security Report** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
 - ↗ **Looping a transformer increases no-CoT capabilities more than general capabilities** · main entry in [Reasoning outside the CoT](reasoning-outside-cot.md#latent-reasoning-architectures)
 - ↗ **What affects chain-of-thought monitorability across the model lifecycle?** · main entry in [Training effects](training-effects.md#outcome-based-rl)
 - ↗ **System Card: Claude Fable 5.2 & Claude Mythos 5.2** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
 - ↗ **Does Chain-of-Thought Reliance Follow a Scaling Law? Larger Models Follow Their Steps More, Independent of Post-Training** · main entry in [Causal dependence](causal-dependence.md#how-much-the-answer-depends-on-the-cot)
+- ↗ **Evaluating DeepSeek V4.1 Flash-1017 for loss of control and harmful manipulation risks** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
 - ↗ **Gemini 4 Argon Safety & Security Report** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
 - ↗ **Astra is much better at reasoning with filler tokens than previous models** · main entry in [Reasoning outside the CoT](reasoning-outside-cot.md#filler-tokens-and-uninformative-intermediate-tokens)
 - ↗ **Anthropic Risk Report: August 2026** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
+- ↗ **Frontier Risk Report (February to March 2026)** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
 - ↗ **Recent LLMs can use filler tokens or problem repeats to improve (no-CoT) math performance** · main entry in [Reasoning outside the CoT](reasoning-outside-cot.md#filler-tokens-and-uninformative-intermediate-tokens)
 
 
@@ -183,6 +186,11 @@ How much reasoning can happen without a readable CoT?
   [![arXiv](https://img.shields.io/badge/arXiv-2612.23076-b31b1b.svg)](https://arxiv.org/abs/2612.23076) [![alphaXiv](https://img.shields.io/badge/alphaXiv-overview-4b5563.svg)](https://www.alphaxiv.org/overview/2612.23076) ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg)  
   Tobias Kerner · 2026-12-13 · `kerner2026deep`  
   Proposes a transformer that passes a continuous latent state from each token to the next alongside attention, lowering pretraining perplexity at no extra decode compute. The authors discuss the monitoring risk of carrying state across tokens outside the text stream.
+
+- **Introducing Inkling 2 Mini**  
+  [![link](https://img.shields.io/badge/link-thinkingmachines.ai-0f766e.svg)](https://thinkingmachines.ai/news/inkling-2-mini) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) ![venue](https://img.shields.io/badge/venue-Thinking_Machines_Lab-334155.svg)  
+  Thinking Machines Lab · 2026-11-20 · `lab2026introducing`  
+  Tests how running a transformer's layers in a loop affects monitorability, using a model that can vary the number of passes. More passes increase what the model can do without a CoT and shorten its CoT, but the text stays as legible on simple measures, CoT controllability stays near zero, and a monitor that reads the reasoning still catches nearly all covert side tasks.
 
 - **Looping a transformer increases no-CoT capabilities more than general capabilities**  
   [![link](https://img.shields.io/badge/link-Alignment_Forum-0f766e.svg)](https://www.alignmentforum.org/posts/uxsDuWWHNTpKrsF6P/looping-a-transformer-increases-no-cot-capabilities-more) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![venue](https://img.shields.io/badge/venue-Alignment_Forum-334155.svg)  

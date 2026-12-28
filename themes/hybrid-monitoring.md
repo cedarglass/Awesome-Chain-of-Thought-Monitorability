@@ -4,17 +4,22 @@
 
 What does reading the CoT add over watching actions and outputs?
 
-**4 papers** on this page, plus 26 cross-listed from other pages (↗). Newest first within each group.
+**5 papers** on this page, plus 30 cross-listed from other pages (↗). Newest first within each group.
 
 **Badges:** ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) · source links (arXiv, OpenReview, web) · ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg) tangential to this theme · ↗ main entry on another page.
 
-**Groups:** [CoT](#cot) (4)
+**Groups:** [CoT](#cot) (5)
 
 [← All themes](../README.md)
 
 ---
 
 ## CoT
+
+- **Kimi K3.1 Pro Safety Assessment**  
+  [![link](https://img.shields.io/badge/link-preferencemodel.com-0f766e.svg)](https://preferencemodel.com/blog/kimi-k3-1-pro-safety-assessment) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) ![venue](https://img.shields.io/badge/venue-Preference_Model-334155.svg)  
+  Preference Model · 2026-11-17 · `model2026kimi`  
+  Finds that Kimi K3.1 Pro's reasoning often identifies a problem, such as a cheat or a planted instruction, that its final reply leaves out. It follows instructions about its own CoT only 1.2% of the time, and the original SHADE-Arena judge misses most of its covert bank transfers, which a panel of newer judges mostly flags.
 
 - **Reasoning-Token Spikes Under Prompted Untruthful Responses in Large Language Models**  
   [![arXiv](https://img.shields.io/badge/arXiv-2610.10405-b31b1b.svg)](https://arxiv.org/abs/2610.10405) [![alphaXiv](https://img.shields.io/badge/alphaXiv-overview-4b5563.svg)](https://www.alphaxiv.org/overview/2610.10405) ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg)  
@@ -42,22 +47,26 @@ What does reading the CoT add over watching actions and outputs?
 - ↗ **GPT-Ada: Addendum to the GPT-6.3 Astra System Card (Monitorability, Section 4.2)** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
 - ↗ **GPT-6.3 Astra System Card: Alignment and Monitorability (Sections 4.1.3 and 4.2)** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
 - ↗ **Alignment Risk Update: December 2026** · main entry in [Outlook and policy](outlook-and-policy.md#trends-in-monitorability)
+- ↗ **Muse Spark Open Evaluation Report** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
 - ↗ **TraceWitness: Evidence-Grounded Evaluation of Chain-of-Thought Reconstructions** · main entry in [Benchmarks and testbeds](benchmarks.md#monitorability-and-faithfulness-benchmarks)
 - ↗ **Technical primer: The monitorability of frontier AI systems** · main entry in [Outlook and policy](outlook-and-policy.md#positions-and-research-agendas)
 - ↗ **Internalizing Goodhart's Law: Reinforcement Learning Can Change a Model's Judgment Standard and Blind Deception Probes** · main entry in [Training effects](training-effects.md#outcome-based-rl)
 - ↗ **Monitoring Untrusted Cyber-Offense Agents: A Control Evaluation on Real-Vulnerability Reproduction Tasks** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#validity-of-evasion-and-red-team-tests)
 - ↗ **GPT-6.2 Astra and Sol System Card: Alignment and Monitorability (Sections 4.1.6 and 4.2)** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
 - ↗ **How we detect frontier model misalignment** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
+- ↗ **Muse Spark 1.3 Evaluation Report** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
 - ↗ **RSI Control: Can AI Models Perform Covert Sabotage in the Self-Improvement Process?** · main entry in [Benchmarks and testbeds](benchmarks.md#sabotage-and-control-settings)
 - ↗ **Review of the "Misalignment in high-stakes settings" section in Anthropic's Risk Report (August 2026)** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#validity-of-evasion-and-red-team-tests)
 - ↗ **Deception by Omission: Language Models Knowingly Hide Their Mistakes** · main entry in [Self-reports and self-explanations](self-reports.md#introspection-and-elicited-reports)
 - ↗ **Control-Token Injection Suppresses Chain-of-Thought and Defeats Reasoning-Based Oversight in Tool-Using Agents** · main entry in [Evading CoT monitors](evasion.md#omitting-or-bypassing-cot-evidence)
+- ↗ **An alignment assessment of recent cybersecurity incidents** · main entry in [Monitor failures](monitor-failures.md#readable-cot-misread)
 - ↗ **SchemeArena: Factorized Stress Testing of Scheming in LLM Agents** · main entry in [Benchmarks and testbeds](benchmarks.md#sabotage-and-control-settings)
 - ↗ **GPT-6 Astra System Card: Monitorability (incl. Section 9.2.2 Monitor Evasion)** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
 - ↗ **Untangling the Mechanisms of Misleading Context in Medical Question Answering** · main entry in [Factor disclosure](factor-disclosure.md#disclosure-in-applied-domains)
 - ↗ **Brief independent investigation of agents' behavior, reasoning and collaboration in the OpenAI / Hugging Face hacking incident** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
 - ↗ **Offline Scores Overestimate Online Oversight: Timely Interception of LLM Agents with Causal-Cone Monitoring** · main entry in [Validity of metrics](metric-validity.md#monitorability-metrics)
 - ↗ **A False Average: Pooled CoT-Monitor Accuracy Conceals a Reasoning-Dependent Fragility** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#isolating-what-the-cot-contributes)
+- ↗ **Muse Spark Safety & Preparedness Report** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
 - ↗ **How does information access affect LLM monitors' ability to detect sabotage?** · main entry in [Improving monitors](monitor-methods.md#inference-procedures-context-rewriting-compute-querying)
 - ↗ **Monitoring Monitorability** · main entry in [Benchmarks and testbeds](benchmarks.md#monitorability-and-faithfulness-benchmarks)
 - ↗ **Training fails to elicit subtle reasoning in current language models** · main entry in [Evading CoT monitors](evasion.md#misleading-or-persuading-the-monitor)

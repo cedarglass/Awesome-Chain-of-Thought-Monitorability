@@ -4,7 +4,7 @@
 
 Can internal activations reveal what the CoT does not?
 
-**26 papers** on this page, plus 53 cross-listed from other pages (↗). Newest first within each group.
+**26 papers** on this page, plus 54 cross-listed from other pages (↗). Newest first within each group.
 
 **Badges:** ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) · source links (arXiv, OpenReview, web) · ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg) tangential to this theme · ↗ main entry on another page.
 
@@ -196,6 +196,7 @@ Can internal activations reveal what the CoT does not?
 - ↗ **Interpreting Model Reasoning through Behavioral Counterfactuals** · main entry in [Factor disclosure](factor-disclosure.md#checking-the-cot-against-internal-evidence)
 - ↗ **Does Latent Chain-of-Thought Actually Reason? A Single, Unifying Taxonomy for Latent Reasoning** · main entry in [Reasoning outside the CoT](reasoning-outside-cot.md#latent-reasoning-architectures)
 - ↗ **When Steering Fails in Latent Reasoning: A Latent-to-Language Transition Gap** · main entry in [Reasoning outside the CoT](reasoning-outside-cot.md#latent-reasoning-architectures)
+- ↗ **An alignment assessment of recent cybersecurity incidents** · main entry in [Monitor failures](monitor-failures.md#readable-cot-misread)
 - ↗ **Detecting Hidden Chain-of-Thought in Large Language Models with Linguistic, Behavioral, and Mechanistic Indicators** · main entry in [Reasoning outside the CoT](reasoning-outside-cot.md#capability-without-cot)
 - ↗ **Does DiffusionGemma do latent reasoning?** · main entry in [Reasoning outside the CoT](reasoning-outside-cot.md#latent-reasoning-architectures)
 - ↗ **Does Out-of-Sight Equal Out-of-Mind in CoT Monitorability?** · main entry in [Reasoning outside the CoT](reasoning-outside-cot.md#latent-reasoning-architectures)
