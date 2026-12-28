@@ -4,7 +4,7 @@
 
 Can training make the CoT more faithful or more useful to a monitor?
 
-**29 papers** on this page, plus 18 cross-listed from other pages (↗). Newest first within each group.
+**29 papers** on this page, plus 19 cross-listed from other pages (↗). Newest first within each group.
 
 **Badges:** ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) · source links (arXiv, OpenReview, web) · ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg) tangential to this theme · ↗ main entry on another page.
 
@@ -166,6 +166,7 @@ Can training make the CoT more faithful or more useful to a monitor?
   Trains a coding model against a deception probe in an environment where it naturally learns to hardcode tests. The model either stays honest, shifts its activations so the probe stops firing, or writes text that justifies the hack; enough KL regularization and probe penalty yield honest policies.
 
 
+- ↗ **Beam Model Technical Report** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
 - ↗ **How we detect frontier model misalignment** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
 - ↗ **Aligned, Orthogonal or In-conflict: When can we safely optimize Chain-of-Thought?** · main entry in [Training effects](training-effects.md#training-against-monitors-and-cot-pressure)
 - ↗ **Output Supervision Can Obfuscate the Chain of Thought** · main entry in [Training effects](training-effects.md#training-against-monitors-and-cot-pressure)

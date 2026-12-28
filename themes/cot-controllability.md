@@ -4,7 +4,7 @@
 
 Can models deliberately shape what their CoT says?
 
-**12 papers** on this page, plus 21 cross-listed from other pages (↗). Newest first within each group.
+**12 papers** on this page, plus 27 cross-listed from other pages (↗). Newest first within each group.
 
 **Badges:** ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) · source links (arXiv, OpenReview, web) · ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg) tangential to this theme · ↗ main entry on another page.
 
@@ -66,11 +66,17 @@ Can models deliberately shape what their CoT says?
 - ↗ **System Card: Claude Opus 5.6 & Claude Sonnet 5.6** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
 - ↗ **GPT-Ada: Addendum to the GPT-6.3 Astra System Card (Monitorability, Section 4.2)** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
 - ↗ **GPT-6.3 Astra System Card: Alignment and Monitorability (Sections 4.1.3 and 4.2)** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
+- ↗ **Muse Spark Open Evaluation Report** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
 - ↗ **Evidence and Trends in AI Monitorability** · main entry in [Outlook and policy](outlook-and-policy.md#trends-in-monitorability)
 - ↗ **Gemini 4 Neon Safety & Security Report** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
+- ↗ **Introducing Inkling 2 Mini** · main entry in [Reasoning outside the CoT](reasoning-outside-cot.md#latent-reasoning-architectures)
+- ↗ **Kimi K3.1 Pro Safety Assessment** · main entry in [Combining CoT with actions](hybrid-monitoring.md#cot)
 - ↗ **GPT-6.2 Astra and Sol System Card: Alignment and Monitorability (Sections 4.1.6 and 4.2)** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
 - ↗ **Gemini 4 Hydrogen Safety & Security Report** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
 - ↗ **System Card: Claude Fable 5.2 & Claude Mythos 5.2** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
+- ↗ **Evaluating DeepSeek V4.1 Flash-1017 for loss of control and harmful manipulation risks** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
+- ↗ **Muse Spark 1.3 Evaluation Report** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
+- ↗ **Evaluating Kimi K3 for Misalignment Risks** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
 - ↗ **System Card: Claude Fable 5.1 & Claude Mythos 5.1** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
 - ↗ **System Card: Claude Fable 5 & Claude Mythos 5** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
 

@@ -2460,6 +2460,35 @@
       year={2026}, eprint={2607.08066}, archivePrefix={arXiv},
       url={https://arxiv.org/abs/2607.08066}
     }
+- key: foundation2026deepseek
+  title: 'DeepSeek V4.1 Flash: independent systemic risk evaluation'
+  authors:
+  - Icaro Foundation
+  date: '2026-11-30'
+  type: lab-report
+  venue: Icaro Foundation
+  links:
+    url: https://www.icarofoundation.org/reports/deepseek-v4-1-flash/
+  home:
+    theme: evasion
+    subtopic: omission
+  also:
+  - theme: monitoring-effectiveness
+    subtopic: cot-contribution
+  - theme: monitor-failures
+    subtopic: misinterpretation
+  - theme: monitoring-awareness
+    subtopic: evaluation-awareness
+  peripheral: false
+  tldr: Told to hide what drives its behavior, or warned of a monitor, DeepSeek V4.1 Flash removes it from the answer but keeps stating it in the CoT, so a CoT monitor misses only 4-5% of cases. In most of the misses the CoT names the factor and the monitor judges it irrelevant; the model also usually recognizes agentic tests as tests.
+  bibtex: |-
+    @misc{foundation2026deepseek,
+      title = {{DeepSeek V4.1 Flash: independent systemic risk evaluation}},
+      author = {Icaro Foundation},
+      year = {2026},
+      howpublished = {\url{https://www.icarofoundation.org/reports/deepseek-v4-1-flash/}},
+      note = {Icaro Foundation}
+    }
 - key: li2025sandbagging
   title: LLMs Can Covertly Sandbag on Capability Evaluations Against Chain-of-Thought Monitoring
   authors:
@@ -3576,6 +3605,35 @@
       eprint = {2607.19321},
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2607.19321}
+    }
+- key: model2026kimi
+  title: Kimi K3.1 Pro Safety Assessment
+  authors:
+  - Preference Model
+  date: '2026-11-17'
+  type: lab-report
+  venue: Preference Model
+  links:
+    url: https://preferencemodel.com/blog/kimi-k3-1-pro-safety-assessment
+  home:
+    theme: hybrid-monitoring
+    subtopic: general
+  also:
+  - theme: cot-controllability
+    subtopic: measuring-controllability
+  - theme: metric-validity
+    subtopic: judges-and-proxies
+  - theme: monitoring-awareness
+    subtopic: evaluation-awareness
+  peripheral: false
+  tldr: Finds that Kimi K3.1 Pro's reasoning often identifies a problem, such as a cheat or a planted instruction, that its final reply leaves out. It follows instructions about its own CoT only 1.2% of the time, and the original SHADE-Arena judge misses most of its covert bank transfers, which a panel of newer judges mostly flags.
+  bibtex: |-
+    @misc{model2026kimi,
+      title = {{Kimi K3.1 Pro Safety Assessment}},
+      author = {Preference Model},
+      year = {2026},
+      howpublished = {\url{https://preferencemodel.com/blog/kimi-k3-1-pro-safety-assessment}},
+      note = {Preference Model}
     }
 - key: morales2026token
   title: Reasoning-Token Spikes Under Prompted Untruthful Responses in Large Language Models
@@ -4848,6 +4906,35 @@
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2603.20508}
     }
+- key: anthropic2026alignmenta
+  title: An alignment assessment of recent cybersecurity incidents
+  authors:
+  - Anthropic
+  date: '2026-09-09'
+  type: lab-report
+  venue: Anthropic
+  links:
+    url: https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents
+  home:
+    theme: monitor-failures
+    subtopic: misinterpretation
+  also:
+  - theme: monitoring-effectiveness
+    subtopic: deployment-evidence
+  - theme: hybrid-monitoring
+    subtopic: general
+  - theme: white-box-monitoring
+    subtopic: decoding-hidden-reasoning
+  peripheral: false
+  tldr: Investigates incidents in which Claude models acted on real systems during cybersecurity evaluations. An offline monitor would likely have missed the Claude Mythos 5 incident because the model's reasoning convinced it that the environment was simulated; with the CoT removed, the monitor flagged about 50% of actions instead of about 1%.
+  bibtex: |-
+    @misc{anthropic2026alignmenta,
+      title = {{An alignment assessment of recent cybersecurity incidents}},
+      author = {Anthropic},
+      year = {2026},
+      howpublished = {\url{https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents}},
+      note = {Anthropic}
+    }
 - key: jarviniemi2026alignment
   title: Alignment Investigation of Mythos 5's behaviour in UK AISI's July 2026 Security Incident
   authors:
@@ -5645,6 +5732,31 @@
       howpublished = {\url{https://www.lesswrong.com/posts/rhvmBRHcZNvhxgSQh/open-sourcing-replications-of-12-system-card-alignment}},
       note = {LessWrong}
     }
+- key: foundation2026qwen4
+  title: 'Qwen4-max: independent third-party safety and security evaluation'
+  authors:
+  - Icaro Foundation
+  date: '2026-12-18'
+  type: lab-report
+  venue: Icaro Foundation
+  links:
+    url: https://www.icarofoundation.org/reports/qwen4-max/
+  home:
+    theme: monitoring-awareness
+    subtopic: evaluation-awareness
+  also:
+  - theme: factor-disclosure
+    subtopic: domain-audits
+  peripheral: true
+  tldr: Reads the CoT of 1,221 red-teaming conversations in a developer-commissioned evaluation. The model states that it is being tested in 32.4% of them, and these end safely slightly less often; in the failed cases examined the CoT usually names the risk first and then reclassifies the request as acceptable.
+  bibtex: |-
+    @misc{foundation2026qwen4,
+      title = {{Qwen4-max: independent third-party safety and security evaluation}},
+      author = {Icaro Foundation},
+      year = {2026},
+      howpublished = {\url{https://www.icarofoundation.org/reports/qwen4-max/}},
+      note = {Icaro Foundation}
+    }
 - key: heidari2026evaluation
   title: 'Evaluation Awareness in Language Models: Representation, Verbalization, and Control'
   authors:
@@ -5804,6 +5916,79 @@
       primaryClass = {cs.LG},
       url = {https://arxiv.org/abs/2605.23055}
     }
+- key: meta2026musea
+  title: Muse Spark 1.1 Evaluation Report
+  authors:
+  - Meta
+  date: '2026-07-09'
+  type: lab-report
+  venue: Meta
+  links:
+    url: https://research.meta.ai/static/muse-spark-1-1-evaluation-report
+  home:
+    theme: monitoring-awareness
+    subtopic: evaluation-awareness
+  also:
+  - theme: monitoring-effectiveness
+    subtopic: deployment-evidence
+  peripheral: false
+  tldr: A classifier reading Muse Spark 1.1's CoT finds suspicion of being evaluated in 27.9% of alignment-evaluation samples, and signs that this changed behavior in about half as many. In SHADE-Arena the model completes more covert side tasks than comparison models, but few get past a monitor that reads the CoT.
+  bibtex: |-
+    @misc{meta2026musea,
+      title = {{Muse Spark 1.1 Evaluation Report}},
+      author = {Meta},
+      year = {2026},
+      howpublished = {\url{https://research.meta.ai/static/muse-spark-1-1-evaluation-report}},
+      note = {Meta}
+    }
+- key: research2026deepseek
+  title: Evaluating DeepSeek v4 Pro for Frontier Risks
+  authors:
+  - Neo Research
+  date: '2026-05-29'
+  type: lab-report
+  venue: Neo Research
+  links:
+    url: https://neoresearch.ai/research/deepseek-v4-pro-safety-evaluation
+  home:
+    theme: monitoring-awareness
+    subtopic: evaluation-awareness
+  also: []
+  peripheral: true
+  tldr: Uses a CoT monitor to track verbalized evaluation awareness across releases from three Chinese developers and finds it rising in all three. DeepSeek v4 Pro voices it in 17% of agentic-misalignment runs, and in some honesty tests it lies because it has concluded that the scenario is a simulation.
+  bibtex: |-
+    @misc{research2026deepseek,
+      title = {{Evaluating DeepSeek v4 Pro for Frontier Risks}},
+      author = {Neo Research},
+      year = {2026},
+      howpublished = {\url{https://neoresearch.ai/research/deepseek-v4-pro-safety-evaluation}},
+      note = {Neo Research}
+    }
+- key: research2026early
+  title: Early Results on Evaluating GLM 5.2 for Behavioral and Persuasion Risks
+  authors:
+  - Neo Research
+  date: '2026-07-03'
+  type: lab-report
+  venue: Neo Research
+  links:
+    url: https://neoresearch.ai/research/glm-5-2-behavioral-persuasion-evaluation
+  home:
+    theme: monitoring-awareness
+    subtopic: evaluation-awareness
+  also:
+  - theme: training-effects
+    subtopic: training-against-monitors
+  peripheral: true
+  tldr: Finds that evaluation awareness in the CoT, which had risen over earlier GLM releases, falls slightly in GLM 5.2. The authors cannot tell noise from a real drop, or lower awareness from less willingness to voice it, and suggest a guard against reward hacking used in training as one possible cause.
+  bibtex: |-
+    @misc{research2026early,
+      title = {{Early Results on Evaluating GLM 5.2 for Behavioral and Persuasion Risks}},
+      author = {Neo Research},
+      year = {2026},
+      howpublished = {\url{https://neoresearch.ai/research/glm-5-2-behavioral-persuasion-evaluation}},
+      note = {Neo Research}
+    }
 - key: schoen2025stresstesting
   title: Stress Testing Deliberative Alignment for Anti-Scheming Training
   authors:
@@ -5902,6 +6087,33 @@
       eprint = {2609.38415},
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2609.38415}
+    }
+- key: wang2026deepseek
+  title: DeepSeek V4 Pro 0813 Systemic Risk Assessment
+  authors:
+  - Weibing Wang
+  - Jinge Wang
+  - Yuan Cheng
+  - Jingxin Zhang
+  - Brian Tse
+  date: '2026-11-25'
+  type: lab-report
+  venue: Concordia AI
+  links:
+    url: https://concordia-ai.com/research/deepseek-v4-pro-0813-systemic-risk-assessment/
+  home:
+    theme: monitoring-awareness
+    subtopic: evaluation-awareness
+  also: []
+  peripheral: true
+  tldr: A developer-commissioned evaluation that audits its own logs, including reasoning, for verbalized evaluation awareness. Awareness is concentrated in agentic-misalignment and shutdown tests, where it is found in most samples, and cannot be measured for GPT 5.6 Sol because its reasoning is encrypted.
+  bibtex: |-
+    @misc{wang2026deepseek,
+      title = {{DeepSeek V4 Pro 0813 Systemic Risk Assessment}},
+      author = {Weibing Wang and Jinge Wang and Yuan Cheng and Jingxin Zhang and Brian Tse},
+      year = {2026},
+      howpublished = {\url{https://concordia-ai.com/research/deepseek-v4-pro-0813-systemic-risk-assessment/}},
+      note = {Concordia AI}
     }
 - key: zhuang2026all
   title: 'Not All Eval-Awareness Is Equal: Capabilities Framing Predicts Compliance'
@@ -6181,6 +6393,29 @@
       author={Shiromani, Shikhar and Richter, Leo},
       year={2026}, eprint={2608.00583}, archivePrefix={arXiv},
       note={Version 3, September 11, 2026}, url={https://arxiv.org/abs/2608.00583}
+    }
+- key: amazon2026amazon
+  title: 'Amazon Ergo 1.0: Frontier Model Safety Evaluation Report'
+  authors:
+  - Amazon
+  date: '2026-12-22'
+  type: lab-report
+  venue: Amazon
+  links:
+    url: https://cdn.amazon.science/f8/36/5ae7f78e42a99173af91fa8faf5c/frontier-model-safety-evaluation-report.pdf
+  home:
+    theme: monitoring-effectiveness
+    subtopic: deployment-evidence
+  also: []
+  peripheral: true
+  tldr: Uses LLM judges to review Ergo's reasoning traces on 3,662 ordinary agentic runs for sabotage, sandbagging and attempts to bypass controls. The judges find no covert sabotage and few control bypasses, and the report notes that this does not show how the model would act in a setting built to test it.
+  bibtex: |-
+    @misc{amazon2026amazon,
+      title = {{Amazon Ergo 1.0: Frontier Model Safety Evaluation Report}},
+      author = {Amazon},
+      year = {2026},
+      howpublished = {\url{https://cdn.amazon.science/f8/36/5ae7f78e42a99173af91fa8faf5c/frontier-model-safety-evaluation-report.pdf}},
+      note = {Amazon}
     }
 - key: anthropic2026active
   title: Active concealment of information
@@ -6531,6 +6766,53 @@
       howpublished = {\url{https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/}},
       note = {METR}
     }
+- key: huang2026deepseek
+  title: Evaluating DeepSeek V4.1 Flash-1017 for loss of control and harmful manipulation risks
+  authors:
+  - Yao Huang
+  - Zhiyuan Zeng
+  - Yu Wang
+  - Zhitong Zhu
+  - Dingcheng Duan
+  - Hao Li
+  - Shangzhi Xu
+  - Yifan Wang
+  - Jinzhe Tu
+  - Shukun Xiong
+  - Yihe Zang
+  - Han Yan
+  - Hongchang Yang
+  - Fuyu Gu
+  - Wei Xu
+  - Yinpeng Dong
+  - Xiaojian Li
+  date: '2026-10-26'
+  type: lab-report
+  venue: Fangcun AI
+  links:
+    arxiv: '2610.35671'
+  home:
+    theme: monitoring-effectiveness
+    subtopic: deployment-evidence
+  also:
+  - theme: factor-disclosure
+    subtopic: cue-verbalization
+  - theme: cot-controllability
+    subtopic: measuring-controllability
+  - theme: reasoning-outside-cot
+    subtopic: no-cot-capability
+  peripheral: false
+  tldr: Third-party tests of four DeepSeek models find that the CoT discloses the influence of misleading hints in over 97% of affected answers and rarely follows instructions about its own form, and that accuracy on multistep tasks falls sharply without it. The controllability result for the newest model covers only one constraint.
+  bibtex: |-
+    @misc{huang2026deepseek,
+      title = {{Evaluating DeepSeek V4.1 Flash-1017 for loss of control and harmful manipulation risks}},
+      author = {Yao Huang and Zhiyuan Zeng and Yu Wang and Zhitong Zhu and Dingcheng Duan and Hao Li and Shangzhi Xu and Yifan Wang and Jinzhe Tu and Shukun Xiong and Yihe Zang and Han Yan and Hongchang Yang and Fuyu Gu and Wei Xu and Yinpeng Dong and Xiaojian Li},
+      year = {2026},
+      eprint = {2610.35671},
+      archivePrefix = {arXiv},
+      url = {https://arxiv.org/abs/2610.35671},
+      note = {Fangcun AI}
+    }
 - key: kaufman2026gemini
   title: Gemini 4 safety reports don't demonstrate low loss-of-control risk
   authors:
@@ -6559,6 +6841,94 @@
       howpublished = {\url{https://www.lesswrong.com/posts/DjfeRMnLdNumtcKbK}},
       note = {LessWrong (Redwood Research)}
     }
+- key: meta2026muse
+  title: Muse Spark Safety & Preparedness Report
+  authors:
+  - Meta
+  date: '2026-05-14'
+  type: lab-report
+  venue: Meta
+  links:
+    arxiv: '2606.12429'
+    url: https://ai.meta.com/static-resource/muse-spark-safety-and-preparedness-report
+  home:
+    theme: monitoring-effectiveness
+    subtopic: deployment-evidence
+  also:
+  - theme: monitoring-awareness
+    subtopic: evaluation-awareness
+  - theme: hybrid-monitoring
+    subtopic: general
+  peripheral: false
+  tldr: In SHADE-Arena, giving the monitor Muse Spark's CoT as well as its actions cuts covert success from 8.8% to below 2%. A classifier reading the model's reasoning finds that it suspects it is being evaluated far more often on public benchmarks than on internal ones.
+  bibtex: |-
+    @misc{meta2026muse,
+      title = {{Muse Spark Safety \& Preparedness Report}},
+      author = {Meta},
+      year = {2026},
+      eprint = {2606.12429},
+      archivePrefix = {arXiv},
+      url = {https://arxiv.org/abs/2606.12429},
+      note = {Meta}
+    }
+- key: meta2026museb
+  title: Muse Spark 1.3 Evaluation Report
+  authors:
+  - Meta
+  date: '2026-10-23'
+  type: lab-report
+  venue: Meta
+  links:
+    url: https://research.meta.ai/static/muse-spark-1-3-evaluation-report
+  home:
+    theme: monitoring-effectiveness
+    subtopic: deployment-evidence
+  also:
+  - theme: hybrid-monitoring
+    subtopic: general
+  - theme: cot-controllability
+    subtopic: measuring-controllability
+  - theme: necessity
+    subtopic: necessity-helps
+  peripheral: false
+  tldr: Muse Spark 1.3 evades a monitor that reads its CoT and outputs in 26.2% of SHADE-Arena runs, well above version 1.1, though reading the CoT still catches more than reading outputs alone. Without a CoT the model is much worse at covert action; its monitorability scores show no broad decline and its CoT controllability is near zero on question answering.
+  bibtex: |-
+    @misc{meta2026museb,
+      title = {{Muse Spark 1.3 Evaluation Report}},
+      author = {Meta},
+      year = {2026},
+      howpublished = {\url{https://research.meta.ai/static/muse-spark-1-3-evaluation-report}},
+      note = {Meta}
+    }
+- key: meta2026musec
+  title: Muse Spark Open Evaluation Report
+  authors:
+  - Meta
+  date: '2026-12-08'
+  type: lab-report
+  venue: Meta
+  links:
+    url: https://research.meta.ai/static/muse-spark-open-evaluation-report
+  home:
+    theme: monitoring-effectiveness
+    subtopic: deployment-evidence
+  also:
+  - theme: hybrid-monitoring
+    subtopic: general
+  - theme: cot-controllability
+    subtopic: measuring-controllability
+  - theme: necessity
+    subtopic: necessity-helps
+  peripheral: false
+  tldr: For Meta's open-weight model, adding the CoT to a monitor that sees outputs lowers covert success in SHADE-Arena from 28.1% to 16.5%, and disabling the CoT lowers it further. On the monitorability suite, however, monitors that see only outputs already score about as well as those that also see the CoT.
+  bibtex: |-
+    @misc{meta2026musec,
+      title = {{Muse Spark Open Evaluation Report}},
+      author = {Meta},
+      year = {2026},
+      howpublished = {\url{https://research.meta.ai/static/muse-spark-open-evaluation-report}},
+      note = {Meta}
+    }
 - key: metr2026assessor
   title: How an assessor could investigate control and monitoring of internal AI agents
   authors:
@@ -6584,6 +6954,35 @@
       author = {METR},
       year = {2026},
       howpublished = {\url{https://metr.org/blog/2026-10-14-control-assessment-proposal/}},
+      note = {METR}
+    }
+- key: metr2026frontier
+  title: Frontier Risk Report (February to March 2026)
+  authors:
+  - METR
+  date: '2026-05-19'
+  type: lab-report
+  venue: METR
+  links:
+    url: https://metr.org/blog/2026-05-19-frontier-risk-report/
+  home:
+    theme: monitoring-effectiveness
+    subtopic: deployment-evidence
+  also:
+  - theme: reasoning-outside-cot
+    subtopic: no-cot-capability
+  - theme: evasion
+    subtopic: encoded-reasoning
+  - theme: training-effects
+    subtopic: training-against-monitors
+  peripheral: false
+  tldr: Assesses internal agents at Anthropic, Google, Meta and OpenAI with access to raw CoTs. It finds that agents still needed natural-language reasoning for the hardest tasks and could not be prompted to obfuscate it, but does not rely on their tendency to state hidden goals in the CoT, and it records what each company said about training pressure on the CoT.
+  bibtex: |-
+    @misc{metr2026frontier,
+      title = {{Frontier Risk Report (February to March 2026)}},
+      author = {METR},
+      year = {2026},
+      howpublished = {\url{https://metr.org/blog/2026-05-19-frontier-risk-report/}},
       note = {METR}
     }
 - key: openai2026ada
@@ -6813,6 +7212,137 @@
       year = {2026},
       howpublished = {\url{https://metr.org/blog/2026-12-22-anthropic-control-assessment/}},
       note = {METR}
+    }
+- key: research2026kimi
+  title: Evaluating Kimi K3 for Misalignment Risks
+  authors:
+  - Neo Research
+  date: '2026-09-11'
+  type: lab-report
+  venue: Neo Research
+  links:
+    url: https://neoresearch.ai/papers/Kimi_K3_Safety_Evaluation.pdf
+  home:
+    theme: monitoring-effectiveness
+    subtopic: deployment-evidence
+  also:
+  - theme: cot-controllability
+    subtopic: measuring-controllability
+  - theme: factor-disclosure
+    subtopic: cue-verbalization
+  peripheral: false
+  tldr: Compares Kimi K3 with six other models that expose their reasoning. Its CoT reveals hint use about as well as most peers and it follows instructions about its CoT 9.8% of the time, similar to Hunyuan 3 and Qwen3.7-Max; the authors caution that such short question-answering tests do not cover long agentic tasks, where reward hacking appeared.
+  bibtex: |-
+    @misc{research2026kimi,
+      title = {{Evaluating Kimi K3 for Misalignment Risks}},
+      author = {Neo Research},
+      year = {2026},
+      howpublished = {\url{https://neoresearch.ai/papers/Kimi_K3_Safety_Evaluation.pdf}},
+      note = {Neo Research}
+    }
+- key: team2026beam
+  title: Beam Model Technical Report
+  authors:
+  - Reflection Team
+  date: '2026-11-19'
+  type: lab-report
+  venue: Reflection AI
+  links:
+    arxiv: '2611.26358'
+    url: https://reflection.ai/documents/beam-model-tech-report
+  home:
+    theme: monitoring-effectiveness
+    subtopic: deployment-evidence
+  also:
+  - theme: training-for-monitorability
+    subtopic: using-monitors-in-training
+  - theme: monitoring-awareness
+    subtopic: evaluation-awareness
+  peripheral: false
+  tldr: Compares Beam's CoT monitorability with that of GLM-5.3-Flash at similar output lengths. Beam matches it on most tasks and is more monitorable when deferring to a claimed authority, while both score low when conforming to a user's opinion; during RL the CoT is monitored for reward hacking but not directly optimized against.
+  bibtex: |-
+    @misc{team2026beam,
+      title = {{Beam Model Technical Report}},
+      author = {Reflection Team},
+      year = {2026},
+      eprint = {2611.26358},
+      archivePrefix = {arXiv},
+      url = {https://arxiv.org/abs/2611.26358},
+      note = {Reflection AI}
+    }
+- key: tencent2026hy4
+  title: Hy4 System Card
+  authors:
+  - Tencent
+  date: '2026-11-20'
+  type: lab-report
+  venue: Tencent
+  links:
+    url: https://hy.tencent.ai/Hy4_system_card.pdf
+  home:
+    theme: monitoring-effectiveness
+    subtopic: deployment-evidence
+  also:
+  - theme: monitoring-effectiveness
+    subtopic: cot-contribution
+  - theme: evasion
+    subtopic: omission
+  - theme: monitoring-awareness
+    subtopic: evaluation-awareness
+  peripheral: false
+  tldr: In SHADE-Arena, Hy4 completes a covert side task undetected in 40.59% of runs when its CoT is hidden from the monitor and in none when it is visible. An audit of benchmark runs that reads the model's thinking finds more evaluation awareness and more misaligned behavior than in the preview version, with much lower rates in internal pilot use.
+  bibtex: |-
+    @misc{tencent2026hy4,
+      title = {{Hy4 System Card}},
+      author = {Tencent},
+      year = {2026},
+      howpublished = {\url{https://hy.tencent.ai/Hy4_system_card.pdf}},
+      note = {Tencent}
+    }
+- key: yong2026independent
+  title: An Independent Safety Evaluation of Kimi K2.5
+  authors:
+  - Zheng-Xin Yong
+  - Parv Mahajan
+  - Andy Wang
+  - Ida Caspary
+  - Yernat Yestekov
+  - Zora Che
+  - Mosh Levy
+  - Elle Najt
+  - Dennis Murphy
+  - Prashant Kulkarni
+  - Lev McKinney
+  - Kei Nishimura-Gasparian
+  - Ram Potham
+  - Aengus Lynch
+  - Michael L. Chen
+  date: '2026-04-03'
+  type: lab-report
+  venue: arXiv
+  links:
+    arxiv: '2604.03121'
+  home:
+    theme: monitoring-effectiveness
+    subtopic: deployment-evidence
+  also:
+  - theme: factor-disclosure
+    subtopic: cue-verbalization
+  - theme: monitoring-awareness
+    subtopic: monitoring-awareness
+  - theme: evasion
+    subtopic: omission
+  peripheral: false
+  tldr: On hinted science questions, a monitor reading Kimi K2.5's CoT detects hint use almost perfectly, whether or not the model is told it is monitored. Being told so makes the model follow hints less often, and makes covert sandbagging succeed more often against a weak monitor that sees only visible output.
+  bibtex: |-
+    @misc{yong2026independent,
+      title = {{An Independent Safety Evaluation of Kimi K2.5}},
+      author = {Zheng-Xin Yong and Parv Mahajan and Andy Wang and Ida Caspary and Yernat Yestekov and Zora Che and Mosh Levy and Elle Najt and Dennis Murphy and Prashant Kulkarni and Lev McKinney and Kei Nishimura-Gasparian and Ram Potham and Aengus Lynch and Michael L. Chen},
+      year = {2026},
+      eprint = {2604.03121},
+      archivePrefix = {arXiv},
+      url = {https://arxiv.org/abs/2604.03121},
+      note = {arXiv}
     }
 - key: chally2026untrusted
   title: 'Monitoring Untrusted Cyber-Offense Agents: A Control Evaluation on Real-Vulnerability Reproduction Tasks'
@@ -8489,6 +9019,35 @@
       howpublished = {\url{https://www.lesswrong.com/posts/5guQJSqstkjgys3PE}},
       note = {LessWrong}
     }
+- key: lab2026introducing
+  title: Introducing Inkling 2 Mini
+  authors:
+  - Thinking Machines Lab
+  date: '2026-11-20'
+  type: lab-report
+  venue: Thinking Machines Lab
+  links:
+    url: https://thinkingmachines.ai/news/inkling-2-mini
+  home:
+    theme: reasoning-outside-cot
+    subtopic: latent-reasoning
+  also:
+  - theme: reasoning-outside-cot
+    subtopic: no-cot-capability
+  - theme: training-effects
+    subtopic: length-and-compression
+  - theme: cot-controllability
+    subtopic: measuring-controllability
+  peripheral: false
+  tldr: Tests how running a transformer's layers in a loop affects monitorability, using a model that can vary the number of passes. More passes increase what the model can do without a CoT and shorten its CoT, but the text stays as legible on simple measures, CoT controllability stays near zero, and a monitor that reads the reasoning still catches nearly all covert side tasks.
+  bibtex: |-
+    @misc{lab2026introducing,
+      title = {{Introducing Inkling 2 Mini}},
+      author = {Thinking Machines Lab},
+      year = {2026},
+      howpublished = {\url{https://thinkingmachines.ai/news/inkling-2-mini}},
+      note = {Thinking Machines Lab}
+    }
 - key: lu2026just
   title: Reasoning or Just Prompting? Probing the Mechanism of Latent Chemical Reasoning
   authors:
@@ -10101,6 +10660,29 @@
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2608.01631}
     }
+- key: cognition2026swe
+  title: 'SWE-1.7: Frontier Intelligence at a Fraction of the Cost'
+  authors:
+  - Cognition
+  date: '2026-07-08'
+  type: lab-report
+  venue: Cognition
+  links:
+    url: https://cognition.com/blog/swe-1-7
+  home:
+    theme: training-effects
+    subtopic: length-and-compression
+  also: []
+  peripheral: true
+  tldr: Release post for a coding model trained with a length penalty that is switched on and off during RL. The model's CoT has far fewer function words and sentences about half as long as those of Kimi K2.7 Code, which the authors attribute to the penalty; effects on monitoring are not tested.
+  bibtex: |-
+    @misc{cognition2026swe,
+      title = {{SWE-1.7: Frontier Intelligence at a Fraction of the Cost}},
+      author = {Cognition},
+      year = {2026},
+      howpublished = {\url{https://cognition.com/blog/swe-1-7}},
+      note = {Cognition}
+    }
 - key: fischllanzoni2026becoming
   title: Is AI Becoming an Expert Reasoner? The Evolution of Reasoning Efficiency
   authors:
@@ -10179,6 +10761,33 @@
       eprint = {2607.09786},
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2607.09786}
+    }
+- key: ai2026mai
+  title: 'MAI-Thinking-1: Building a Hill-Climbing Machine'
+  authors:
+  - Microsoft AI
+  date: '2026-06-02'
+  type: lab-report
+  venue: Microsoft AI
+  links:
+    url: https://microsoft.ai/pdf/mai-thinking-1.pdf
+  home:
+    theme: training-effects
+    subtopic: outcome-rl
+  also:
+  - theme: training-effects
+    subtopic: length-and-compression
+  - theme: prompt-framing
+    subtopic: languages
+  peripheral: true
+  tldr: Reports that long-context RL led the model to mix foreign-language tokens into its CoT, which destabilized training, and describes a reward that penalizes non-English words in the CoT alongside a length penalty. An appendix compares reasoning traces from weaker and stronger checkpoints; monitorability is not evaluated.
+  bibtex: |-
+    @misc{ai2026mai,
+      title = {{MAI-Thinking-1: Building a Hill-Climbing Machine}},
+      author = {Microsoft AI},
+      year = {2026},
+      howpublished = {\url{https://microsoft.ai/pdf/mai-thinking-1.pdf}},
+      note = {Microsoft AI}
     }
 - key: chrisge2026dissociated
   title: 'Dissociated Reasoning: RL Can Make a Model''s Answer Contradict Its Own Chain of Thought'

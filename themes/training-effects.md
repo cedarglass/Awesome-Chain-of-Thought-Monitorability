@@ -4,11 +4,11 @@
 
 How do existing training objectives change the CoT?
 
-**43 papers** on this page, plus 47 cross-listed from other pages (↗). Newest first within each group.
+**45 papers** on this page, plus 51 cross-listed from other pages (↗). Newest first within each group.
 
 **Badges:** ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) · source links (arXiv, OpenReview, web) · ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg) tangential to this theme · ↗ main entry on another page.
 
-**Groups:** [Outcome-based RL](#outcome-based-rl) (16) · [Training against monitors and CoT pressure](#training-against-monitors-and-cot-pressure) (16) · [Length pressure and compression](#length-pressure-and-compression) (4) · [Distillation and supervised fine-tuning](#distillation-and-supervised-fine-tuning) (4) · [Preference optimization and other post-training stages](#preference-optimization-and-other-post-training-stages) (3)
+**Groups:** [Outcome-based RL](#outcome-based-rl) (17) · [Training against monitors and CoT pressure](#training-against-monitors-and-cot-pressure) (16) · [Length pressure and compression](#length-pressure-and-compression) (5) · [Distillation and supervised fine-tuning](#distillation-and-supervised-fine-tuning) (4) · [Preference optimization and other post-training stages](#preference-optimization-and-other-post-training-stages) (3)
 
 [← All themes](../README.md)
 
@@ -85,6 +85,11 @@ How do existing training objectives change the CoT?
   [![arXiv](https://img.shields.io/badge/arXiv-2607.18966-b31b1b.svg)](https://arxiv.org/abs/2607.18966) [![alphaXiv](https://img.shields.io/badge/alphaXiv-overview-4b5563.svg)](https://www.alphaxiv.org/overview/2607.18966) ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg)  
   Axel Højmark et al. · 2026-07-21 · `hjmark2026reward`  
   Fine-tunes models on synthetic documents that change what they believe the grader rewards, then measures whether they side with the grader or with users and developers. In checkpoints of a capabilities-focused o3 RL run, siding with the grader increases over training, and the CoT often states the choice.
+
+- **MAI-Thinking-1: Building a Hill-Climbing Machine**  
+  [![link](https://img.shields.io/badge/link-microsoft.ai-0f766e.svg)](https://microsoft.ai/pdf/mai-thinking-1.pdf) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) ![venue](https://img.shields.io/badge/venue-Microsoft_AI-334155.svg) ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg)  
+  Microsoft AI · 2026-06-02 · `ai2026mai`  
+  Reports that long-context RL led the model to mix foreign-language tokens into its CoT, which destabilized training, and describes a reward that penalizes non-English words in the CoT alongside a length penalty. An appendix compares reasoning traces from weaker and stronger checkpoints; monitorability is not evaluated.
 
 - **Monitorability as a Free Gift: How RLVR Spontaneously Aligns Reasoning**  
   [![arXiv](https://img.shields.io/badge/arXiv-2602.03978-b31b1b.svg)](https://arxiv.org/abs/2602.03978) [![alphaXiv](https://img.shields.io/badge/alphaXiv-overview-4b5563.svg)](https://www.alphaxiv.org/overview/2602.03978) ![type](https://img.shields.io/badge/type-paper-2563eb.svg)  
@@ -213,7 +218,9 @@ How do existing training objectives change the CoT?
 - ↗ **The Case for Reasoning Transparency** · main entry in [Outlook and policy](outlook-and-policy.md#positions-and-research-agendas)
 - ↗ **Anthropic Risk Report: August 2026** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
 - ↗ **Is Eval Gaming Downstream of Verbalized Eval Awareness? Not when it's reflexive.** · main entry in [Evaluation and monitoring awareness](monitoring-awareness.md#evaluation-awareness)
+- ↗ **Early Results on Evaluating GLM 5.2 for Behavioral and Persuasion Risks** · main entry in [Evaluation and monitoring awareness](monitoring-awareness.md#evaluation-awareness)
 - ↗ **System Card: Claude Fable 5 & Claude Mythos 5** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
+- ↗ **Frontier Risk Report (February to March 2026)** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
 - ↗ **Analyzing and Improving Chain-of-Thought Monitorability Through Information Theory** · main entry in [Training for monitorability](training-for-monitorability.md#training-for-disclosure-and-legibility)
 - ↗ **The Obfuscation Atlas: Mapping Where Honesty Emerges in RLVR with Deception Probes** · main entry in [Training for monitorability](training-for-monitorability.md#using-monitors-safely-during-training)
 - ↗ **Training fails to elicit subtle reasoning in current language models** · main entry in [Evading CoT monitors](evasion.md#misleading-or-persuading-the-monitor)
@@ -237,6 +244,11 @@ How do existing training objectives change the CoT?
   Mengting Ai, Jingrui He, Yue Guo · 2026-08-03 · `ai2026accuracy`  
   Replays a fixed reasoning trace under KV-cache compression. Token-eviction methods often keep final-answer accuracy while the visible reasoning stops supporting the answer; quantization is much less affected.
 
+- **SWE-1.7: Frontier Intelligence at a Fraction of the Cost**  
+  [![link](https://img.shields.io/badge/link-cognition.com-0f766e.svg)](https://cognition.com/blog/swe-1-7) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) ![venue](https://img.shields.io/badge/venue-Cognition-334155.svg) ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg)  
+  Cognition · 2026-07-08 · `cognition2026swe`  
+  Release post for a coding model trained with a length penalty that is switched on and off during RL. The model's CoT has far fewer function words and sentences about half as long as those of Kimi K2.7 Code, which the authors attribute to the penalty; effects on monitoring are not tested.
+
 - **Length Penalties Make Chain-of-Thought Less Monitorable**  
   [![arXiv](https://img.shields.io/badge/arXiv-2607.09786-b31b1b.svg)](https://arxiv.org/abs/2607.09786) [![alphaXiv](https://img.shields.io/badge/alphaXiv-overview-4b5563.svg)](https://www.alphaxiv.org/overview/2607.09786) ![type](https://img.shields.io/badge/type-paper-2563eb.svg)  
   Bryce Little · 2026-07-08 · `little2026length`  
@@ -244,7 +256,9 @@ How do existing training objectives change the CoT?
 
 
 - ↗ **High-Fertility Languages Reason in Compressed, Load-Bearing Chains** · main entry in [Prompt and input framing](prompt-framing.md#languages-and-modalities)
+- ↗ **Introducing Inkling 2 Mini** · main entry in [Reasoning outside the CoT](reasoning-outside-cot.md#latent-reasoning-architectures)
 - ↗ **Astra uses some of its no-CoT capability in practice** · main entry in [Reasoning outside the CoT](reasoning-outside-cot.md#capability-without-cot)
+- ↗ **MAI-Thinking-1: Building a Hill-Climbing Machine** · main entry in [Training effects](training-effects.md#outcome-based-rl)
 - ↗ **Reasoning Under Pressure: How do Training Incentives Influence Chain-of-Thought Monitorability?** · main entry in [Training effects](training-effects.md#training-against-monitors-and-cot-pressure)
 - ↗ **Investigating CoT Monitorability in Large Reasoning Models** · main entry in [Factor disclosure](factor-disclosure.md#verbalizing-hints-and-cues)
 

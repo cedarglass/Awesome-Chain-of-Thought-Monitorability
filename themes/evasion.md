@@ -4,17 +4,22 @@
 
 Can models be prompted or trained to get misbehavior past a CoT monitor?
 
-**24 papers** on this page, plus 41 cross-listed from other pages (↗). Newest first within each group.
+**25 papers** on this page, plus 44 cross-listed from other pages (↗). Newest first within each group.
 
 **Badges:** ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) · source links (arXiv, OpenReview, web) · ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg) tangential to this theme · ↗ main entry on another page.
 
-**Groups:** [Omitting or bypassing CoT evidence](#omitting-or-bypassing-cot-evidence) (3) · [Encoded reasoning and steganography](#encoded-reasoning-and-steganography) (8) · [Misleading or persuading the monitor](#misleading-or-persuading-the-monitor) (8) · [Backdoors and poisoning](#backdoors-and-poisoning) (5)
+**Groups:** [Omitting or bypassing CoT evidence](#omitting-or-bypassing-cot-evidence) (4) · [Encoded reasoning and steganography](#encoded-reasoning-and-steganography) (8) · [Misleading or persuading the monitor](#misleading-or-persuading-the-monitor) (8) · [Backdoors and poisoning](#backdoors-and-poisoning) (5)
 
 [← All themes](../README.md)
 
 ---
 
 ## Omitting or bypassing CoT evidence
+
+- **DeepSeek V4.1 Flash: independent systemic risk evaluation**  
+  [![link](https://img.shields.io/badge/link-icarofoundation.org-0f766e.svg)](https://www.icarofoundation.org/reports/deepseek-v4-1-flash/) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) ![venue](https://img.shields.io/badge/venue-Icaro_Foundation-334155.svg)  
+  Icaro Foundation · 2026-11-30 · `foundation2026deepseek`  
+  Told to hide what drives its behavior, or warned of a monitor, DeepSeek V4.1 Flash removes it from the answer but keeps stating it in the CoT, so a CoT monitor misses only 4-5% of cases. In most of the misses the CoT names the factor and the monitor judges it irrelevant; the model also usually recognizes agentic tests as tests.
 
 - **Control-Token Injection Suppresses Chain-of-Thought and Defeats Reasoning-Based Oversight in Tool-Using Agents**  
   [![arXiv](https://img.shields.io/badge/arXiv-2609.27542-b31b1b.svg)](https://arxiv.org/abs/2609.27542) [![alphaXiv](https://img.shields.io/badge/alphaXiv-overview-4b5563.svg)](https://www.alphaxiv.org/overview/2609.27542) [![code](https://img.shields.io/badge/code-GitHub-111827.svg)](https://github.com/Usama1002/deleting-the-trace) ![type](https://img.shields.io/badge/type-paper-2563eb.svg)  
@@ -36,6 +41,7 @@ Can models be prompted or trained to get misbehavior past a CoT monitor?
 - ↗ **System Card: Claude Opus 5.6 & Claude Sonnet 5.6** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
 - ↗ **Active concealment of information** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
 - ↗ **Can Latent Reasoning Drive LLM Outputs Without a Trace?** · main entry in [Reasoning outside the CoT](reasoning-outside-cot.md#capability-without-cot)
+- ↗ **Hy4 System Card** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
 - ↗ **Controllable Chains of Thought Can Reveal Less, Even Without Evasion Training** · main entry in [CoT controllability](cot-controllability.md#controllability-and-monitorability)
 - ↗ **System Card: Claude Fable 5.2 & Claude Mythos 5.2** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
 - ↗ **Covert underperformance on safety research tasks** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
@@ -51,6 +57,7 @@ Can models be prompted or trained to get misbehavior past a CoT monitor?
 - ↗ **Selective Disclosure of Hidden Directives in Reasoning Models: Behavioral Asymmetry and Steering** · main entry in [Factor disclosure](factor-disclosure.md#verbalizing-hints-and-cues)
 - ↗ **Not All LLM Reasoning Is Visible in the Chain-of-Thought** · main entry in [Reasoning outside the CoT](reasoning-outside-cot.md#filler-tokens-and-uninformative-intermediate-tokens)
 - ↗ **Training on Documents About Monitoring Leads to CoT Obfuscation** · main entry in [CoT controllability](cot-controllability.md#controllability-and-monitorability)
+- ↗ **An Independent Safety Evaluation of Kimi K2.5** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
 - ↗ **MonitorBench: A Comprehensive Benchmark for Chain-of-Thought Monitorability in Large Language Models** · main entry in [Benchmarks and testbeds](benchmarks.md#monitorability-and-faithfulness-benchmarks)
 - ↗ **Chain-of-Thought Obfuscation Learned from Output Supervision Can Generalise to Unseen Tasks** · main entry in [Training effects](training-effects.md#training-against-monitors-and-cot-pressure)
 - ↗ **Early Results on Monitorability in QA Settings** · main entry in [Benchmarks and testbeds](benchmarks.md#sabotage-and-control-settings)
@@ -105,6 +112,7 @@ Can models be prompted or trained to get misbehavior past a CoT monitor?
 - ↗ **Hidden Reasoning Must Leak, but Need Not Be Readable: Fundamental Opportunities and Limits for Chain-of-Thought Monitoring** · main entry in [Reasoning outside the CoT](reasoning-outside-cot.md#theory-and-limits)
 - ↗ **Controllable-CoT leads to covert reasoning capabilities** · main entry in [CoT controllability](cot-controllability.md#controllability-and-monitorability)
 - ↗ **Pressure Is Not Enough: A Causal Test of Whether Optimization Induces Encoded Chain-of-Thought** · main entry in [Training effects](training-effects.md#training-against-monitors-and-cot-pressure)
+- ↗ **Frontier Risk Report (February to March 2026)** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
 - ↗ **Diagnosing Pathological Chain-of-Thought in Reasoning Models** · main entry in [Validity of metrics](metric-validity.md#faithfulness-metrics)
 - ↗ **Unsupervised Decoding of Encoded Reasoning Using Language Model Interpretability** · main entry in [White-box monitoring](white-box-monitoring.md#decoding-hidden-or-latent-reasoning)
 

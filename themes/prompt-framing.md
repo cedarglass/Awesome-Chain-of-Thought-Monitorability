@@ -4,7 +4,7 @@
 
 How do prompts, roles and languages change the CoT?
 
-**7 papers** on this page, plus 7 cross-listed from other pages (↗). Newest first within each group.
+**7 papers** on this page, plus 8 cross-listed from other pages (↗). Newest first within each group.
 
 **Badges:** ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) · source links (arXiv, OpenReview, web) · ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg) tangential to this theme · ↗ main entry on another page.
 
@@ -64,3 +64,4 @@ How do prompts, roles and languages change the CoT?
 - ↗ **The Reliance Hypothesis: Chain-of-Thought Faithfulness Rises as Language Resource Level Falls** · main entry in [CoT necessity](necessity.md#evidence-that-necessity-forces-reasoning-into-the-cot)
 - ↗ **Who Said What? Decomposing Modality Information in Multimodal Chain of Thought** · main entry in [Factor disclosure](factor-disclosure.md#checking-the-cot-against-internal-evidence)
 - ↗ **Counterfactual Tests for Measuring Chain-of-Thought Faithfulness in Visual Language Models** · main entry in [Factor disclosure](factor-disclosure.md#verbalizing-hints-and-cues)
+- ↗ **MAI-Thinking-1: Building a Hill-Climbing Machine** · main entry in [Training effects](training-effects.md#outcome-based-rl)

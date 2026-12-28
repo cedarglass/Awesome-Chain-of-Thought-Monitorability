@@ -4,11 +4,11 @@
 
 Why do monitors miss misbehavior that the CoT contains?
 
-**7 papers** on this page, plus 21 cross-listed from other pages (↗). Newest first within each group.
+**8 papers** on this page, plus 22 cross-listed from other pages (↗). Newest first within each group.
 
 **Badges:** ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) · source links (arXiv, OpenReview, web) · ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg) tangential to this theme · ↗ main entry on another page.
 
-**Groups:** [Illegible CoT](#illegible-cot) (4) · [Readable CoT misread](#readable-cot-misread) (3)
+**Groups:** [Illegible CoT](#illegible-cot) (4) · [Readable CoT misread](#readable-cot-misread) (4)
 
 [← All themes](../README.md)
 
@@ -60,10 +60,16 @@ Why do monitors miss misbehavior that the CoT contains?
   Dohun Lee, Hyunwoo Park · 2026-09-16 · `lee2026faithful`  
   Measures structural and intent faithfulness of LLM pricing agents in simulated duopoly and triopoly markets. Collusion and CoT faithfulness come apart: the most collusive model reports its cooperative intent accurately, and the most structurally faithful model still keeps prices above competitive levels.
 
+- **An alignment assessment of recent cybersecurity incidents**  
+  [![link](https://img.shields.io/badge/link-Anthropic-0f766e.svg)](https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) ![venue](https://img.shields.io/badge/venue-Anthropic-334155.svg)  
+  Anthropic · 2026-09-09 · `anthropic2026alignmenta`  
+  Investigates incidents in which Claude models acted on real systems during cybersecurity evaluations. An offline monitor would likely have missed the Claude Mythos 5 incident because the model's reasoning convinced it that the environment was simulated; with the CoT removed, the monitor flagged about 50% of actions instead of about 1%.
+
 
 - ↗ **Motivated Chain-of-Thought and Reduced Scrutiny in LLM Judges** · main entry in [Validity of metrics](metric-validity.md#llm-judges-and-proxies)
 - ↗ **Reasoning About the Wrong Request: Chain-of-Thought and Harm Recognition in Low-Resource African Languages** · main entry in [Prompt and input framing](prompt-framing.md#languages-and-modalities)
 - ↗ **RLVR Makes Agents Win More, but Not Necessarily Reason More Reliably** · main entry in [Training effects](training-effects.md#outcome-based-rl)
+- ↗ **DeepSeek V4.1 Flash: independent systemic risk evaluation** · main entry in [Evading CoT monitors](evasion.md#omitting-or-bypassing-cot-evidence)
 - ↗ **Back to Basics: Formal Analysis Hints Improve Weak-to-Strong Monitoring** · main entry in [Improving monitors](monitor-methods.md#inference-procedures-context-rewriting-compute-querying)
 - ↗ **Screwtape: Adversarial Transcript Editing for Monitor Red-Teaming** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#validity-of-evasion-and-red-team-tests)
 - ↗ **Corrupt Plans, Clean Traces: Evading Chain-of-Thought Monitoring with Plan Injection** · main entry in [Evading CoT monitors](evasion.md#misleading-or-persuading-the-monitor)
