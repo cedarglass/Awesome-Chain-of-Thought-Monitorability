@@ -1,0 +1,34 @@
+{
+ "added": 16,
+ "excluded": 67,
+ "by_theme": {
+  "causal-dependence": 1,
+  "evasion": 1,
+  "factor-disclosure": 2,
+  "monitoring-awareness": 1,
+  "monitoring-effectiveness": 1,
+  "outlook-and-policy": 1,
+  "reasoning-outside-cot": 4,
+  "self-reports": 1,
+  "training-effects": 2,
+  "white-box-monitoring": 2
+ },
+ "added_titles": [
+  "What Goes Unsaid Before RL Remains Unsaid After RL: Verbalization Priors Drive Chain-of-Thought Omissions (training-effects)",
+  "From Weight Sharing to Circuit Reuse: Enabling Silent Serial Computation in Looped Transformers (reasoning-outside-cot)",
+  "Understanding Unfaithful CoT through the Think-Say Gap (factor-disclosure)",
+  "Rethinking Evaluation Awareness in LLMs: What are we Measuring? (monitoring-awareness)",
+  "A Shrug in the Log: Dismissive Asides from Teammates Make LLM Agents Bypass Safety Controls More Often (factor-disclosure)",
+  "Red-Teaming Reasoning Monitors by Compressing Hidden Scratchpads (monitoring-effectiveness)",
+  "Steering or Storing? Hijacking Latent Thoughts to Test How We Interpret Them (white-box-monitoring)",
+  "Showing the Reasoning Hinders Correction: What a Language Model Should See When It Retries (causal-dependence)",
+  "Auditing Prosodic Faithfulness in Audio-LLM Speech Emotion Explanations (self-reports)",
+  "Does Looping Really Reduce Chain-of-Thought Length in Reasoning LLMs? (reasoning-outside-cot)",
+  "Gemma learned to make its own filler tokens (part 1) (reasoning-outside-cot)",
+  "LLM Trait Dynamics Under KL-Regularized RLVR (training-effects)",
+  "NLAs Have Rarely Caught Hidden Misbehavior (white-box-monitoring)",
+  "Persistent Sandbagging via Quantization Awareness (evasion)",
+  "The Impact of Looped Transformer on the Capability of Multimodal Models in Physical Prediction (reasoning-outside-cot)",
+  "A task AGI RSI plan (outlook-and-policy)"
+ ]
+}

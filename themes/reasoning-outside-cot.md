@@ -4,17 +4,27 @@
 
 How much reasoning can happen without a readable CoT?
 
-**51 papers** on this page, plus 51 cross-listed from other pages (↗). Newest first within each group.
+**55 papers** on this page, plus 54 cross-listed from other pages (↗). Newest first within each group.
 
 **Badges:** ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) · source links (arXiv, OpenReview, web) · ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg) tangential to this theme · ↗ main entry on another page.
 
-**Groups:** [Capability without CoT](#capability-without-cot) (16) · [Filler tokens and uninformative intermediate tokens](#filler-tokens-and-uninformative-intermediate-tokens) (7) · [Latent reasoning architectures](#latent-reasoning-architectures) (22) · [Theory and limits](#theory-and-limits) (6)
+**Groups:** [Capability without CoT](#capability-without-cot) (18) · [Filler tokens and uninformative intermediate tokens](#filler-tokens-and-uninformative-intermediate-tokens) (8) · [Latent reasoning architectures](#latent-reasoning-architectures) (23) · [Theory and limits](#theory-and-limits) (6)
 
 [← All themes](../README.md)
 
 ---
 
 ## Capability without CoT
+
+- **From Weight Sharing to Circuit Reuse: Enabling Silent Serial Computation in Looped Transformers**  
+  [![arXiv](https://img.shields.io/badge/arXiv-2612.46180-b31b1b.svg)](https://arxiv.org/abs/2612.46180) [![alphaXiv](https://img.shields.io/badge/alphaXiv-overview-4b5563.svg)](https://www.alphaxiv.org/overview/2612.46180) ![type](https://img.shields.io/badge/type-paper-2563eb.svg)  
+  Boxuan Jiang et al. · 2026-12-29 · `jiang2026weight`  
+  Tests 37 models on serial arithmetic in a single forward pass and finds that reusing the same hard operation without CoT does not improve with scale, except in a few closed frontier models. Identifies conditions under which looped transformers can reuse a circuit, and adapts one looped model to do multi-step arithmetic silently.
+
+- **The Impact of Looped Transformer on the Capability of Multimodal Models in Physical Prediction**  
+  [![link](https://img.shields.io/badge/link-LessWrong-0f766e.svg)](https://www.lesswrong.com/posts/nYAqPmFcvXfvbWkpd/the-impact-of-looped-transformer-on-the-capability-of) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![venue](https://img.shields.io/badge/venue-LessWrong-334155.svg) ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg)  
+  Index · 2026-12-27 · `index2026impact`  
+  Loops a band of middle layers in two 30B multimodal models and reads their answers to a physical contact prediction task without CoT. Accuracy gains are very small, and in one model they depend on the order of the answer options.
 
 - **Keep in mind: Can LLMs imagine object relations without speaking?**  
   [![arXiv](https://img.shields.io/badge/arXiv-2612.19642-b31b1b.svg)](https://arxiv.org/abs/2612.19642) [![alphaXiv](https://img.shields.io/badge/alphaXiv-overview-4b5563.svg)](https://www.alphaxiv.org/overview/2612.19642) ![type](https://img.shields.io/badge/type-paper-2563eb.svg)  
@@ -124,6 +134,11 @@ How much reasoning can happen without a readable CoT?
 
 ## Filler tokens and uninformative intermediate tokens
 
+- **Gemma learned to make its own filler tokens (part 1)**  
+  [![link](https://img.shields.io/badge/link-LessWrong-0f766e.svg)](https://www.lesswrong.com/posts/dNjtatdN3iwBd2QKu/gemma-learned-to-make-its-own-filler-tokens-part-1-1) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![venue](https://img.shields.io/badge/venue-LessWrong-334155.svg)  
+  Caleb Briggs · 2026-12-30 · `briggs2026gemma`  
+  Finds that Gemma-4-31B-base uses easy-to-predict tokens in ordinary text as its own filler tokens, working on other details of the passage instead of the next word. These positions use attention to divide the work and avoid repeating it.
+
 - **Astra is much better at reasoning with filler tokens than previous models**  
   [![link](https://img.shields.io/badge/link-LessWrong-0f766e.svg)](https://www.lesswrong.com/posts/uvhuZHFtrgk8kNiZc/astra-is-much-better-at-reasoning-with-filler-tokens-than) [![code](https://img.shields.io/badge/code-GitHub-111827.svg)](https://github.com/redwoodresearch/astra-filler-tokens) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![venue](https://img.shields.io/badge/venue-LessWrong-334155.svg)  
   Dylan Xu, Sebastian Prasanna, Alek Westover · 2026-09-10 · `xu2026astra`  
@@ -171,6 +186,11 @@ How much reasoning can happen without a readable CoT?
 
 
 ## Latent reasoning architectures
+
+- **Does Looping Really Reduce Chain-of-Thought Length in Reasoning LLMs?**  
+  [![arXiv](https://img.shields.io/badge/arXiv-2612.45939-b31b1b.svg)](https://arxiv.org/abs/2612.45939) [![alphaXiv](https://img.shields.io/badge/alphaXiv-overview-4b5563.svg)](https://www.alphaxiv.org/overview/2612.45939) ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg)  
+  Xiaoyang Chen et al. · 2026-12-29 · `chen2026looping`  
+  Compares looped language models with versions whose repeated layers do not share weights, to find what shortens their CoT. Sharing weights does not by itself shorten the CoT or raise accuracy; the extra computation per token accounts for both.
 
 - **Reasoning under a cover text: the "last-loop" memory of a looped transformer can make its chain of thought silent about its computation**  
   [![arXiv](https://img.shields.io/badge/arXiv-2612.32448-b31b1b.svg)](https://arxiv.org/abs/2612.32448) [![alphaXiv](https://img.shields.io/badge/alphaXiv-overview-4b5563.svg)](https://www.alphaxiv.org/overview/2612.32448) ![type](https://img.shields.io/badge/type-paper-2563eb.svg)  
@@ -283,6 +303,9 @@ How much reasoning can happen without a readable CoT?
   Introduces Coconut, which feeds the model's last hidden state back as the next input instead of decoding it into words. These continuous thoughts can encode several candidate next steps at once and beat CoT on logical tasks that need search.
 
 
+- ↗ **From Weight Sharing to Circuit Reuse: Enabling Silent Serial Computation in Looped Transformers** · main entry in [Reasoning outside the CoT](reasoning-outside-cot.md#capability-without-cot)
+- ↗ **Steering or Storing? Hijacking Latent Thoughts to Test How We Interpret Them** · main entry in [White-box monitoring](white-box-monitoring.md#decoding-hidden-or-latent-reasoning)
+- ↗ **The Impact of Looped Transformer on the Capability of Multimodal Models in Physical Prediction** · main entry in [Reasoning outside the CoT](reasoning-outside-cot.md#capability-without-cot)
 - ↗ **Latent reasoning knows where it is, not how it got there: arithmetic on thought branches** · main entry in [White-box monitoring](white-box-monitoring.md#decoding-hidden-or-latent-reasoning)
 - ↗ **Attacking the Oversight, Not the Mission: Backdoor Evasion Against Activation-Based Monitors in Reasoning Agents** · main entry in [White-box monitoring](white-box-monitoring.md#probes-and-activation-monitors)
 - ↗ **LatentShield: Composable Latent Multi-Agent Systems with Decision-Boundary Monitoring** · main entry in [White-box monitoring](white-box-monitoring.md#probes-and-activation-monitors)

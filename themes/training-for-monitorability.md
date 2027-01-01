@@ -4,7 +4,7 @@
 
 Can training make the CoT more faithful or more useful to a monitor?
 
-**29 papers** on this page, plus 19 cross-listed from other pages (↗). Newest first within each group.
+**29 papers** on this page, plus 20 cross-listed from other pages (↗). Newest first within each group.
 
 **Badges:** ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) · source links (arXiv, OpenReview, web) · ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg) tangential to this theme · ↗ main entry on another page.
 
@@ -128,6 +128,7 @@ Can training make the CoT more faithful or more useful to a monitor?
   Fine-tunes LLMs on synthetic data with explanations that stay consistent across related questions. Explanation consistency improves on the training datasets and carries over to unseen datasets.
 
 
+- ↗ **Understanding Unfaithful CoT through the Think-Say Gap** · main entry in [Factor disclosure](factor-disclosure.md#checking-the-cot-against-internal-evidence)
 - ↗ **Cited, but Not Heard: Counterfactual Self-Explanations for Interpretable Spoken Language Assessment** · main entry in [Self-reports and self-explanations](self-reports.md#self-explanations)
 - ↗ **Training Language Models for Introspective Oversight** · main entry in [Self-reports and self-explanations](self-reports.md#introspection-and-elicited-reports)
 - ↗ **Reward Misspecification Degrades Chain-of-Thought Monitorability** · main entry in [Training effects](training-effects.md#outcome-based-rl)

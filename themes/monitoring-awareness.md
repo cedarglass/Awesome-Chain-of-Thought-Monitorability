@@ -4,17 +4,22 @@
 
 Do models notice they are being evaluated or monitored, and does it change their behavior?
 
-**30 papers** on this page, plus 25 cross-listed from other pages (↗). Newest first within each group.
+**31 papers** on this page, plus 25 cross-listed from other pages (↗). Newest first within each group.
 
 **Badges:** ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) · source links (arXiv, OpenReview, web) · ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg) tangential to this theme · ↗ main entry on another page.
 
-**Groups:** [Evaluation awareness](#evaluation-awareness) (19) · [Awareness of CoT monitoring](#awareness-of-cot-monitoring) (4) · [Dispositions toward oversight](#dispositions-toward-oversight) (7)
+**Groups:** [Evaluation awareness](#evaluation-awareness) (20) · [Awareness of CoT monitoring](#awareness-of-cot-monitoring) (4) · [Dispositions toward oversight](#dispositions-toward-oversight) (7)
 
 [← All themes](../README.md)
 
 ---
 
 ## Evaluation awareness
+
+- **Rethinking Evaluation Awareness in LLMs: What are we Measuring?**  
+  [![arXiv](https://img.shields.io/badge/arXiv-2612.47083-b31b1b.svg)](https://arxiv.org/abs/2612.47083) [![alphaXiv](https://img.shields.io/badge/alphaXiv-overview-4b5563.svg)](https://www.alphaxiv.org/overview/2612.47083) ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg)  
+  Darpan Aswal · 2026-12-29 · `aswal2026rethinking`  
+  Compares evaluation-awareness benchmarks with controls that copy only their surface style, in two reasoning-model families. The controls do about as well for probing and partly for steering, so the benchmarks may measure their own prompt contrasts rather than a shared awareness representation.
 
 - **What drives the increase of verbalized eval awareness during RL of Olmo 3 32B?**  
   [![link](https://img.shields.io/badge/link-LessWrong-0f766e.svg)](https://www.lesswrong.com/posts/J2bBzHDsDA4EyfSPv/what-drives-the-increase-of-verbalized-eval-awareness-during) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![venue](https://img.shields.io/badge/venue-LessWrong-334155.svg)  

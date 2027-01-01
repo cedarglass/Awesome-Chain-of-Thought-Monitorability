@@ -4,17 +4,22 @@
 
 Does the answer actually depend on the written CoT?
 
-**35 papers** on this page, plus 45 cross-listed from other pages (↗). Newest first within each group.
+**36 papers** on this page, plus 45 cross-listed from other pages (↗). Newest first within each group.
 
 **Badges:** ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) · source links (arXiv, OpenReview, web) · ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg) tangential to this theme · ↗ main entry on another page.
 
-**Groups:** [How much the answer depends on the CoT](#how-much-the-answer-depends-on-the-cot) (12) · [Which steps carry the influence](#which-steps-carry-the-influence) (8) · [When the answer is settled](#when-the-answer-is-settled) (13) · [Comparing dependence measures](#comparing-dependence-measures) (2)
+**Groups:** [How much the answer depends on the CoT](#how-much-the-answer-depends-on-the-cot) (13) · [Which steps carry the influence](#which-steps-carry-the-influence) (8) · [When the answer is settled](#when-the-answer-is-settled) (13) · [Comparing dependence measures](#comparing-dependence-measures) (2)
 
 [← All themes](../README.md)
 
 ---
 
 ## How much the answer depends on the CoT
+
+- **Showing the Reasoning Hinders Correction: What a Language Model Should See When It Retries**  
+  [![arXiv](https://img.shields.io/badge/arXiv-2612.44839-b31b1b.svg)](https://arxiv.org/abs/2612.44839) [![alphaXiv](https://img.shields.io/badge/alphaXiv-overview-4b5563.svg)](https://www.alphaxiv.org/overview/2612.44839) ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg)  
+  Yiderigun Borjigin, Christian J. Cyron, Roland Aydin · 2026-12-28 · `borjigin2026showing`  
+  Varies what a model sees when it retries an answer judged incorrect. Showing its earlier reasoning makes reasoning models fix fewer wrong answers than showing only the final response, though it helps them keep answers that were wrongly rejected.
 
 - **Does Reasoning Autonomously Drive? Enforcing Reasoning In VLAs with REnF**  
   [![arXiv](https://img.shields.io/badge/arXiv-2612.31971-b31b1b.svg)](https://arxiv.org/abs/2612.31971) [![alphaXiv](https://img.shields.io/badge/alphaXiv-overview-4b5563.svg)](https://www.alphaxiv.org/overview/2612.31971) ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg)  
