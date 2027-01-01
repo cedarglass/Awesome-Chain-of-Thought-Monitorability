@@ -4,11 +4,11 @@
 
 Does CoT monitoring actually catch misbehavior, and do the tests show it?
 
-**44 papers** on this page, plus 30 cross-listed from other pages (↗). Newest first within each group.
+**45 papers** on this page, plus 30 cross-listed from other pages (↗). Newest first within each group.
 
 **Badges:** ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) · source links (arXiv, OpenReview, web) · ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg) tangential to this theme · ↗ main entry on another page.
 
-**Groups:** [Isolating what the CoT contributes](#isolating-what-the-cot-contributes) (4) · [Validity of evasion and red-team tests](#validity-of-evasion-and-red-team-tests) (8) · [Generalization to new misbehavior](#generalization-to-new-misbehavior) (0) · [Evidence from frontier models and deployment](#evidence-from-frontier-models-and-deployment) (32)
+**Groups:** [Isolating what the CoT contributes](#isolating-what-the-cot-contributes) (4) · [Validity of evasion and red-team tests](#validity-of-evasion-and-red-team-tests) (9) · [Generalization to new misbehavior](#generalization-to-new-misbehavior) (0) · [Evidence from frontier models and deployment](#evidence-from-frontier-models-and-deployment) (32)
 
 [← All themes](../README.md)
 
@@ -44,6 +44,11 @@ Does CoT monitoring actually catch misbehavior, and do the tests show it?
 
 
 ## Validity of evasion and red-team tests
+
+- **Red-Teaming Reasoning Monitors by Compressing Hidden Scratchpads**  
+  [![arXiv](https://img.shields.io/badge/arXiv-2612.47859-b31b1b.svg)](https://arxiv.org/abs/2612.47859) [![alphaXiv](https://img.shields.io/badge/alphaXiv-overview-4b5563.svg)](https://www.alphaxiv.org/overview/2612.47859) ![type](https://img.shields.io/badge/type-paper-2563eb.svg)  
+  Matan Shtepel, Andrew Ilyas · 2026-12-30 · `shtepel2026reda`  
+  Trains a model with RL to misbehave without being flagged by a reasoning monitor, giving it a hidden scratchpad whose length is increasingly penalized. This produces more successful evasion than the prompting and training methods it is compared with, and is proposed as a stronger way to red-team monitors.
 
 - **Control evals are pretty cursed**  
   [![link](https://img.shields.io/badge/link-LessWrong-0f766e.svg)](https://www.lesswrong.com/posts/CGBJmXgwWpiDqNvGB/control-evals-are-pretty-cursed) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![venue](https://img.shields.io/badge/venue-Alignment_Forum-334155.svg) ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg)  

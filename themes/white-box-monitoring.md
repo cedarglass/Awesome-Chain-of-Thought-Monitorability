@@ -4,11 +4,11 @@
 
 Can internal activations reveal what the CoT does not?
 
-**26 papers** on this page, plus 54 cross-listed from other pages (↗). Newest first within each group.
+**28 papers** on this page, plus 56 cross-listed from other pages (↗). Newest first within each group.
 
 **Badges:** ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) · source links (arXiv, OpenReview, web) · ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg) tangential to this theme · ↗ main entry on another page.
 
-**Groups:** [Probes and activation monitors](#probes-and-activation-monitors) (17) · [Decoding hidden or latent reasoning](#decoding-hidden-or-latent-reasoning) (9)
+**Groups:** [Probes and activation monitors](#probes-and-activation-monitors) (17) · [Decoding hidden or latent reasoning](#decoding-hidden-or-latent-reasoning) (11)
 
 [← All themes](../README.md)
 
@@ -102,6 +102,8 @@ Can internal activations reveal what the CoT does not?
   A linear probe on CoT activations predicts whether the final response will be safe better than text-based monitors, including LLMs and humans, and works on early CoT segments. The gap comes mostly from 'performative' CoTs whose reasoning contradicts the final response.
 
 
+- ↗ **Rethinking Evaluation Awareness in LLMs: What are we Measuring?** · main entry in [Evaluation and monitoring awareness](monitoring-awareness.md#evaluation-awareness)
+- ↗ **Understanding Unfaithful CoT through the Think-Say Gap** · main entry in [Factor disclosure](factor-disclosure.md#checking-the-cot-against-internal-evidence)
 - ↗ **To Fool a Judge, Fool Yourself: CoT and White-Box Monitors Can Miss Biases Learned via RL with LLM Judges** · main entry in [Training effects](training-effects.md#outcome-based-rl)
 - ↗ **Measurable planning signals rarely govern action in chain-of-thought language agents** · main entry in [Factor disclosure](factor-disclosure.md#checking-the-cot-against-internal-evidence)
 - ↗ **Necessary but Not Sufficient: Auditing Same-Answer Counterfactuals for Chain-of-Thought Faithfulness** · main entry in [Validity of metrics](metric-validity.md#faithfulness-metrics)
@@ -141,6 +143,16 @@ Can internal activations reveal what the CoT does not?
 
 
 ## Decoding hidden or latent reasoning
+
+- **Steering or Storing? Hijacking Latent Thoughts to Test How We Interpret Them**  
+  [![arXiv](https://img.shields.io/badge/arXiv-2612.46372-b31b1b.svg)](https://arxiv.org/abs/2612.46372) [![alphaXiv](https://img.shields.io/badge/alphaXiv-overview-4b5563.svg)](https://www.alphaxiv.org/overview/2612.46372) ![type](https://img.shields.io/badge/type-paper-2563eb.svg)  
+  Matan Ashuach, Stefano Recanatesi · 2026-12-29 · `ashuach2026steering`  
+  Tests whether subspaces found by distributed alignment search in three small latent-reasoning models store intermediate values or only steer the answer. Adversarial edits confirm that the subspaces control the answer, but moving their content into other problems often fails to carry the value, so passing the usual test does not show what a latent thought means.
+
+- **NLAs Have Rarely Caught Hidden Misbehavior**  
+  [![link](https://img.shields.io/badge/link-LessWrong-0f766e.svg)](https://www.lesswrong.com/posts/EtFzpkhHLGQKoNkTr/nlas-have-rarely-caught-hidden-misbehavior) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![venue](https://img.shields.io/badge/venue-LessWrong-334155.svg)  
+  Adam Karvonen · 2026-12-28 · `karvonen2026nlas`  
+  Reviews published cases in which activation verbalizers appeared to reveal hidden misbehavior in real model transcripts. In every case the author knows of, an ordinary transcript monitor would also have flagged it, so the post argues there is not yet good evidence that these tools help monitoring.
 
 - **Latent reasoning knows where it is, not how it got there: arithmetic on thought branches**  
   [![link](https://img.shields.io/badge/link-LessWrong-0f766e.svg)](https://www.lesswrong.com/posts/eDQesHEZZaWts2Fe6/latent-reasoning-knows-where-it-is-not-how-it-got-there) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![venue](https://img.shields.io/badge/venue-LessWrong-334155.svg)  

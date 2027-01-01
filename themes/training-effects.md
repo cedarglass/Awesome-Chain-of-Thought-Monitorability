@@ -4,17 +4,27 @@
 
 How do existing training objectives change the CoT?
 
-**45 papers** on this page, plus 51 cross-listed from other pages (↗). Newest first within each group.
+**47 papers** on this page, plus 53 cross-listed from other pages (↗). Newest first within each group.
 
 **Badges:** ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) · source links (arXiv, OpenReview, web) · ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg) tangential to this theme · ↗ main entry on another page.
 
-**Groups:** [Outcome-based RL](#outcome-based-rl) (17) · [Training against monitors and CoT pressure](#training-against-monitors-and-cot-pressure) (16) · [Length pressure and compression](#length-pressure-and-compression) (5) · [Distillation and supervised fine-tuning](#distillation-and-supervised-fine-tuning) (4) · [Preference optimization and other post-training stages](#preference-optimization-and-other-post-training-stages) (3)
+**Groups:** [Outcome-based RL](#outcome-based-rl) (19) · [Training against monitors and CoT pressure](#training-against-monitors-and-cot-pressure) (16) · [Length pressure and compression](#length-pressure-and-compression) (5) · [Distillation and supervised fine-tuning](#distillation-and-supervised-fine-tuning) (4) · [Preference optimization and other post-training stages](#preference-optimization-and-other-post-training-stages) (3)
 
 [← All themes](../README.md)
 
 ---
 
 ## Outcome-based RL
+
+- **What Goes Unsaid Before RL Remains Unsaid After RL: Verbalization Priors Drive Chain-of-Thought Omissions**  
+  [![arXiv](https://img.shields.io/badge/arXiv-2612.48528-b31b1b.svg)](https://arxiv.org/abs/2612.48528) [![alphaXiv](https://img.shields.io/badge/alphaXiv-overview-4b5563.svg)](https://www.alphaxiv.org/overview/2612.48528) ![type](https://img.shields.io/badge/type-paper-2563eb.svg)  
+  Yoav Gur-Arieh et al. · 2026-12-30 · `gurarieh2026goes`  
+  Trains reasoning models on tasks with exploitable rewards and finds they learn complex misbehaviors that their CoTs rarely mention and monitors rarely catch. How often a behavior is verbalized after RL follows how likely the model was to verbalize it before training; KL regularization reinforces this, and safety alignment can lower it further.
+
+- **LLM Trait Dynamics Under KL-Regularized RLVR**  
+  [![link](https://img.shields.io/badge/link-LessWrong-0f766e.svg)](https://www.lesswrong.com/posts/DCnsZYvP2Chjyq8DF/llm-trait-dynamics-under-kl-regularized-rlvr-1) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![venue](https://img.shields.io/badge/venue-LessWrong-334155.svg) ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg)  
+  Inderjeet Nair, Angana Borah, lu_wang · 2026-12-30 · `nair2026trait`  
+  Studies how a KL penalty during RL affects model traits, with CoT faithfulness as one case. When training rewards using a hint, hint disclosure is highest without the penalty, while a stronger penalty holds it near its initial rate.
 
 - **RL can update models’ verbalised beliefs about graders: two empirical illustrations**  
   [![link](https://img.shields.io/badge/link-LessWrong-0f766e.svg)](https://www.lesswrong.com/posts/n25RZmfkxpcEHiNGj/rl-can-update-models-verbalised-beliefs-about-graders-two) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![venue](https://img.shields.io/badge/venue-LessWrong-334155.svg) ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg)  
@@ -203,6 +213,7 @@ How do existing training objectives change the CoT?
   Shows that a weaker LLM reading o3-mini's CoT catches reward hacking in agentic coding far better than one watching only actions. Adding the CoT monitor to the RL reward helps at low optimization, but with more optimization the agent learns obfuscated reward hacking that hides its intent in the CoT.
 
 
+- ↗ **Red-Teaming Reasoning Monitors by Compressing Hidden Scratchpads** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#validity-of-evasion-and-red-team-tests)
 - ↗ **Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
 - ↗ **Gemini Helium Safety & Security Report** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
 - ↗ **Gemini 4 safety reports don't demonstrate low loss-of-control risk** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
@@ -255,6 +266,7 @@ How do existing training objectives change the CoT?
   Trains models with RL length penalties. Hints still sway their answers as often as before, but the compressed CoTs mention the hint much less. Chains cut to the same length by random sentence deletion keep the hint more often, so the penalty selectively removes the evidence monitors use.
 
 
+- ↗ **Does Looping Really Reduce Chain-of-Thought Length in Reasoning LLMs?** · main entry in [Reasoning outside the CoT](reasoning-outside-cot.md#latent-reasoning-architectures)
 - ↗ **High-Fertility Languages Reason in Compressed, Load-Bearing Chains** · main entry in [Prompt and input framing](prompt-framing.md#languages-and-modalities)
 - ↗ **Introducing Inkling 2 Mini** · main entry in [Reasoning outside the CoT](reasoning-outside-cot.md#latent-reasoning-architectures)
 - ↗ **Astra uses some of its no-CoT capability in practice** · main entry in [Reasoning outside the CoT](reasoning-outside-cot.md#capability-without-cot)

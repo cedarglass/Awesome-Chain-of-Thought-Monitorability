@@ -4,17 +4,22 @@
 
 Do models' answers about their own reasoning match what they did?
 
-**20 papers** on this page, plus 16 cross-listed from other pages (↗). Newest first within each group.
+**21 papers** on this page, plus 16 cross-listed from other pages (↗). Newest first within each group.
 
 **Badges:** ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) · source links (arXiv, OpenReview, web) · ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg) tangential to this theme · ↗ main entry on another page.
 
-**Groups:** [Self-explanations](#self-explanations) (12) · [Introspection and elicited reports](#introspection-and-elicited-reports) (8)
+**Groups:** [Self-explanations](#self-explanations) (13) · [Introspection and elicited reports](#introspection-and-elicited-reports) (8)
 
 [← All themes](../README.md)
 
 ---
 
 ## Self-explanations
+
+- **Auditing Prosodic Faithfulness in Audio-LLM Speech Emotion Explanations**  
+  [![arXiv](https://img.shields.io/badge/arXiv-2612.43503-b31b1b.svg)](https://arxiv.org/abs/2612.43503) [![alphaXiv](https://img.shields.io/badge/alphaXiv-overview-4b5563.svg)](https://www.alphaxiv.org/overview/2612.43503) ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg)  
+  Hyunjung Byun, Gun Il Kim, Beakcheol Jang · 2026-12-27 · `byun2026auditing`  
+  Flattens pitch and energy in speech to test whether audio language models rely on the vocal cues they cite when explaining emotion predictions. The two come apart in both directions: some models cite vocal delivery that barely affects their answer, while another responds to it but rarely mentions it.
 
 - **Language Models Reject Claims Made in Their Own Explanations**  
   [![arXiv](https://img.shields.io/badge/arXiv-2612.22117-b31b1b.svg)](https://arxiv.org/abs/2612.22117) [![alphaXiv](https://img.shields.io/badge/alphaXiv-overview-4b5563.svg)](https://www.alphaxiv.org/overview/2612.22117) ![type](https://img.shields.io/badge/type-paper-2563eb.svg)  

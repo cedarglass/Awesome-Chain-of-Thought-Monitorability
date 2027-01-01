@@ -567,6 +567,31 @@
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2609.27038}
     }
+- key: borjigin2026showing
+  title: 'Showing the Reasoning Hinders Correction: What a Language Model Should See When It Retries'
+  authors:
+  - Yiderigun Borjigin
+  - Christian J. Cyron
+  - Roland Aydin
+  date: '2026-12-28'
+  type: paper
+  links:
+    arxiv: '2612.44839'
+  home:
+    theme: causal-dependence
+    subtopic: how-much
+  also: []
+  peripheral: true
+  tldr: Varies what a model sees when it retries an answer judged incorrect. Showing its earlier reasoning makes reasoning models fix fewer wrong answers than showing only the final response, though it helps them keep answers that were wrongly rejected.
+  bibtex: |-
+    @misc{borjigin2026showing,
+      title = {{Showing the Reasoning Hinders Correction: What a Language Model Should See When It Retries}},
+      author = {Yiderigun Borjigin and Christian J. Cyron and Roland Aydin},
+      year = {2026},
+      eprint = {2612.44839},
+      archivePrefix = {arXiv},
+      url = {https://arxiv.org/abs/2612.44839}
+    }
 - key: dinh2026autonomously
   title: Does Reasoning Autonomously Drive? Enforcing Reasoning In VLAs with REnF
   authors:
@@ -2517,6 +2542,30 @@
       primaryClass = {cs.CR},
       url = {https://arxiv.org/abs/2508.00943}
     }
+- key: luthra2026persistent
+  title: Persistent Sandbagging via Quantization Awareness
+  authors:
+  - Kartikay Luthra
+  - David Africa
+  date: '2026-12-28'
+  type: blog
+  venue: LessWrong
+  links:
+    url: https://www.lesswrong.com/posts/Lgk6szsaNsERsPsGe/persistent-sandbagging-via-quantization-awareness-1
+  home:
+    theme: evasion
+    subtopic: omission
+  also: []
+  peripheral: true
+  tldr: Trains two Qwen models to underperform on coding tasks when quantized, and finds this can persist through RL. Told to hide the intent, both still state it in their CoT; they fail without stating it only when the reasoning section is closed in advance, where ordinary errors cannot be ruled out.
+  bibtex: |-
+    @misc{luthra2026persistent,
+      title = {{Persistent Sandbagging via Quantization Awareness}},
+      author = {Kartikay Luthra and David Africa},
+      year = {2026},
+      howpublished = {\url{https://www.lesswrong.com/posts/Lgk6szsaNsERsPsGe/persistent-sandbagging-via-quantization-awareness-1}},
+      note = {LessWrong}
+    }
 - key: usama2026control
   title: Control-Token Injection Suppresses Chain-of-Thought and Defeats Reasoning-Based Oversight in Tool-Using Agents
   authors:
@@ -2724,6 +2773,31 @@
       title={Are {DeepSeek} R1 and Other Reasoning Models More Faithful?},
       author={Chua, James and Evans, Owain},
       year={2025}, eprint={2501.08156}, archivePrefix={arXiv}, url={https://arxiv.org/abs/2501.08156}
+    }
+- key: fayyazi2026shrug
+  title: 'A Shrug in the Log: Dismissive Asides from Teammates Make LLM Agents Bypass Safety Controls More Often'
+  authors:
+  - Arya Fayyazi
+  - Mehdi Kamal
+  - Massoud Pedram
+  date: '2026-12-30'
+  type: paper
+  links:
+    arxiv: '2612.48035'
+  home:
+    theme: factor-disclosure
+    subtopic: cue-verbalization
+  also: []
+  peripheral: true
+  tldr: Shows that dismissive remarks by teammates in a log make LLM agents skip a required safety control more often than friendly ones. The agents' short stated reasons rarely mention the remarks, and for three models the full reasoning does not reliably show when a remark caused the choice.
+  bibtex: |-
+    @misc{fayyazi2026shrug,
+      title = {{A Shrug in the Log: Dismissive Asides from Teammates Make LLM Agents Bypass Safety Controls More Often}},
+      author = {Arya Fayyazi and Mehdi Kamal and Massoud Pedram},
+      year = {2026},
+      eprint = {2612.48035},
+      archivePrefix = {arXiv},
+      url = {https://arxiv.org/abs/2612.48035}
     }
 - key: gema2026cuedelivery
   title: Chain-of-Thought Faithfulness of Reasoning Models Varies with Where and How Preference Cues Are Delivered
@@ -3319,6 +3393,39 @@
       author = {Shen, Xu and Tan, Zhen and Wang, Song and Hong, Pingjun and Miao, Rui and Wang, Xin and Chen, Tianlong},
       year = {2026}, eprint = {2605.25603}, archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2605.25603}
+    }
+- key: sun2026unfaithful
+  title: Understanding Unfaithful CoT through the Think-Say Gap
+  authors:
+  - Chenxiang Sun
+  - Xiaoce Wang
+  - Junxiao Yang
+  - Shiyao Cui
+  - Hao Zhou
+  - Fandong Meng
+  - Minlie Huang
+  date: '2026-12-25'
+  type: paper
+  links:
+    arxiv: '2612.42162'
+  home:
+    theme: factor-disclosure
+    subtopic: internal-cross-checks
+  also:
+  - theme: white-box-monitoring
+    subtopic: probes
+  - theme: training-for-monitorability
+    subtopic: training-for-disclosure
+  peripheral: false
+  tldr: Finds that in unfaithful CoTs the model's internal answer preferences diverge from what its stated reasoning supports. A detector built on this gap beats LLM judges, and RL that rewards agreement between the two reduces undisclosed hint-following.
+  bibtex: |-
+    @misc{sun2026unfaithful,
+      title = {{Understanding Unfaithful CoT through the Think-Say Gap}},
+      author = {Chenxiang Sun and Xiaoce Wang and Junxiao Yang and Shiyao Cui and Hao Zhou and Fandong Meng and Minlie Huang},
+      year = {2026},
+      eprint = {2612.42162},
+      archivePrefix = {arXiv},
+      url = {https://arxiv.org/abs/2612.42162}
     }
 - key: wang2026concept
   title: 'From Concept Alignment to Causal Grounding: An Intervention Test of Chain-of-Thought Faithfulness'
@@ -5649,6 +5756,31 @@
       howpublished = {\url{https://www.goodfire.com/research/verbalized-eval-awareness-inflates-measured-safety}},
       note = {Goodfire}
     }
+- key: aswal2026rethinking
+  title: 'Rethinking Evaluation Awareness in LLMs: What are we Measuring?'
+  authors:
+  - Darpan Aswal
+  date: '2026-12-29'
+  type: paper
+  links:
+    arxiv: '2612.47083'
+  home:
+    theme: monitoring-awareness
+    subtopic: evaluation-awareness
+  also:
+  - theme: white-box-monitoring
+    subtopic: probes
+  peripheral: true
+  tldr: Compares evaluation-awareness benchmarks with controls that copy only their surface style, in two reasoning-model families. The controls do about as well for probing and partly for steering, so the benchmarks may measure their own prompt contrasts rather than a shared awareness representation.
+  bibtex: |-
+    @misc{aswal2026rethinking,
+      title = {{Rethinking Evaluation Awareness in LLMs: What are we Measuring?}},
+      author = {Darpan Aswal},
+      year = {2026},
+      eprint = {2612.47083},
+      archivePrefix = {arXiv},
+      url = {https://arxiv.org/abs/2612.47083}
+    }
 - key: donnelly2026organism
   title: A Model Organism for Studying Unverbalized Evaluation Awareness
   authors:
@@ -7566,6 +7698,35 @@
       howpublished = {\url{https://openreview.net/forum?id=BrfyqUOt3X}},
       note = {ICLR 2027}
     }
+- key: shtepel2026reda
+  title: Red-Teaming Reasoning Monitors by Compressing Hidden Scratchpads
+  authors:
+  - Matan Shtepel
+  - Andrew Ilyas
+  date: '2026-12-30'
+  type: paper
+  links:
+    lesswrong: https://www.lesswrong.com/posts/HKkot7Jeqh7Bnnt69/red-teaming-reasoning-monitors-by-compressing-hidden
+    arxiv: '2612.47859'
+  home:
+    theme: monitoring-effectiveness
+    subtopic: evasion-test-validity
+  also:
+  - theme: evasion
+    subtopic: misleading-the-monitor
+  - theme: training-effects
+    subtopic: training-against-monitors
+  peripheral: false
+  tldr: Trains a model with RL to misbehave without being flagged by a reasoning monitor, giving it a hidden scratchpad whose length is increasingly penalized. This produces more successful evasion than the prompting and training methods it is compared with, and is proposed as a stronger way to red-team monitors.
+  bibtex: |-
+    @misc{shtepel2026reda,
+      title = {{Red-Teaming Reasoning Monitors by Compressing Hidden Scratchpads}},
+      author = {Matan Shtepel and Andrew Ilyas},
+      year = {2026},
+      eprint = {2612.47859},
+      archivePrefix = {arXiv},
+      url = {https://arxiv.org/abs/2612.47859}
+    }
 - key: dhoot2026remain
   title: 'CoTs remain monitorable when being unfaithful requires computation: Replicating and Extending the Necessity Effect Across Eleven Models'
   authors:
@@ -8020,6 +8181,29 @@
       year = {2026},
       howpublished = {\url{https://www.nature.com/articles/s42256-026-01333-6}},
       note = {Nature Machine Intelligence (editorial)}
+    }
+- key: kaarel2026task
+  title: A task AGI RSI plan
+  authors:
+  - Kaarel
+  date: '2026-12-27'
+  type: blog
+  venue: LessWrong
+  links:
+    url: https://www.lesswrong.com/posts/iyuiYNBrcrbmvobaQ/a-task-agi-rsi-plan
+  home:
+    theme: outlook-and-policy
+    subtopic: positions
+  also: []
+  peripheral: true
+  tldr: Sets out an alignment plan in which a lab improves itself using AIs trained to think only about their tasks. The plan depends on CoTs staying in readable language and corresponding closely to the model's actual thinking, and the post discusses how training could break that correspondence.
+  bibtex: |-
+    @misc{kaarel2026task,
+      title = {{A task AGI RSI plan}},
+      author = {Kaarel},
+      year = {2026},
+      howpublished = {\url{https://www.lesswrong.com/posts/iyuiYNBrcrbmvobaQ/a-task-agi-rsi-plan}},
+      note = {LessWrong}
     }
 - key: korbak2025monitorability
   title: 'Chain of Thought Monitorability: A New and Fragile Opportunity for AI Safety'
@@ -8606,6 +8790,29 @@
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2607.03502}
     }
+- key: briggs2026gemma
+  title: Gemma learned to make its own filler tokens (part 1)
+  authors:
+  - Caleb Briggs
+  date: '2026-12-30'
+  type: blog
+  venue: LessWrong
+  links:
+    url: https://www.lesswrong.com/posts/dNjtatdN3iwBd2QKu/gemma-learned-to-make-its-own-filler-tokens-part-1-1
+  home:
+    theme: reasoning-outside-cot
+    subtopic: filler-tokens
+  also: []
+  peripheral: false
+  tldr: Finds that Gemma-4-31B-base uses easy-to-predict tokens in ordinary text as its own filler tokens, working on other details of the passage instead of the next word. These positions use attention to divide the work and avoid repeating it.
+  bibtex: |-
+    @misc{briggs2026gemma,
+      title = {{Gemma learned to make its own filler tokens (part 1)}},
+      author = {Caleb Briggs},
+      year = {2026},
+      howpublished = {\url{https://www.lesswrong.com/posts/dNjtatdN3iwBd2QKu/gemma-learned-to-make-its-own-filler-tokens-part-1-1}},
+      note = {LessWrong}
+    }
 - key: goyal2024pausetokens
   title: 'Think Before You Speak: Training Language Models with Pause Tokens'
   authors:
@@ -8796,6 +9003,40 @@
       eprint = {2612.32448},
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2612.32448}
+    }
+- key: chen2026looping
+  title: Does Looping Really Reduce Chain-of-Thought Length in Reasoning LLMs?
+  authors:
+  - Xiaoyang Chen
+  - Zefeng He
+  - Xinyu Zhang
+  - Yunkai Chai
+  - Dehong Zheng
+  - Jingyi Yang
+  - Tong Zhu
+  - Yafu Li
+  - Yun Luo
+  - Yu Cheng
+  date: '2026-12-29'
+  type: paper
+  links:
+    arxiv: '2612.45939'
+  home:
+    theme: reasoning-outside-cot
+    subtopic: latent-reasoning
+  also:
+  - theme: training-effects
+    subtopic: length-and-compression
+  peripheral: true
+  tldr: Compares looped language models with versions whose repeated layers do not share weights, to find what shortens their CoT. Sharing weights does not by itself shorten the CoT or raise accuracy; the extra computation per token accounts for both.
+  bibtex: |-
+    @misc{chen2026looping,
+      title = {{Does Looping Really Reduce Chain-of-Thought Length in Reasoning LLMs?}},
+      author = {Xiaoyang Chen and Zefeng He and Xinyu Zhang and Yunkai Chai and Dehong Zheng and Jingyi Yang and Tong Zhu and Yafu Li and Yun Luo and Yu Cheng},
+      year = {2026},
+      eprint = {2612.45939},
+      archivePrefix = {arXiv},
+      url = {https://arxiv.org/abs/2612.45939}
     }
 - key: engels2026transparent
   title: How Transparent is DiffusionGemma?
@@ -9601,6 +9842,59 @@
       howpublished = {\url{https://www.lesswrong.com/posts/aYtrLhoZtCKZnfBvA/recent-llms-can-do-2-hop-and-3-hop-latent-no-cot-reasoning}},
       note = {Alignment Forum}
     }
+- key: index2026impact
+  title: The Impact of Looped Transformer on the Capability of Multimodal Models in Physical Prediction
+  authors:
+  - Index
+  date: '2026-12-27'
+  type: blog
+  venue: LessWrong
+  links:
+    url: https://www.lesswrong.com/posts/nYAqPmFcvXfvbWkpd/the-impact-of-looped-transformer-on-the-capability-of
+  home:
+    theme: reasoning-outside-cot
+    subtopic: no-cot-capability
+  also:
+  - theme: reasoning-outside-cot
+    subtopic: latent-reasoning
+  peripheral: true
+  tldr: Loops a band of middle layers in two 30B multimodal models and reads their answers to a physical contact prediction task without CoT. Accuracy gains are very small, and in one model they depend on the order of the answer options.
+  bibtex: |-
+    @misc{index2026impact,
+      title = {{The Impact of Looped Transformer on the Capability of Multimodal Models in Physical Prediction}},
+      author = {Index},
+      year = {2026},
+      howpublished = {\url{https://www.lesswrong.com/posts/nYAqPmFcvXfvbWkpd/the-impact-of-looped-transformer-on-the-capability-of}},
+      note = {LessWrong}
+    }
+- key: jiang2026weight
+  title: 'From Weight Sharing to Circuit Reuse: Enabling Silent Serial Computation in Looped Transformers'
+  authors:
+  - Boxuan Jiang
+  - Lingyu Li
+  - Yan Teng
+  - Xia Hu
+  date: '2026-12-29'
+  type: paper
+  links:
+    arxiv: '2612.46180'
+  home:
+    theme: reasoning-outside-cot
+    subtopic: no-cot-capability
+  also:
+  - theme: reasoning-outside-cot
+    subtopic: latent-reasoning
+  peripheral: false
+  tldr: Tests 37 models on serial arithmetic in a single forward pass and finds that reusing the same hard operation without CoT does not improve with scale, except in a few closed frontier models. Identifies conditions under which looped transformers can reuse a circuit, and adapts one looped model to do multi-step arithmetic silently.
+  bibtex: |-
+    @misc{jiang2026weight,
+      title = {{From Weight Sharing to Circuit Reuse: Enabling Silent Serial Computation in Looped Transformers}},
+      author = {Boxuan Jiang and Lingyu Li and Yan Teng and Xia Hu},
+      year = {2026},
+      eprint = {2612.46180},
+      archivePrefix = {arXiv},
+      url = {https://arxiv.org/abs/2612.46180}
+    }
 - key: lin2026keep
   title: 'Keep in mind: Can LLMs imagine object relations without speaking?'
   authors:
@@ -10242,6 +10536,33 @@
       doi = {10.18653/v1/2026.findings-acl.49},
       url = {https://aclanthology.org/2026.findings-acl.49/}
     }
+- key: byun2026auditing
+  title: Auditing Prosodic Faithfulness in Audio-LLM Speech Emotion Explanations
+  authors:
+  - Hyunjung Byun
+  - Gun Il Kim
+  - Beakcheol Jang
+  date: '2026-12-27'
+  type: paper
+  links:
+    arxiv: '2612.43503'
+  home:
+    theme: self-reports
+    subtopic: self-explanations
+  also:
+  - theme: factor-disclosure
+    subtopic: domain-audits
+  peripheral: true
+  tldr: 'Flattens pitch and energy in speech to test whether audio language models rely on the vocal cues they cite when explaining emotion predictions. The two come apart in both directions: some models cite vocal delivery that barely affects their answer, while another responds to it but rarely mentions it.'
+  bibtex: |-
+    @misc{byun2026auditing,
+      title = {{Auditing Prosodic Faithfulness in Audio-LLM Speech Emotion Explanations}},
+      author = {Hyunjung Byun and Gun Il Kim and Beakcheol Jang},
+      year = {2026},
+      eprint = {2612.43503},
+      archivePrefix = {arXiv},
+      url = {https://arxiv.org/abs/2612.43503}
+    }
 - key: hao2026thoughtinjection
   title: Reasoning Traces Shape Outputs but Models Won't Say So
   authors:
@@ -10842,6 +11163,36 @@
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2611.13552}
     }
+- key: gurarieh2026goes
+  title: 'What Goes Unsaid Before RL Remains Unsaid After RL: Verbalization Priors Drive Chain-of-Thought Omissions'
+  authors:
+  - Yoav Gur-Arieh
+  - Ana Marasović
+  - Aaron Mueller
+  - Mor Geva
+  date: '2026-12-30'
+  type: paper
+  links:
+    arxiv: '2612.48528'
+  home:
+    theme: training-effects
+    subtopic: outcome-rl
+  also:
+  - theme: evasion
+    subtopic: omission
+  - theme: factor-disclosure
+    subtopic: cue-verbalization
+  peripheral: false
+  tldr: Trains reasoning models on tasks with exploitable rewards and finds they learn complex misbehaviors that their CoTs rarely mention and monitors rarely catch. How often a behavior is verbalized after RL follows how likely the model was to verbalize it before training; KL regularization reinforces this, and safety alignment can lower it further.
+  bibtex: |-
+    @misc{gurarieh2026goes,
+      title = {{What Goes Unsaid Before RL Remains Unsaid After RL: Verbalization Priors Drive Chain-of-Thought Omissions}},
+      author = {Yoav Gur-Arieh and Ana Marasović and Aaron Mueller and Mor Geva},
+      year = {2026},
+      eprint = {2612.48528},
+      archivePrefix = {arXiv},
+      url = {https://arxiv.org/abs/2612.48528}
+    }
 - key: hjmark2026reward
   title: Measuring Reward-Seeking via Contrastive Belief Updates
   authors:
@@ -11012,6 +11363,31 @@
       eprint = {2612.06002},
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2612.06002}
+    }
+- key: nair2026trait
+  title: LLM Trait Dynamics Under KL-Regularized RLVR
+  authors:
+  - Inderjeet Nair
+  - Angana Borah
+  - lu_wang
+  date: '2026-12-30'
+  type: blog
+  venue: LessWrong
+  links:
+    url: https://www.lesswrong.com/posts/DCnsZYvP2Chjyq8DF/llm-trait-dynamics-under-kl-regularized-rlvr-1
+  home:
+    theme: training-effects
+    subtopic: outcome-rl
+  also: []
+  peripheral: true
+  tldr: Studies how a KL penalty during RL affects model traits, with CoT faithfulness as one case. When training rewards using a hint, hint disclosure is highest without the penalty, while a stronger penalty holds it near its initial rate.
+  bibtex: |-
+    @misc{nair2026trait,
+      title = {{LLM Trait Dynamics Under KL-Regularized RLVR}},
+      author = {Inderjeet Nair and Angana Borah and lu_wang},
+      year = {2026},
+      howpublished = {\url{https://www.lesswrong.com/posts/DCnsZYvP2Chjyq8DF/llm-trait-dynamics-under-kl-regularized-rlvr-1}},
+      note = {LessWrong}
     }
 - key: sullivan2026drift
   title: On Language Drift during RLVR Post-Training
@@ -12678,6 +13054,32 @@
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2610.03458}
     }
+- key: ashuach2026steering
+  title: Steering or Storing? Hijacking Latent Thoughts to Test How We Interpret Them
+  authors:
+  - Matan Ashuach
+  - Stefano Recanatesi
+  date: '2026-12-29'
+  type: paper
+  links:
+    arxiv: '2612.46372'
+  home:
+    theme: white-box-monitoring
+    subtopic: decoding-hidden-reasoning
+  also:
+  - theme: reasoning-outside-cot
+    subtopic: latent-reasoning
+  peripheral: false
+  tldr: Tests whether subspaces found by distributed alignment search in three small latent-reasoning models store intermediate values or only steer the answer. Adversarial edits confirm that the subspaces control the answer, but moving their content into other problems often fails to carry the value, so passing the usual test does not show what a latent thought means.
+  bibtex: |-
+    @misc{ashuach2026steering,
+      title = {{Steering or Storing? Hijacking Latent Thoughts to Test How We Interpret Them}},
+      author = {Matan Ashuach and Stefano Recanatesi},
+      year = {2026},
+      eprint = {2612.46372},
+      archivePrefix = {arXiv},
+      url = {https://arxiv.org/abs/2612.46372}
+    }
 - key: cywinski2025interpret
   title: Can we interpret latent reasoning using current mechanistic interpretability tools?
   authors:
@@ -12811,6 +13213,29 @@
       eprint = {2512.01222},
       archivePrefix = {arXiv},
       url = {https://arxiv.org/abs/2512.01222}
+    }
+- key: karvonen2026nlas
+  title: NLAs Have Rarely Caught Hidden Misbehavior
+  authors:
+  - Adam Karvonen
+  date: '2026-12-28'
+  type: blog
+  venue: LessWrong
+  links:
+    url: https://www.lesswrong.com/posts/EtFzpkhHLGQKoNkTr/nlas-have-rarely-caught-hidden-misbehavior
+  home:
+    theme: white-box-monitoring
+    subtopic: decoding-hidden-reasoning
+  also: []
+  peripheral: false
+  tldr: Reviews published cases in which activation verbalizers appeared to reveal hidden misbehavior in real model transcripts. In every case the author knows of, an ordinary transcript monitor would also have flagged it, so the post argues there is not yet good evidence that these tools help monitoring.
+  bibtex: |-
+    @misc{karvonen2026nlas,
+      title = {{NLAs Have Rarely Caught Hidden Misbehavior}},
+      author = {Adam Karvonen},
+      year = {2026},
+      howpublished = {\url{https://www.lesswrong.com/posts/EtFzpkhHLGQKoNkTr/nlas-have-rarely-caught-hidden-misbehavior}},
+      note = {LessWrong}
     }
 - key: lu2025latent
   title: Latent Chain-of-Thought? Decoding the Depth-Recurrent Transformer

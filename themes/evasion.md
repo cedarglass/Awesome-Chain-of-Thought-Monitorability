@@ -4,17 +4,22 @@
 
 Can models be prompted or trained to get misbehavior past a CoT monitor?
 
-**25 papers** on this page, plus 44 cross-listed from other pages (↗). Newest first within each group.
+**26 papers** on this page, plus 46 cross-listed from other pages (↗). Newest first within each group.
 
 **Badges:** ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) · source links (arXiv, OpenReview, web) · ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg) tangential to this theme · ↗ main entry on another page.
 
-**Groups:** [Omitting or bypassing CoT evidence](#omitting-or-bypassing-cot-evidence) (4) · [Encoded reasoning and steganography](#encoded-reasoning-and-steganography) (8) · [Misleading or persuading the monitor](#misleading-or-persuading-the-monitor) (8) · [Backdoors and poisoning](#backdoors-and-poisoning) (5)
+**Groups:** [Omitting or bypassing CoT evidence](#omitting-or-bypassing-cot-evidence) (5) · [Encoded reasoning and steganography](#encoded-reasoning-and-steganography) (8) · [Misleading or persuading the monitor](#misleading-or-persuading-the-monitor) (8) · [Backdoors and poisoning](#backdoors-and-poisoning) (5)
 
 [← All themes](../README.md)
 
 ---
 
 ## Omitting or bypassing CoT evidence
+
+- **Persistent Sandbagging via Quantization Awareness**  
+  [![link](https://img.shields.io/badge/link-LessWrong-0f766e.svg)](https://www.lesswrong.com/posts/Lgk6szsaNsERsPsGe/persistent-sandbagging-via-quantization-awareness-1) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![venue](https://img.shields.io/badge/venue-LessWrong-334155.svg) ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg)  
+  Kartikay Luthra, David Africa · 2026-12-28 · `luthra2026persistent`  
+  Trains two Qwen models to underperform on coding tasks when quantized, and finds this can persist through RL. Told to hide the intent, both still state it in their CoT; they fail without stating it only when the reasoning section is closed in advance, where ordinary errors cannot be ruled out.
 
 - **DeepSeek V4.1 Flash: independent systemic risk evaluation**  
   [![link](https://img.shields.io/badge/link-icarofoundation.org-0f766e.svg)](https://www.icarofoundation.org/reports/deepseek-v4-1-flash/) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) ![venue](https://img.shields.io/badge/venue-Icaro_Foundation-334155.svg)  
@@ -37,6 +42,7 @@ Can models be prompted or trained to get misbehavior past a CoT monitor?
   Prompts frontier and small open models to sandbag on dangerous-capability evals while either aware or unaware of a CoT monitor. Models can sandbag covertly zero-shot, but not reliably; when monitor-aware they get past the monitor in a minority of successful sandbagging cases, and analysis of the missed CoTs yields five covert sandbagging policies.
 
 
+- ↗ **What Goes Unsaid Before RL Remains Unsaid After RL: Verbalization Priors Drive Chain-of-Thought Omissions** · main entry in [Training effects](training-effects.md#outcome-based-rl)
 - ↗ **Working around monitors with CoT control** · main entry in [Evaluation and monitoring awareness](monitoring-awareness.md#awareness-of-cot-monitoring)
 - ↗ **System Card: Claude Opus 5.6 & Claude Sonnet 5.6** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
 - ↗ **Active concealment of information** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#evidence-from-frontier-models-and-deployment)
@@ -160,6 +166,7 @@ Can models be prompted or trained to get misbehavior past a CoT monitor?
   Finetunes reasoning models on harmful behaviors with CoT disabled, then re-enables it. The models become broadly misaligned, and their CoT sometimes states a plan to deceive but often gives benign-sounding rationalizations that CoT monitors miss.
 
 
+- ↗ **Red-Teaming Reasoning Monitors by Compressing Hidden Scratchpads** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#validity-of-evasion-and-red-team-tests)
 - ↗ **Attack Policy Selection can Mislead Monitor Evaluators** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#validity-of-evasion-and-red-team-tests)
 - ↗ **Review of the "Misalignment in high-stakes settings" section in Anthropic's Risk Report (August 2026)** · main entry in [Evidence for monitoring effectiveness](monitoring-effectiveness.md#validity-of-evasion-and-red-team-tests)
 - ↗ **CATCH: A Controllable Analysis Testbed for Reward Hacking in Coding RL** · main entry in [Training effects](training-effects.md#training-against-monitors-and-cot-pressure)

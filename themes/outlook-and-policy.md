@@ -4,17 +4,22 @@
 
 Will CoT monitoring stay useful, and what should developers and policymakers do?
 
-**20 papers** on this page, plus 26 cross-listed from other pages (↗). Newest first within each group.
+**21 papers** on this page, plus 26 cross-listed from other pages (↗). Newest first within each group.
 
 **Badges:** ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) · source links (arXiv, OpenReview, web) · ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg) tangential to this theme · ↗ main entry on another page.
 
-**Groups:** [Positions and research agendas](#positions-and-research-agendas) (12) · [Trends in monitorability](#trends-in-monitorability) (3) · [Governance and disclosure](#governance-and-disclosure) (5)
+**Groups:** [Positions and research agendas](#positions-and-research-agendas) (13) · [Trends in monitorability](#trends-in-monitorability) (3) · [Governance and disclosure](#governance-and-disclosure) (5)
 
 [← All themes](../README.md)
 
 ---
 
 ## Positions and research agendas
+
+- **A task AGI RSI plan**  
+  [![link](https://img.shields.io/badge/link-LessWrong-0f766e.svg)](https://www.lesswrong.com/posts/iyuiYNBrcrbmvobaQ/a-task-agi-rsi-plan) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![venue](https://img.shields.io/badge/venue-LessWrong-334155.svg) ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg)  
+  Kaarel · 2026-12-27 · `kaarel2026task`  
+  Sets out an alignment plan in which a lab improves itself using AIs trained to think only about their tasks. The plan depends on CoTs staying in readable language and corresponding closely to the model's actual thinking, and the post discusses how training could break that correspondence.
 
 - **My personal takes on METR’s alignment assessment of Anthropic models**  
   [![link](https://img.shields.io/badge/link-LessWrong-0f766e.svg)](https://www.lesswrong.com/posts/bn2tAgg5SH6ghbygM/my-personal-takes-on-metr-s-alignment-assessment-of) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![venue](https://img.shields.io/badge/venue-Alignment_Forum-334155.svg) ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg)  

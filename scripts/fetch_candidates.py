@@ -91,12 +91,13 @@ def main():
         sq = f"({q}) AND submittedDate:[{d0} TO {d1}]"
         url = "https://export.arxiv.org/api/query?" + urllib.parse.urlencode(
             {"search_query": sq, "max_results": 200, "sortBy": "submittedDate", "sortOrder": "descending"})
-        res = arxiv_entries(get(url))
+        raw = get(url)
+        res = arxiv_entries(raw)
         res = {k: v for k, v in res.items() if since <= v["date"] <= until}
         new = [k for k in res if k not in known_ax and norm_title(res[k]["title"]) not in known_t]
         for k in new:
             ax_ids.setdefault(k, res[k]).setdefault("found_by", []).append(f"arxiv#{i}")
-        log.append(f"| A{i} | `{q}` | {len(res)} | {len(new)} |")
+        log.append(f"| A{i} | `{q}` | {len(res) if raw else 'request failed'} | {len(new)} |")
         time.sleep(4)
 
     # 2. Semantic Scholar citation chaining

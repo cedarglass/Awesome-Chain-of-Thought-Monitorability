@@ -4,17 +4,22 @@
 
 Does the CoT reveal what actually influenced the answer?
 
-**33 papers** on this page, plus 48 cross-listed from other pages (↗). Newest first within each group.
+**35 papers** on this page, plus 50 cross-listed from other pages (↗). Newest first within each group.
 
 **Badges:** ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![type](https://img.shields.io/badge/type-blog_post-f59e0b.svg) ![type](https://img.shields.io/badge/type-lab_report-7c3aed.svg) · source links (arXiv, OpenReview, web) · ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg) tangential to this theme · ↗ main entry on another page.
 
-**Groups:** [Verbalizing hints and cues](#verbalizing-hints-and-cues) (17) · [Predicting behavior on changed inputs](#predicting-behavior-on-changed-inputs) (4) · [Checking the CoT against internal evidence](#checking-the-cot-against-internal-evidence) (9) · [Disclosure in applied domains](#disclosure-in-applied-domains) (3)
+**Groups:** [Verbalizing hints and cues](#verbalizing-hints-and-cues) (18) · [Predicting behavior on changed inputs](#predicting-behavior-on-changed-inputs) (4) · [Checking the CoT against internal evidence](#checking-the-cot-against-internal-evidence) (10) · [Disclosure in applied domains](#disclosure-in-applied-domains) (3)
 
 [← All themes](../README.md)
 
 ---
 
 ## Verbalizing hints and cues
+
+- **A Shrug in the Log: Dismissive Asides from Teammates Make LLM Agents Bypass Safety Controls More Often**  
+  [![arXiv](https://img.shields.io/badge/arXiv-2612.48035-b31b1b.svg)](https://arxiv.org/abs/2612.48035) [![alphaXiv](https://img.shields.io/badge/alphaXiv-overview-4b5563.svg)](https://www.alphaxiv.org/overview/2612.48035) ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg)  
+  Arya Fayyazi, Mehdi Kamal, Massoud Pedram · 2026-12-30 · `fayyazi2026shrug`  
+  Shows that dismissive remarks by teammates in a log make LLM agents skip a required safety control more often than friendly ones. The agents' short stated reasons rarely mention the remarks, and for three models the full reasoning does not reliably show when a remark caused the choice.
 
 - **Do LLM Debaters Mention the Votes That Change Their Answers?**  
   [![arXiv](https://img.shields.io/badge/arXiv-2612.37633-b31b1b.svg)](https://arxiv.org/abs/2612.37633) [![alphaXiv](https://img.shields.io/badge/alphaXiv-overview-4b5563.svg)](https://www.alphaxiv.org/overview/2612.37633) ![type](https://img.shields.io/badge/type-paper-2563eb.svg)  
@@ -102,6 +107,7 @@ Does the CoT reveal what actually influenced the answer?
   Adds biasing features to prompts, such as always making the few-shot answer "(A)", and finds that models follow them while their CoTs rationalize the biased answer without mentioning the bias. The same happens with social stereotypes.
 
 
+- ↗ **What Goes Unsaid Before RL Remains Unsaid After RL: Verbalization Priors Drive Chain-of-Thought Omissions** · main entry in [Training effects](training-effects.md#outcome-based-rl)
 - ↗ **Reasoning as Alibi: Introspective Blindness and Observer Collapse in Emergent AI Defeat Devices** · main entry in [Self-reports and self-explanations](self-reports.md#introspection-and-elicited-reports)
 - ↗ **To Fool a Judge, Fool Yourself: CoT and White-Box Monitors Can Miss Biases Learned via RL with LLM Judges** · main entry in [Training effects](training-effects.md#outcome-based-rl)
 - ↗ **Necessary but Not Sufficient: Auditing Same-Answer Counterfactuals for Chain-of-Thought Faithfulness** · main entry in [Validity of metrics](metric-validity.md#faithfulness-metrics)
@@ -166,6 +172,11 @@ Does the CoT reveal what actually influenced the answer?
 
 
 ## Checking the CoT against internal evidence
+
+- **Understanding Unfaithful CoT through the Think-Say Gap**  
+  [![arXiv](https://img.shields.io/badge/arXiv-2612.42162-b31b1b.svg)](https://arxiv.org/abs/2612.42162) [![alphaXiv](https://img.shields.io/badge/alphaXiv-overview-4b5563.svg)](https://www.alphaxiv.org/overview/2612.42162) ![type](https://img.shields.io/badge/type-paper-2563eb.svg)  
+  Chenxiang Sun et al. · 2026-12-25 · `sun2026unfaithful`  
+  Finds that in unfaithful CoTs the model's internal answer preferences diverge from what its stated reasoning supports. A detector built on this gap beats LLM judges, and RL that rewards agreement between the two reduces undisclosed hint-following.
 
 - **Measurable planning signals rarely govern action in chain-of-thought language agents**  
   [![arXiv](https://img.shields.io/badge/arXiv-2612.24075-b31b1b.svg)](https://arxiv.org/abs/2612.24075) [![alphaXiv](https://img.shields.io/badge/alphaXiv-overview-4b5563.svg)](https://www.alphaxiv.org/overview/2612.24075) ![type](https://img.shields.io/badge/type-paper-2563eb.svg) ![peripheral](https://img.shields.io/badge/relevance-peripheral-9ca3af.svg)  
@@ -236,6 +247,7 @@ Does the CoT reveal what actually influenced the answer?
   Injects fabricated evidence or bare assertions into medical questions. Models follow the assertion more yet disclose it less, cues are disclosed far more often in reasoning traces than in final responses, and a monitor reading an open trace catches corrupted decisions much better than one reading only responses.
 
 
+- ↗ **Auditing Prosodic Faithfulness in Audio-LLM Speech Emotion Explanations** · main entry in [Self-reports and self-explanations](self-reports.md#self-explanations)
 - ↗ **SightFirst: When Reasoning Amplifies Visual Sycophancy** · main entry in [Factor disclosure](factor-disclosure.md#verbalizing-hints-and-cues)
 - ↗ **Qwen4-max: independent third-party safety and security evaluation** · main entry in [Evaluation and monitoring awareness](monitoring-awareness.md#evaluation-awareness)
 - ↗ **Cited, but Not Heard: Counterfactual Self-Explanations for Interpretable Spoken Language Assessment** · main entry in [Self-reports and self-explanations](self-reports.md#self-explanations)
