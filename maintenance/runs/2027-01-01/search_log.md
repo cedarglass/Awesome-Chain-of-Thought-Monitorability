@@ -81,7 +81,7 @@ Checked by the agent; see the agent's notes below.
 ## Re-runs by hand
 
 - **A26** failed in the script (HTTP 429 on all six tries) but was logged as 0 hits, because failed arXiv queries were not marked. `fetch_candidates.py` now logs "request failed" for these.
-- Earlier failures could have been hidden the same way, so all 38 arXiv queries logged with 0 hits were run again. All completed, with 0 hits each.
+- Earlier failures could have been hidden the same way, so all 36 arXiv queries logged with 0 hits were run again. All completed, with 0 hits each.
 - Semantic Scholar seed **2505.23575** failed in the script. Run again: 75 citing papers, 3 in the window, all already candidates.
 - The script reads only the first 1,000 citations per seed. Later pages were read for the other 8 seeds (2305.04388 has 1,567 citations and 2412.06769 has 1,064): none in the window.
 
